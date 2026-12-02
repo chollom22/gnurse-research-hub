@@ -1728,37 +1728,6 @@ function filterArticles() {
     visibleCount === 0 ? "block" : "none";
 
 }
-function printArticle(button) {
-
-  const selectedArticle = button.closest(".article-page");
-
-  if (!selectedArticle) {
-    alert("Article not found.");
-    return;
-  }
-
-  // Remove printing class from all articles
-  document.querySelectorAll(".article-page").forEach(function(article) {
-    article.classList.remove("printing");
-  });
-
-  // Select only the article being printed
-  selectedArticle.classList.add("printing");
-
-  // Open print preview
-  window.print();
-
-  // Clean up after printing
-  window.onafterprint = function() {
-
-    selectedArticle.classList.remove("printing");
-
-    window.onafterprint = null;
-
-  };
-
-}
-
 
 async function shareArticle(button) {
   const article = button.closest(".article-page");
