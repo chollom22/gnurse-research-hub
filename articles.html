@@ -559,13 +559,17 @@ footer a {
   </div>
 </div>
 
+
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;">
 
   <button type="button"
-    onclick="window.print()"
+    onclick="printArticle(this)"
     style="background:#07562f;color:white;border:0;padding:12px 18px;border-radius:6px;font-weight:bold;">
     🖨 Print Article
   </button>
+
+</div>
+
 
   <button type="button"
     onclick="shareCurrentArticle(this)"
@@ -662,13 +666,17 @@ footer a {
   </div>
 </div>
 
+
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;">
 
   <button type="button"
-    onclick="window.print()"
+    onclick="printArticle(this)"
     style="background:#07562f;color:white;border:0;padding:12px 18px;border-radius:6px;font-weight:bold;">
     🖨 Print Article
   </button>
+
+</div>
+
 
   <button type="button"
     onclick="shareCurrentArticle(this)"
@@ -764,13 +772,17 @@ footer a {
   </div>
 </div>
 
+
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;">
 
   <button type="button"
-    onclick="window.print()"
+    onclick="printArticle(this)"
     style="background:#07562f;color:white;border:0;padding:12px 18px;border-radius:6px;font-weight:bold;">
     🖨 Print Article
   </button>
+
+</div>
+  
 
   <button type="button"
     onclick="shareCurrentArticle(this)"
@@ -869,13 +881,17 @@ footer a {
   </div>
 </div>
 
+
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;">
 
   <button type="button"
-    onclick="window.print()"
+    onclick="printArticle(this)"
     style="background:#07562f;color:white;border:0;padding:12px 18px;border-radius:6px;font-weight:bold;">
     🖨 Print Article
   </button>
+
+</div>
+
 
   <button type="button"
     onclick="shareCurrentArticle(this)"
@@ -982,13 +998,17 @@ footer a {
   </div>
 </div>
 
+
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;">
 
   <button type="button"
-    onclick="window.print()"
+    onclick="printArticle(this)"
     style="background:#07562f;color:white;border:0;padding:12px 18px;border-radius:6px;font-weight:bold;">
     🖨 Print Article
   </button>
+
+</div>
+
 
   <button type="button"
     onclick="shareCurrentArticle(this)"
@@ -1103,13 +1123,17 @@ footer a {
   </div>
 </div>
 
+
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;">
 
   <button type="button"
-    onclick="window.print()"
+    onclick="printArticle(this)"
     style="background:#07562f;color:white;border:0;padding:12px 18px;border-radius:6px;font-weight:bold;">
     🖨 Print Article
   </button>
+
+</div>
+
 
   <button type="button"
     onclick="shareCurrentArticle(this)"
@@ -1214,13 +1238,17 @@ footer a {
   </div>
 </div>
 
+
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0;">
 
   <button type="button"
-    onclick="window.print()"
+    onclick="printArticle(this)"
     style="background:#07562f;color:white;border:0;padding:12px 18px;border-radius:6px;font-weight:bold;">
     🖨 Print Article
   </button>
+
+</div>
+
 
   <button type="button"
     onclick="shareCurrentArticle(this)"
@@ -1839,6 +1867,23 @@ window.addEventListener("DOMContentLoaded", function() {
 window.addEventListener("hashchange", function() {
   openSharedArticle();
 });
+  
+function printArticle(button) {
+  document.querySelectorAll(".article-page").forEach(article => {
+    article.classList.remove("printing");
+  });
+
+  const article = button.closest(".article-page");
+
+  if (!article) {
+    alert("Article section not found.");
+    return;
+  }
+
+  article.classList.add("printing");
+  window.print();
+  }
+                        
 
 </script>
 
