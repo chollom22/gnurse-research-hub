@@ -1,32 +1,18 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Nursing & Health Articles | G Nurse Research Hub Nigeria</title>
+<title>Nursing Articles | G Nurse Research Hub Nigeria</title>
 
-<meta name="description" content="Read nursing articles, healthcare education, clinical knowledge, patient safety, fluid and electrolyte balance, and professional nursing resources from G Nurse Research Hub Nigeria.">
+<meta name="description" content="Educational nursing and healthcare articles covering clinical practice, patient safety, nursing documentation, vital signs and more.">
 
-<meta name="keywords" content="Nursing, Health Articles, Nursing Education, Fluid and Electrolyte Balance, Patient Safety, Vital Signs, G Nurse Research Hub Nigeria">
-
-<meta name="author" content="Chollom Godfrey Choji">
-
-<!-- Google AdSense -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3660632082094744"
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3660632082094744"
 crossorigin="anonymous"></script>
 
 <style>
-:root {
-  --green: #07562f;
-  --green2: #087f48;
-  --light: #f3f8f5;
-  --white: #ffffff;
-  --text: #26352c;
-  --muted: #68756d;
-}
-
 * {
   box-sizing: border-box;
   margin: 0;
@@ -34,67 +20,59 @@ crossorigin="anonymous"></script>
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--light);
-  color: var(--text);
-  line-height: 1.75;
+  font-family: Arial, sans-serif;
+  background: #f4f8f5;
+  color: #26352b;
+  line-height: 1.7;
 }
 
 header {
-  background: linear-gradient(135deg, #063f24, #087f48);
+  background: #07562f;
   color: white;
+  padding: 25px 15px;
   text-align: center;
-  padding: 38px 18px;
 }
 
 header h1 {
-  font-size: clamp(25px, 5vw, 38px);
-  margin-bottom: 8px;
+  font-size: 27px;
+  margin-bottom: 5px;
 }
 
 header p {
-  max-width: 750px;
-  margin: auto;
-  font-size: 15px;
+  font-size: 14px;
 }
 
 nav {
-  background: #063f24;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
+  background: #043d22;
   padding: 12px;
+  text-align: center;
 }
 
 nav a {
   color: white;
   text-decoration: none;
-  padding: 8px 13px;
-  border-radius: 5px;
+  margin: 0 12px;
   font-size: 14px;
+  font-weight: bold;
 }
 
 nav a:hover {
-  background: #087f48;
+  text-decoration: underline;
 }
 
 .container {
-  width: 94%;
   max-width: 1100px;
-  margin: 25px auto;
+  margin: auto;
+  padding: 22px 15px;
 }
 
 .intro {
-  background: white;
-  padding: 23px;
-  border-radius: 12px;
+  text-align: center;
   margin-bottom: 25px;
-  box-shadow: 0 3px 12px rgba(0,0,0,.05);
 }
 
 .intro h2 {
-  color: var(--green);
+  color: #07562f;
   margin-bottom: 8px;
 }
 
@@ -107,6 +85,8 @@ nav a:hover {
 
 .search-area input,
 .search-area select {
+  flex: 1;
+  min-width: 180px;
   padding: 13px;
   border: 1px solid #cbd8ce;
   border-radius: 7px;
@@ -114,201 +94,184 @@ nav a:hover {
   background: white;
 }
 
-.search-area input {
-  flex: 1;
-  min-width: 200px;
-}
-
-.search-area select {
-  min-width: 170px;
-}
-
 .article-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 20px;
 }
 
 .article-card {
   background: white;
-  border-radius: 12px;
+  border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 3px 14px rgba(0,0,0,.07);
-  display: flex;
-  flex-direction: column;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+  border: 1px solid #e0e9e2;
 }
 
 .article-card-content {
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
+  padding: 18px;
+}
+
+.article-card h3 {
+  color: #07562f;
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+.article-card p {
+  font-size: 14px;
+  margin-bottom: 14px;
 }
 
 .category {
   display: inline-block;
-  background: #e2f2e8;
-  color: var(--green);
+  background: #e4f3e8;
+  color: #07562f;
   padding: 4px 10px;
   border-radius: 20px;
   font-size: 12px;
-  font-weight: bold;
-  margin-bottom: 10px;
-  align-self: flex-start;
-}
-
-.article-card h3 {
-  color: var(--green);
-  font-size: 19px;
-  line-height: 1.4;
   margin-bottom: 10px;
 }
 
-.article-card p {
-  color: #59655e;
-  font-size: 14px;
-  margin-bottom: 15px;
-}
-
-.author-profile {
+.author-mini {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 12px;
-  background: #f3f8f5;
-  border-radius: 9px;
-  margin-top: auto;
-  margin-bottom: 15px;
+  gap: 10px;
+  margin: 12px 0;
 }
 
-.author-photo {
-  width: 58px;
-  height: 58px;
-  min-width: 58px;
+.author-mini img {
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid var(--green);
-  background: #e0e9e2;
+  border: 2px solid #087f48;
 }
 
-.author-details strong {
-  display: block;
-  font-size: 13px;
-  color: var(--green);
+.author-mini span {
+  font-size: 12px;
+  color: #526357;
 }
 
-.author-details span {
-  display: block;
-  font-size: 11px;
-  color: #68756d;
-}
-
-.read-btn {
-  border: none;
-  background: var(--green);
+.read-btn,
+.back-btn {
+  display: inline-block;
+  background: #087f48;
   color: white;
-  padding: 11px 15px;
+  border: none;
+  padding: 11px 18px;
   border-radius: 6px;
   cursor: pointer;
   font-size: 14px;
-  width: 100%;
+  font-weight: bold;
 }
 
-.read-btn:hover {
-  background: var(--green2);
+.read-btn:hover,
+.back-btn:hover {
+  background: #07562f;
 }
 
-.full-article {
+.article-page {
   display: none;
   background: white;
-  border-radius: 12px;
-  padding: 25px;
-  margin: 25px 0;
-  box-shadow: 0 3px 14px rgba(0,0,0,.06);
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
 }
 
-.full-article h2 {
-  color: var(--green);
+.article-page h2 {
+  color: #07562f;
+  margin: 20px 0 12px;
   line-height: 1.4;
-  margin-bottom: 12px;
 }
 
-.full-article h3 {
-  color: var(--green);
-  margin-top: 22px;
-  margin-bottom: 8px;
+.article-page h3 {
+  color: #087f48;
+  margin: 20px 0 8px;
 }
 
-.full-article p {
-  margin-bottom: 13px;
+.article-page p {
+  margin: 12px 0;
+  text-align: justify;
 }
 
-.full-article ul,
-.full-article ol {
-  padding-left: 23px;
-  margin-bottom: 15px;
+.article-page ul,
+.article-page ol {
+  margin: 10px 0 15px 25px;
 }
 
-.back-btn {
-  background: #555;
-  color: white;
-  padding: 10px 17px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  margin-bottom: 20px;
+.article-page li {
+  margin-bottom: 7px;
 }
 
-.note {
-  background: #fff8df;
-  border-left: 4px solid #d4a62a;
+.article-author {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f0f7f2;
   padding: 13px;
-  margin: 15px 0;
-  border-radius: 5px;
+  border-radius: 8px;
+  margin: 18px 0;
+}
+
+.article-author img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #087f48;
+}
+
+.article-author strong {
+  color: #07562f;
+}
+
+.article-note {
+  background: #fff8e6;
+  border-left: 4px solid #d6a52a;
+  padding: 13px;
+  margin-top: 20px;
+  font-size: 13px;
 }
 
 footer {
-  background: #063f24;
+  background: #043d22;
   color: white;
   text-align: center;
   padding: 25px 15px;
-  margin-top: 45px;
+  margin-top: 40px;
+  font-size: 13px;
 }
 
 footer a {
-  color: #d7f4df;
+  color: #d8f5df;
   text-decoration: none;
 }
 
-footer p {
-  margin: 5px 0;
-  font-size: 14px;
-}
-
-.hidden {
-  display: none !important;
+.no-results {
+  display: none;
+  text-align: center;
+  padding: 25px;
+  color: #777;
 }
 
 @media(max-width:600px) {
-  header {
-    padding: 28px 14px;
+  header h1 {
+    font-size: 22px;
   }
 
-  .container {
-    width: 94%;
+  nav a {
+    display: inline-block;
+    margin: 5px 8px;
   }
 
-  .full-article {
-    padding: 17px;
+  .article-page {
+    padding: 16px;
   }
 
-  .search-area {
-    flex-direction: column;
-  }
-
-  .search-area input,
-  .search-area select {
-    width: 100%;
+  .article-author img {
+    width: 70px;
+    height: 70px;
   }
 }
 </style>
@@ -318,393 +281,998 @@ footer p {
 
 <header>
   <h1>G Nurse Research Hub Nigeria</h1>
-  <p>Knowledge, Research, Nursing Education and Professional Healthcare Development</p>
+  <p>Nursing Knowledge • Research • Education • Professional Development</p>
 </header>
 
 <nav>
   <a href="index.html">Home</a>
-  <a href="#publications">Articles</a>
-  <a href="#about">About</a>
-  <a href="#contact">Contact</a>
+  <a href="articles.html">Articles</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
 </nav>
 
 <main class="container">
 
-<section class="intro">
-  <h2>Welcome to Our Nursing & Health Publications</h2>
-  <p>
-    G Nurse Research Hub Nigeria provides educational articles and learning
-    resources for nursing students, healthcare professionals, researchers
-    and individuals interested in improving their knowledge of healthcare.
-    Explore our publications covering nursing practice, clinical procedures,
-    patient safety and human physiology.
-  </p>
+<section id="articlesList">
+
+  <div class="intro">
+    <h2>Nursing and Healthcare Articles</h2>
+    <p>
+      Explore educational articles designed to improve nursing knowledge,
+      clinical understanding and professional practice.
+    </p>
+  </div>
+
+  <div class="search-area">
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="Search articles..."
+      oninput="filterArticles()"
+    >
+
+    <select id="categoryFilter" onchange="filterArticles()">
+      <option value="all">All Categories</option>
+      <option value="Clinical Nursing">Clinical Nursing</option>
+      <option value="Patient Care">Patient Care</option>
+      <option value="Nursing Practice">Nursing Practice</option>
+      <option value="Medical Education">Medical Education</option>
+    </select>
+  </div>
+
+  <div class="article-grid" id="articleGrid">
+
+    <div class="article-card" data-category="Clinical Nursing">
+      <div class="article-card-content">
+        <span class="category">Clinical Nursing</span>
+        <h3>Understanding Blood Pressure: A Guide for Nurses</h3>
+        <p>
+          Understand systolic and diastolic pressure, blood pressure
+          measurement and the importance of monitoring patients.
+        </p>
+        <div class="author-mini">
+          <img src="images/author.jpg" alt="Author photograph">
+          <span>By Chollom Godfrey Choji</span>
+        </div>
+        <button class="read-btn" onclick="openArticle('blood-pressure')">
+          Read Article
+        </button>
+      </div>
+    </div>
+
+    <div class="article-card" data-category="Patient Care">
+      <div class="article-card-content">
+        <span class="category">Patient Care</span>
+        <h3>Hand Hygiene in Healthcare Settings</h3>
+        <p>
+          Learn why hand hygiene is essential in preventing healthcare-
+          associated infections and protecting patients.
+        </p>
+        <div class="author-mini">
+          <img src="images/author.jpg" alt="Author photograph">
+          <span>By Chollom Godfrey Choji</span>
+        </div>
+        <button class="read-btn" onclick="openArticle('hand-hygiene')">
+          Read Article
+        </button>
+      </div>
+    </div>
+
+    <div class="article-card" data-category="Clinical Nursing">
+      <div class="article-card-content">
+        <span class="category">Clinical Nursing</span>
+        <h3>Vital Signs: Assessment and Clinical Importance</h3>
+        <p>
+          Explore the major vital signs, their assessment and their
+          importance in identifying changes in a patient's condition.
+        </p>
+        <div class="author-mini">
+          <img src="images/author.jpg" alt="Author photograph">
+          <span>By Chollom Godfrey Choji</span>
+        </div>
+        <button class="read-btn" onclick="openArticle('vital-signs')">
+          Read Article
+        </button>
+      </div>
+    </div>
+
+    <div class="article-card" data-category="Patient Care">
+      <div class="article-card-content">
+        <span class="category">Patient Care</span>
+        <h3>Patient Safety in Nursing Practice</h3>
+        <p>
+          Discover essential nursing responsibilities and practices
+          that help reduce preventable harm to patients.
+        </p>
+        <div class="author-mini">
+          <img src="images/author.jpg" alt="Author photograph">
+          <span>By Chollom Godfrey Choji</span>
+        </div>
+        <button class="read-btn" onclick="openArticle('patient-safety')">
+          Read Article
+        </button>
+      </div>
+    </div>
+
+    <div class="article-card" data-category="Nursing Practice">
+      <div class="article-card-content">
+        <span class="category">Nursing Practice</span>
+        <h3>Importance of Nursing Documentation</h3>
+        <p>
+          Understand the principles of accurate nursing records,
+          communication and professional accountability.
+        </p>
+        <div class="author-mini">
+          <img src="images/author.jpg" alt="Author photograph">
+          <span>By Chollom Godfrey Choji</span>
+        </div>
+        <button class="read-btn" onclick="openArticle('documentation')">
+          Read Article
+        </button>
+      </div>
+    </div>
+
+    <div class="article-card" data-category="Medical Education">
+      <div class="article-card-content">
+        <span class="category">Medical Education</span>
+        <h3>Dehydration: Causes, Signs and Nursing Management</h3>
+        <p>
+          Learn about fluid loss, common clinical manifestations,
+          assessment and nursing care of patients with dehydration.
+        </p>
+        <div class="author-mini">
+          <img src="images/author.jpg" alt="Author photograph">
+          <span>By Chollom Godfrey Choji</span>
+        </div>
+        <button class="read-btn" onclick="openArticle('dehydration')">
+          Read Article
+        </button>
+      </div>
+    </div>
+
+    <div class="article-card" data-category="Medical Education">
+      <div class="article-card-content">
+        <span class="category">Medical Education</span>
+        <h3>Body Fluid and Electrolyte Balance</h3>
+        <p>
+          Explore body fluid compartments, electrolytes and the
+          importance of fluid balance in human physiology.
+        </p>
+        <div class="author-mini">
+          <img src="images/author.jpg" alt="Author photograph">
+          <span>By Chollom Godfrey Choji</span>
+        </div>
+        <button class="read-btn" onclick="openArticle('fluid-balance')">
+          Read Article
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="no-results" id="noResults">
+    No matching articles found. Try another search.
+  </div>
+
 </section>
-
-<section id="publications">
-
-<h2 style="color:#07562f;">Explore Our Publications</h2>
-
-<div class="search-area">
-  <input type="search" id="searchInput"
-    placeholder="Search nursing and health articles...">
-
-  <select id="categoryFilter">
-    <option value="all">All Categories</option>
-    <option value="fundamentals">Nursing Fundamentals</option>
-    <option value="clinical">Clinical Nursing</option>
-    <option value="physiology">Human Physiology</option>
-    <option value="safety">Patient Safety</option>
-  </select>
-</div>
-
-<div class="article-grid" id="articleGrid">
 
 <!-- ARTICLE 1 -->
-<div class="article-card" data-category="clinical"
-data-search="blood pressure hypertension hypotension systolic diastolic">
-<div class="article-card-content">
-<span class="category">Clinical Nursing</span>
-<h3>Understanding Blood Pressure: A Guide for Nursing Students</h3>
-<p>Learn about systolic and diastolic pressure, blood pressure measurement, influencing factors and nursing responsibilities.</p>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details">
-<strong>Chollom Godfrey Choji</strong>
-<span>Author | G Nurse Research Hub Nigeria</span>
-</div>
-</div>
-<button class="read-btn" onclick="openArticle('blood-pressure')">Read Article</button>
-</div>
-</div>
+
+<section class="article-page" id="blood-pressure">
+  <button class="back-btn" onclick="closeArticle()">← Back to Articles</button>
+
+  <h2>Understanding Blood Pressure: A Guide for Nurses</h2>
+
+  <div class="article-author">
+    <img src="images/author.jpg" alt="Author photograph">
+    <div>
+      <strong>Chollom Godfrey Choji</strong>
+      <p>Author | G Nurse Research Hub Nigeria</p>
+    </div>
+  </div>
+
+  <h3>Introduction</h3>
+  <p>
+    Blood pressure is the force exerted by circulating blood against
+    the walls of blood vessels, particularly the arteries. It is one
+    of the most important physiological parameters assessed in
+    clinical practice.
+  </p>
+
+  <p>
+    Nurses regularly measure blood pressure to monitor cardiovascular
+    function, identify possible abnormalities and evaluate a patient's
+    response to treatment.
+  </p>
+
+  <h3>Understanding Systolic and Diastolic Pressure</h3>
+  <p>
+    A blood pressure reading is expressed using two numbers, measured
+    in millimetres of mercury (mmHg).
+  </p>
+
+  <ul>
+    <li><strong>Systolic pressure:</strong> The pressure in the arteries
+    when the heart contracts and pumps blood.</li>
+    <li><strong>Diastolic pressure:</strong> The pressure in the arteries
+    when the heart relaxes between contractions.</li>
+  </ul>
+
+  <p>
+    For example, a reading of 120/80 mmHg means that the systolic
+    pressure is 120 mmHg and the diastolic pressure is 80 mmHg.
+  </p>
+
+  <h3>Factors That Influence Blood Pressure</h3>
+  <ul>
+    <li>Age and general health condition.</li>
+    <li>Physical activity and exercise.</li>
+    <li>Emotional stress and anxiety.</li>
+    <li>Blood volume and cardiac output.</li>
+    <li>Vascular resistance.</li>
+    <li>Medications and certain medical conditions.</li>
+  </ul>
+
+  <h3>Nursing Responsibilities During Blood Pressure Measurement</h3>
+  <ol>
+    <li>Allow the patient to rest before measurement where possible.</li>
+    <li>Position the patient comfortably with the arm supported.</li>
+    <li>Use an appropriately sized blood pressure cuff.</li>
+    <li>Ensure the cuff is positioned correctly.</li>
+    <li>Record the reading accurately.</li>
+    <li>Report abnormal readings or concerning symptoms promptly.</li>
+  </ol>
+
+  <h3>Clinical Importance</h3>
+  <p>
+    Regular blood pressure monitoring helps identify hypertension,
+    hypotension and changes in a patient's cardiovascular condition.
+    It also assists healthcare professionals in evaluating treatment
+    and planning appropriate care.
+  </p>
+
+  <h3>Conclusion</h3>
+  <p>
+    Understanding blood pressure is an essential nursing skill.
+    Accurate measurement, interpretation and documentation support
+    safe patient care and early recognition of clinical deterioration.
+  </p>
+
+  <div class="article-note">
+    Educational information only. Clinical decisions should follow
+    current professional guidelines and institutional protocols.
+  </div>
+</section>
 
 <!-- ARTICLE 2 -->
-<div class="article-card" data-category="fundamentals"
-data-search="hand hygiene infection prevention handwashing">
-<div class="article-card-content">
-<span class="category">Nursing Fundamentals</span>
-<h3>Hand Hygiene in Nursing Practice</h3>
-<p>Discover the importance of hand hygiene, proper handwashing techniques and infection prevention in healthcare settings.</p>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details">
-<strong>Chollom Godfrey Choji</strong>
-<span>Author | G Nurse Research Hub Nigeria</span>
-</div>
-</div>
-<button class="read-btn" onclick="openArticle('hand-hygiene')">Read Article</button>
-</div>
-</div>
+
+<section class="article-page" id="hand-hygiene">
+  <button class="back-btn" onclick="closeArticle()">← Back to Articles</button>
+
+  <h2>Hand Hygiene in Healthcare Settings</h2>
+
+  <div class="article-author">
+    <img src="images/author.jpg" alt="Author photograph">
+    <div>
+      <strong>Chollom Godfrey Choji</strong>
+      <p>Author | G Nurse Research Hub Nigeria</p>
+    </div>
+  </div>
+
+  <h3>Introduction</h3>
+  <p>
+    Hand hygiene is one of the most effective measures for preventing
+    the spread of microorganisms in healthcare settings. It involves
+    cleaning the hands with soap and water or an appropriate
+    alcohol-based hand rub.
+  </p>
+
+  <h3>Why Hand Hygiene Is Important</h3>
+  <ul>
+    <li>Reduces the transmission of harmful microorganisms.</li>
+    <li>Protects patients from healthcare-associated infections.</li>
+    <li>Protects healthcare workers and visitors.</li>
+    <li>Supports infection prevention and control.</li>
+    <li>Promotes a safer healthcare environment.</li>
+  </ul>
+
+  <h3>Methods of Hand Hygiene</h3>
+
+  <p><strong>1. Handwashing with soap and water</strong></p>
+  <p>
+    This method physically removes dirt, organic materials and
+    microorganisms. It is particularly important when hands are
+    visibly dirty or contaminated.
+  </p>
+
+  <p><strong>2. Alcohol-based hand rub</strong></p>
+  <p>
+    Alcohol-based hand rub is useful when hands are not visibly soiled.
+    It should be applied according to the product instructions and
+    rubbed over all hand surfaces until dry.
+  </p>
+
+  <h3>Important Moments for Hand Hygiene</h3>
+  <ol>
+    <li>Before touching a patient.</li>
+    <li>Before a clean or aseptic procedure.</li>
+    <li>After a procedure or body fluid exposure risk.</li>
+    <li>After touching a patient.</li>
+    <li>After touching the patient's surroundings.</li>
+  </ol>
+
+  <h3>Common Areas Often Missed</h3>
+  <ul>
+    <li>Thumbs.</li>
+    <li>Fingertips and nails.</li>
+    <li>Spaces between the fingers.</li>
+    <li>Backs of the hands.</li>
+    <li>Wrists.</li>
+  </ul>
+
+  <h3>Role of Nurses in Hand Hygiene</h3>
+  <p>
+    Nurses should practise hand hygiene consistently, educate patients
+    and visitors, encourage colleagues to follow infection prevention
+    procedures and report inadequate hand hygiene facilities.
+  </p>
+
+  <h3>Conclusion</h3>
+  <p>
+    Hand hygiene is a simple but powerful infection prevention measure.
+    Consistent practice helps protect patients, healthcare workers
+    and the wider community.
+  </p>
+
+  <div class="article-note">
+    Follow the infection prevention and control guidelines of your
+    healthcare facility.
+  </div>
+</section>
 
 <!-- ARTICLE 3 -->
-<div class="article-card" data-category="clinical"
-data-search="vital signs temperature pulse respiration">
-<div class="article-card-content">
-<span class="category">Clinical Nursing</span>
-<h3>Vital Signs: Understanding the Four Main Clinical Observations</h3>
-<p>An introduction to temperature, pulse, respiratory rate and blood pressure, including their clinical importance.</p>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details">
-<strong>Chollom Godfrey Choji</strong>
-<span>Author | G Nurse Research Hub Nigeria</span>
-</div>
-</div>
-<button class="read-btn" onclick="openArticle('vital-signs')">Read Article</button>
-</div>
-</div>
 
-<!-- ARTICLE 4 -->
-<div class="article-card" data-category="safety"
-data-search="patient safety nursing medical errors">
-<div class="article-card-content">
-<span class="category">Patient Safety</span>
-<h3>Patient Safety in Nursing Practice</h3>
-<p>Understand the principles of patient safety, risk reduction, prevention of errors and quality healthcare delivery.</p>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details">
-<strong>Chollom Godfrey Choji</strong>
-<span>Author | G Nurse Research Hub Nigeria</span>
-</div>
-</div>
-<button class="read-btn" onclick="openArticle('patient-safety')">Read Article</button>
-</div>
-</div>
+<section class="article-page" id="vital-signs">
+  <button class="back-btn" onclick="closeArticle()">← Back to Articles</button>
+
+  <h2>Vital Signs: Assessment and Clinical Importance</h2>
+
+  <div class="article-author">
+    <img src="images/author.jpg" alt="Author photograph">
+    <div>
+      <strong>Chollom Godfrey Choji</strong>
+      <p>Author | G Nurse Research Hub Nigeria</p>
+    </div>
+  </div>
+
+  <h3>Introduction</h3>
+  <p>
+    Vital signs are measurable indicators of the body's basic
+    physiological functions. They provide important information
+    about a patient's health status and can help identify early
+    signs of deterioration.
+  </p>
+
+  <h3>The Major Vital Signs</h3>
+
+  <p><strong>1. Body Temperature</strong></p>
+  <p>
+    Body temperature reflects the balance between heat production
+    and heat loss. It may be measured using appropriate thermometers
+    at different body sites.
+  </p>
+
+  <p><strong>2. Pulse Rate</strong></p>
+  <p>
+    The pulse represents the expansion of an artery as blood is
+    pumped through it. Nurses assess its rate, rhythm and volume.
+  </p>
+
+  <p><strong>3. Respiratory Rate</strong></p>
+  <p>
+    Respiratory rate refers to the number of breaths taken in one
+    minute. Nurses observe breathing rate, rhythm, depth and effort.
+  </p>
+
+  <p><strong>4. Blood Pressure</strong></p>
+  <p>
+    Blood pressure measures the force of blood against arterial
+    walls. It is recorded as systolic over diastolic pressure.
+  </p>
+
+  <p><strong>5. Oxygen Saturation</strong></p>
+  <p>
+    Oxygen saturation estimates the percentage of haemoglobin
+    carrying oxygen in the blood, commonly measured with a pulse
+    oximeter.
+  </p>
+
+  <h3>Importance of Vital Signs Assessment</h3>
+  <ul>
+    <li>Helps establish a patient's baseline condition.</li>
+    <li>Supports early recognition of deterioration.</li>
+    <li>Helps evaluate responses to treatment.</li>
+    <li>Supports clinical decision-making.</li>
+    <li>Provides information for nursing documentation.</li>
+  </ul>
+
+  <h3>Nursing Responsibilities</h3>
+  <ul>
+    <li>Use appropriate and functioning equipment.</li>
+    <li>Explain procedures to patients where appropriate.</li>
+    <li>Measure and record observations accurately.</li>
+    <li>Compare results with previous observations.</li>
+    <li>Escalate abnormal findings promptly.</li>
+  </ul>
+
+  <h3>Conclusion</h3>
+  <p>
+    Accurate vital signs assessment is fundamental to nursing practice.
+    It supports patient monitoring, clinical communication and the
+    early identification of changes in health status.
+  </p>
+
+  <div class="article-note">
+    Interpret vital signs using the patient's age, clinical condition
+    and applicable clinical guidelines.
+  </div>
+</section>
+
+<!-- PART 2 CONTINUES BELOW -->
+  <!-- ARTICLE 4 -->
+
+<section class="article-page" id="patient-safety">
+  <button class="back-btn" onclick="closeArticle()">← Back to Articles</button>
+
+  <h2>Patient Safety in Nursing Practice</h2>
+
+  <div class="article-author">
+    <img src="images/author.jpg" alt="Author photograph">
+    <div>
+      <strong>Chollom Godfrey Choji</strong>
+      <p>Author | G Nurse Research Hub Nigeria</p>
+    </div>
+  </div>
+
+  <h3>Introduction</h3>
+  <p>
+    Patient safety refers to the prevention of avoidable harm and the
+    reduction of risks associated with healthcare delivery. It is a
+    fundamental responsibility of every healthcare professional.
+  </p>
+
+  <h3>Importance of Patient Safety</h3>
+  <ul>
+    <li>Reduces preventable patient injuries.</li>
+    <li>Improves the quality of healthcare delivery.</li>
+    <li>Promotes trust between patients and healthcare workers.</li>
+    <li>Reduces medication-related errors.</li>
+    <li>Supports better patient outcomes.</li>
+  </ul>
+
+  <h3>Common Patient Safety Risks</h3>
+  <ul>
+    <li>Medication administration errors.</li>
+    <li>Patient falls.</li>
+    <li>Healthcare-associated infections.</li>
+    <li>Incorrect patient identification.</li>
+    <li>Communication failures.</li>
+    <li>Pressure injuries.</li>
+  </ul>
+
+  <h3>Strategies for Improving Patient Safety</h3>
+  <p><strong>1. Correct Patient Identification</strong></p>
+  <p>
+    Nurses should use approved patient identifiers before medication
+    administration, procedures and other clinical interventions.
+  </p>
+
+  <p><strong>2. Safe Medication Administration</strong></p>
+  <p>
+    Medication should be administered according to the prescription
+    and institutional policies. Nurses should verify the medication,
+    patient, dose, route, time and relevant documentation.
+  </p>
+
+  <p><strong>3. Infection Prevention</strong></p>
+  <p>
+    Proper hand hygiene, appropriate use of personal protective
+    equipment and safe handling of clinical materials help reduce
+    infection risks.
+  </p>
+
+  <p><strong>4. Fall Prevention</strong></p>
+  <p>
+    Nurses should assess patients for fall risks, keep frequently
+    used items accessible and follow appropriate safety precautions.
+  </p>
+
+  <p><strong>5. Effective Communication</strong></p>
+  <p>
+    Accurate communication during handovers and clinical discussions
+    helps prevent misunderstandings and supports continuity of care.
+  </p>
+
+  <h3>Role of Nurses in Patient Safety</h3>
+  <ul>
+    <li>Observe patients and identify changes in their condition.</li>
+    <li>Follow clinical guidelines and institutional policies.</li>
+    <li>Report incidents and potential hazards.</li>
+    <li>Educate patients about their care.</li>
+    <li>Maintain accurate clinical documentation.</li>
+  </ul>
+
+  <h3>Conclusion</h3>
+  <p>
+    Patient safety requires continuous attention, teamwork and
+    professional accountability. Nurses play a central role in
+    preventing avoidable harm and improving healthcare quality.
+  </p>
+
+  <div class="article-note">
+    Follow the patient safety policies and clinical procedures
+    approved by your healthcare institution.
+  </div>
+</section>
+
 
 <!-- ARTICLE 5 -->
-<div class="article-card" data-category="fundamentals"
-data-search="nursing documentation records reports">
-<div class="article-card-content">
-<span class="category">Nursing Fundamentals</span>
-<h3>Nursing Documentation: Principles and Professional Responsibilities</h3>
-<p>Explore accurate nursing records, documentation standards, confidentiality and professional accountability.</p>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details">
-<strong>Chollom Godfrey Choji</strong>
-<span>Author | G Nurse Research Hub Nigeria</span>
-</div>
-</div>
-<button class="read-btn" onclick="openArticle('documentation')">Read Article</button>
-</div>
-</div>
+
+<section class="article-page" id="documentation">
+  <button class="back-btn" onclick="closeArticle()">← Back to Articles</button>
+
+  <h2>Importance of Nursing Documentation</h2>
+
+  <div class="article-author">
+    <img src="images/author.jpg" alt="Author photograph">
+    <div>
+      <strong>Chollom Godfrey Choji</strong>
+      <p>Author | G Nurse Research Hub Nigeria</p>
+    </div>
+  </div>
+
+  <h3>Introduction</h3>
+  <p>
+    Nursing documentation refers to the systematic recording of
+    patient assessments, nursing interventions, observations,
+    treatments and responses to care.
+  </p>
+
+  <p>
+    It is an essential part of professional nursing practice because
+    it provides a written account of the care delivered and supports
+    communication among members of the healthcare team.
+  </p>
+
+  <h3>Importance of Nursing Documentation</h3>
+  <ul>
+    <li>Supports continuity of care.</li>
+    <li>Promotes communication among healthcare professionals.</li>
+    <li>Provides evidence of care delivered.</li>
+    <li>Supports clinical decision-making.</li>
+    <li>Helps with quality improvement and audits.</li>
+    <li>May serve as a legal record.</li>
+  </ul>
+
+  <h3>Principles of Good Nursing Documentation</h3>
+  <ul>
+    <li><strong>Accuracy:</strong> Information should reflect what was
+    actually observed, assessed or performed.</li>
+    <li><strong>Completeness:</strong> Relevant details should be
+    included without leaving important gaps.</li>
+    <li><strong>Timeliness:</strong> Entries should be made as soon
+    as reasonably possible after care is provided.</li>
+    <li><strong>Clarity:</strong> Records should be clear, readable
+    and understandable.</li>
+    <li><strong>Objectivity:</strong> Document factual observations
+    rather than unsupported personal opinions.</li>
+    <li><strong>Confidentiality:</strong> Patient information must
+    be protected from unauthorised access.</li>
+  </ul>
+
+  <h3>What Should Be Documented?</h3>
+  <ul>
+    <li>Patient assessment findings.</li>
+    <li>Vital signs and relevant observations.</li>
+    <li>Nursing diagnoses and care plans where applicable.</li>
+    <li>Nursing interventions and procedures performed.</li>
+    <li>Medications administered and relevant responses.</li>
+    <li>Patient education and communication.</li>
+    <li>Changes in the patient's condition.</li>
+    <li>Reports made to other healthcare professionals.</li>
+  </ul>
+
+  <h3>Characteristics of Effective Documentation</h3>
+  <p>
+    Effective documentation should be factual, organised, legible,
+    dated and timed according to institutional requirements.
+    Approved abbreviations should be used appropriately.
+  </p>
+
+  <h3>Common Documentation Errors</h3>
+  <ul>
+    <li>Recording care before it has been provided.</li>
+    <li>Leaving important information out of the record.</li>
+    <li>Using unclear or unapproved abbreviations.</li>
+    <li>Making assumptions instead of recording facts.</li>
+    <li>Failing to record a patient's response to care.</li>
+    <li>Altering records improperly.</li>
+  </ul>
+
+  <h3>Professional and Legal Responsibilities</h3>
+  <p>
+    Nurses are responsible for ensuring that their documentation
+    is truthful, accurate and consistent with professional standards.
+    Patient records should be handled confidentially and corrected
+    only according to approved procedures.
+  </p>
+
+  <h3>Conclusion</h3>
+  <p>
+    Nursing documentation is not simply paperwork. It is an important
+    professional responsibility that supports safe patient care,
+    communication, accountability and continuity of treatment.
+  </p>
+
+  <div class="article-note">
+    Documentation practices should comply with applicable nursing
+    regulations, privacy requirements and institutional policies.
+  </div>
+</section>
+
 
 <!-- ARTICLE 6 -->
-<div class="article-card" data-category="clinical"
-data-search="dehydration fluid loss signs symptoms management">
-<div class="article-card-content">
-<span class="category">Clinical Nursing</span>
-<h3>Dehydration: Causes, Signs, Assessment and Nursing Management</h3>
-<p>Learn how dehydration develops, its clinical manifestations, assessment and nursing interventions.</p>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details">
-<strong>Chollom Godfrey Choji</strong>
-<span>Author | G Nurse Research Hub Nigeria</span>
-</div>
-</div>
-<button class="read-btn" onclick="openArticle('dehydration')">Read Article</button>
-</div>
-</div>
+
+<section class="article-page" id="dehydration">
+  <button class="back-btn" onclick="closeArticle()">← Back to Articles</button>
+
+  <h2>Dehydration: Causes, Signs and Nursing Management</h2>
+
+  <div class="article-author">
+    <img src="images/author.jpg" alt="Author photograph">
+    <div>
+      <strong>Chollom Godfrey Choji</strong>
+      <p>Author | G Nurse Research Hub Nigeria</p>
+    </div>
+  </div>
+
+  <h3>Introduction</h3>
+  <p>
+    Dehydration occurs when the body loses more water than it takes
+    in, resulting in a deficit of body fluid. It can affect normal
+    physiological processes and may become serious if not recognised
+    and managed appropriately.
+  </p>
+
+  <h3>Causes of Dehydration</h3>
+  <ul>
+    <li>Excessive sweating.</li>
+    <li>Persistent vomiting.</li>
+    <li>Diarrhoea.</li>
+    <li>Inadequate fluid intake.</li>
+    <li>Fever and increased body temperature.</li>
+    <li>Excessive urination.</li>
+    <li>Some medications and medical conditions.</li>
+  </ul>
+
+  <h3>Signs and Symptoms</h3>
+  <ul>
+    <li>Thirst.</li>
+    <li>Dry mouth and tongue.</li>
+    <li>Reduced urine output.</li>
+    <li>Dark-coloured urine.</li>
+    <li>Dizziness or weakness.</li>
+    <li>Sunken eyes in some patients.</li>
+    <li>Rapid pulse.</li>
+    <li>Low blood pressure in more severe cases.</li>
+    <li>Confusion or altered consciousness in severe dehydration.</li>
+  </ul>
+
+  <h3>Assessment of a Patient with Dehydration</h3>
+  <p>
+    Nursing assessment should include the patient's history of
+    fluid intake and losses, vital signs, general appearance,
+    urine output and relevant clinical findings.
+  </p>
+
+  <p>
+    Monitoring intake and output can help healthcare professionals
+    evaluate the patient's fluid balance.
+  </p>
+
+  <h3>Nursing Management</h3>
+  <ol>
+    <li>Assess the patient's hydration status.</li>
+    <li>Monitor vital signs as clinically indicated.</li>
+    <li>Monitor fluid intake and output.</li>
+    <li>Encourage appropriate oral fluid intake when safe.</li>
+    <li>Administer prescribed fluids as directed.</li>
+    <li>Observe for worsening symptoms.</li>
+    <li>Report serious abnormalities promptly.</li>
+    <li>Educate patients on preventing excessive fluid loss.</li>
+  </ol>
+
+  <h3>Prevention</h3>
+  <ul>
+    <li>Maintain adequate fluid intake.</li>
+    <li>Replace fluids lost through sweating, vomiting or diarrhoea.</li>
+    <li>Seek medical attention when symptoms are severe or persistent.</li>
+    <li>Pay particular attention to children and older adults.</li>
+  </ul>
+
+  <h3>Conclusion</h3>
+  <p>
+    Dehydration is a common clinical problem that requires early
+    recognition and appropriate management. Nurses contribute
+    significantly through assessment, monitoring, fluid management
+    and patient education.
+  </p>
+
+  <div class="article-note">
+    Severe dehydration requires urgent clinical assessment.
+    Fluid replacement should be appropriate to the patient's
+    condition and clinical prescription.
+  </div>
+</section>
+
 
 <!-- ARTICLE 7 -->
-<div class="article-card" data-category="physiology"
-data-search="body fluid electrolyte balance sodium potassium chloride calcium dextrose iv fluids">
-<div class="article-card-content">
-<span class="category">Human Physiology</span>
-<h3>Body Fluid and Electrolyte Balance: A Comprehensive Nursing Guide</h3>
-<p>Understand body fluid compartments, electrolytes, fluid calculations, IV solutions, imbalances and nursing management.</p>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details">
-<strong>Chollom Godfrey Choji</strong>
-<span>Author | G Nurse Research Hub Nigeria</span>
-</div>
-</div>
-<button class="read-btn" onclick="openArticle('fluid-balance')">Read Article</button>
-</div>
-</div>
 
-</div>
-<p id="noResults" class="hidden" style="padding:20px;">No matching articles found.</p>
+<section class="article-page" id="fluid-balance">
+  <button class="back-btn" onclick="closeArticle()">← Back to Articles</button>
+
+  <h2>Body Fluid and Electrolyte Balance</h2>
+
+  <div class="article-author">
+    <img src="images/author.jpg" alt="Author photograph">
+    <div>
+      <strong>Chollom Godfrey Choji</strong>
+      <p>Author | G Nurse Research Hub Nigeria</p>
+    </div>
+  </div>
+
+  <h3>Introduction</h3>
+  <p>
+    Water and electrolytes are essential for normal body functioning.
+    They help maintain blood circulation, nerve transmission, muscle
+    contraction, temperature regulation and cellular activities.
+  </p>
+
+  <p>
+    Fluid and electrolyte balance refers to the maintenance of
+    appropriate amounts and concentrations of water and dissolved
+    substances within the body.
+  </p>
+
+  <h3>Body Fluid Compartments</h3>
+
+  <p><strong>1. Intracellular Fluid (ICF)</strong></p>
+  <p>
+    Intracellular fluid is the fluid found inside body cells. It
+    represents approximately two-thirds of total body water in
+    a typical healthy adult.
+  </p>
+
+  <p><strong>2. Extracellular Fluid (ECF)</strong></p>
+  <p>
+    Extracellular fluid is the fluid found outside the cells.
+    It includes:
+  </p>
+  <ul>
+    <li><strong>Interstitial fluid:</strong> Fluid surrounding body cells.</li>
+    <li><strong>Intravascular fluid:</strong> The fluid component of blood
+    found within blood vessels, mainly plasma.</li>
+    <li><strong>Transcellular fluid:</strong> Specialised fluid in spaces
+    such as cerebrospinal, synovial and certain other body cavities.</li>
+  </ul>
+
+  <h3>Major Body Electrolytes</h3>
+  <ul>
+    <li><strong>Sodium (Na⁺):</strong> The major cation of extracellular
+    fluid. It plays an important role in fluid balance and nerve function.</li>
+    <li><strong>Potassium (K⁺):</strong> The major cation of intracellular
+    fluid. It is essential for normal muscle and cardiac function.</li>
+    <li><strong>Calcium (Ca²⁺):</strong> Important for bone structure,
+    muscle contraction and blood clotting.</li>
+    <li><strong>Magnesium (Mg²⁺):</strong> Supports enzyme activity,
+    nerve function and muscle function.</li>
+    <li><strong>Chloride (Cl⁻):</strong> The major extracellular anion.
+    It contributes to fluid and acid-base balance.</li>
+    <li><strong>Bicarbonate (HCO₃⁻):</strong> Helps regulate the body's
+    acid-base balance.</li>
+    <li><strong>Phosphate:</strong> Important in energy production,
+    cellular function and bone structure.</li>
+  </ul>
+
+  <h3>Functions of Body Fluids</h3>
+  <ul>
+    <li>Transport nutrients and waste products.</li>
+    <li>Maintain blood volume and circulation.</li>
+    <li>Regulate body temperature.</li>
+    <li>Support digestion and absorption.</li>
+    <li>Provide a medium for cellular chemical reactions.</li>
+    <li>Support normal nerve and muscle activity.</li>
+  </ul>
+
+  <h3>Mechanisms That Regulate Fluid Balance</h3>
+  <p>
+    The kidneys play a major role in regulating water and electrolyte
+    levels by adjusting urine production and composition.
+  </p>
+
+  <p>
+    Hormones such as antidiuretic hormone (ADH) and aldosterone also
+    contribute to fluid regulation. Thirst mechanisms help the body
+    respond to changes in water balance.
+  </p>
+
+  <h3>Fluid Imbalance</h3>
+  <p>
+    Fluid imbalance occurs when fluid intake and output are not
+    appropriately balanced.
+  </p>
+
+  <p><strong>Fluid volume deficit:</strong> Occurs when the body loses
+  more fluid than it receives.</p>
+
+  <p><strong>Fluid volume excess:</strong> Occurs when the body retains
+  more fluid than it can appropriately manage.</p>
+
+  <h3>Common Signs of Fluid Imbalance</h3>
+  <ul>
+    <li>Changes in body weight.</li>
+    <li>Changes in urine output.</li>
+    <li>Abnormal blood pressure.</li>
+    <li>Oedema or swelling.</li>
+    <li>Thirst and dry mucous membranes.</li>
+    <li>Changes in pulse rate.</li>
+    <li>Changes in laboratory electrolyte results.</li>
+  </ul>
+
+  <h3>Nursing Responsibilities</h3>
+  <ul>
+    <li>Monitor fluid intake and output.</li>
+    <li>Measure and document body weight as indicated.</li>
+    <li>Assess for oedema and signs of dehydration.</li>
+    <li>Monitor relevant laboratory results.</li>
+    <li>Observe for changes in vital signs.</li>
+    <li>Administer prescribed fluids and medications safely.</li>
+    <li>Report significant abnormalities promptly.</li>
+  </ul>
+
+  <h3>Conclusion</h3>
+  <p>
+    Fluid and electrolyte balance is essential for life and normal
+    physiological functioning. Nurses need a sound understanding
+    of fluid compartments, electrolytes and the signs of imbalance
+    to provide safe and effective patient care.
+  </p>
+
+  <div class="article-note">
+    This article is for educational purposes. Patient-specific fluid
+    and electrolyte management requires clinical assessment and
+    appropriate professional guidance.
+  </div>
 </section>
 
-<!-- FULL ARTICLE SECTIONS -->
 
-<section class="full-article" id="blood-pressure">
-<button class="back-btn" onclick="backToArticles()">← Back to Publications</button>
-<h2>Understanding Blood Pressure: A Guide for Nursing Students</h2>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details"><strong>Chollom Godfrey Choji</strong><span>Author | G Nurse Research Hub Nigeria</span></div>
-</div>
+</main>
 
-<h3>Introduction</h3>
-<p>Blood pressure is the force exerted by circulating blood against the walls of blood vessels, particularly the arteries. It is one of the essential clinical observations used to assess cardiovascular function and general health.</p>
+<footer>
+  <p><strong>G Nurse Research Hub Nigeria</strong></p>
+  <p>Promoting Nursing Knowledge, Research and Professional Excellence.</p>
+  <p>
+    Contact:
+    <a href="mailto:gnurseresearchhub@gmail.com">
+      gnurseresearchhub@gmail.com
+    </a>
+  </p>
+  <p>© 2026 G Nurse Research Hub Nigeria. All rights reserved.</p>
+</footer>
 
-<h3>Components of Blood Pressure</h3>
-<p><strong>Systolic pressure:</strong> The pressure within the arteries when the ventricles contract and pump blood into circulation.</p>
-<p><strong>Diastolic pressure:</strong> The pressure within the arteries when the heart relaxes between contractions.</p>
-<p>A blood pressure reading is expressed in millimetres of mercury (mmHg). For example, 120/80 mmHg represents a systolic pressure of 120 and a diastolic pressure of 80.</p>
 
-<h3>Factors Affecting Blood Pressure</h3>
-<ul>
-<li>Cardiac output.</li>
-<li>Peripheral vascular resistance.</li>
-<li>Blood volume.</li>
-<li>Blood viscosity.</li>
-<li>Age and physical activity.</li>
-<li>Stress, medications and underlying diseases.</li>
-</ul>
+<script>
 
-<h3>Hypertension and Hypotension</h3>
-<p>Hypertension refers to persistently elevated arterial blood pressure. Hypotension refers to blood pressure that is abnormally low in a clinical context and may compromise organ perfusion.</p>
+/* OPEN THE SELECTED ARTICLE */
 
-<h3>Nursing Responsibilities</h3>
-<ul>
-<li>Use an appropriately sized blood pressure cuff.</li>
-<li>Allow the patient to rest before measurement when possible.</li>
-<li>Position the patient correctly.</li>
-<li>Record and report abnormal readings.</li>
-<li>Observe for symptoms such as dizziness, chest pain or shortness of breath.</li>
-</ul>
-</section>
+function openArticle(articleId) {
 
-<section class="full-article" id="hand-hygiene">
-<button class="back-btn" onclick="backToArticles()">← Back to Publications</button>
-<h2>Hand Hygiene in Nursing Practice</h2>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details"><strong>Chollom Godfrey Choji</strong><span>Author | G Nurse Research Hub Nigeria</span></div>
-</div>
+  const articlesList = document.getElementById("articlesList");
 
-<h3>Introduction</h3>
-<p>Hand hygiene is one of the most important measures for preventing the transmission of microorganisms in healthcare environments. Nurses come into contact with patients, equipment and potentially contaminated surfaces throughout their duties.</p>
+  const allArticles = document.querySelectorAll(".article-page");
 
-<h3>Importance of Hand Hygiene</h3>
-<ul>
-<li>Reduces the spread of infection.</li>
-<li>Protects patients and healthcare workers.</li>
-<li>Prevents healthcare-associated infections.</li>
-<li>Promotes safe clinical practice.</li>
-</ul>
+  const selectedArticle = document.getElementById(articleId);
 
-<h3>Methods of Hand Hygiene</h3>
-<p><strong>Handwashing with soap and water:</strong> Appropriate when hands are visibly dirty or contaminated and in situations where soap and water are specifically recommended.</p>
-<p><strong>Alcohol-based hand rub:</strong> Suitable for routine hand decontamination when hands are not visibly soiled and the product is appropriate for the situation.</p>
+  if (!selectedArticle) {
+    alert("Sorry, this article could not be found.");
+    return;
+  }
 
-<h3>Important Moments for Hand Hygiene</h3>
-<ul>
-<li>Before touching a patient.</li>
-<li>Before a clean or aseptic procedure.</li>
-<li>After body fluid exposure risk.</li>
-<li>After touching a patient.</li>
-<li>After touching the patient's surroundings.</li>
-</ul>
+  articlesList.style.display = "none";
 
-<h3>Nursing Responsibilities</h3>
-<p>Nurses should perform hand hygiene at the appropriate moments, maintain short clean fingernails, follow facility infection-control policies and educate patients and visitors about hand hygiene.</p>
-</section>
+  allArticles.forEach(function(article) {
+    article.style.display = "none";
+  });
 
-<section class="full-article" id="vital-signs">
-<button class="back-btn" onclick="backToArticles()">← Back to Publications</button>
-<h2>Vital Signs: Understanding the Four Main Clinical Observations</h2>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details"><strong>Chollom Godfrey Choji</strong><span>Author | G Nurse Research Hub Nigeria</span></div>
-</div>
+  selectedArticle.style.display = "block";
 
-<h3>Introduction</h3>
-<p>Vital signs are measurements that provide information about the body's essential physiological functions. They help healthcare professionals assess a patient's condition and identify changes that may require intervention.</p>
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
 
-<h3>The Four Main Vital Signs</h3>
-<ol>
-<li><strong>Body temperature:</strong> Indicates the body's thermal state.</li>
-<li><strong>Pulse:</strong> Represents the arterial pulse generated by the heartbeat.</li>
-<li><strong>Respiratory rate:</strong> The number of breaths taken per minute.</li>
-<li><strong>Blood pressure:</strong> The force of blood against arterial walls.</li>
-</ol>
+}
 
-<h3>Additional Observation: Oxygen Saturation</h3>
-<p>Oxygen saturation, commonly measured using a pulse oximeter, estimates the percentage of haemoglobin carrying oxygen in the blood. It is an important additional observation in many clinical settings.</p>
 
-<h3>Nursing Responsibilities</h3>
-<ul>
-<li>Use appropriate equipment and techniques.</li>
-<li>Observe the patient's general appearance.</li>
-<li>Record findings accurately.</li>
-<li>Compare results with previous observations.</li>
-<li>Escalate concerning changes promptly.</li>
-</ul>
-<p>Normal ranges vary with age, clinical condition and individual circumstances. Always use appropriate clinical reference ranges and facility protocols.</p>
-</section>
+/* RETURN TO THE ARTICLES LIST */
 
-<section class="full-article" id="patient-safety">
-<button class="back-btn" onclick="backToArticles()">← Back to Publications</button>
-<h2>Patient Safety in Nursing Practice</h2>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details"><strong>Chollom Godfrey Choji</strong><span>Author | G Nurse Research Hub Nigeria</span></div>
-</div>
+function closeArticle() {
 
-<h3>Introduction</h3>
-<p>Patient safety refers to preventing avoidable harm to patients during healthcare delivery. It is a fundamental responsibility shared by all healthcare professionals.</p>
+  const articlesList = document.getElementById("articlesList");
 
-<h3>Common Patient Safety Risks</h3>
-<ul>
-<li>Medication errors.</li>
-<li>Patient falls.</li>
-<li>Healthcare-associated infections.</li>
-<li>Incorrect patient identification.</li>
-<li>Communication failures.</li>
-<li>Pressure injuries.</li>
-</ul>
+  const allArticles = document.querySelectorAll(".article-page");
 
-<h3>Measures for Improving Patient Safety</h3>
-<ul>
-<li>Confirm patient identity before procedures and medication administration.</li>
-<li>Follow medication safety procedures.</li>
-<li>Maintain proper hand hygiene.</li>
-<li>Communicate clearly during handovers.</li>
-<li>Assess fall risks and take preventive measures.</li>
-<li>Document care accurately.</li>
-<li>Report incidents and near misses according to facility policy.</li>
-</ul>
+  allArticles.forEach(function(article) {
+    article.style.display = "none";
+  });
 
-<h3>The Role of the Nurse</h3>
-<p>Nurses are central to patient safety because they provide continuous patient observation, administer treatments, identify risks and coordinate care. They should advocate for patients and promptly report unsafe conditions.</p>
-</section>
+  articlesList.style.display = "block";
 
-<section class="full-article" id="documentation">
-<button class="back-btn" onclick="backToArticles()">← Back to Publications</button>
-<h2>Nursing Documentation: Principles and Professional Responsibilities</h2>
-<div class="author-profile">
-<img src="images/author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
-<div class="author-details"><strong>Chollom Godfrey Choji</strong><span>Author | G Nurse Research Hub Nigeria</span></div>
-</div>
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
 
-<h3>Introduction</h3>
-<p>Nursing documentation is the written or electronic record of a patient's assessment, care, treatment, response and progress. It is an essential part of professional nursing practice and communication among healthcare workers.</p>
+}
 
-<h3>Importance of Nursing Documentation</h3>
-<ul>
-<li>Supports continuity of care.</li>
-<li>Promotes communication among healthcare professionals.</li>
-<li>Provides evidence of care delivered.</li>
-<li>Supports clinical decision-making.</li>
 
-<li>Helps with quality improvement and audits.</li>
-<li>May serve as a legal record.</li>
-</ul>
+/* SEARCH AND CATEGORY FILTER */
 
-<h3>Principles of Good Documentation</h3>
-<ul>
-<li><strong>Accuracy:</strong> Record facts and observations correctly.</li>
-<li><strong>Completeness:</strong> Include all relevant patient information.</li>
-<li><strong>Timeliness:</strong> Document care as soon as possible after it is provided.</li>
-<li><strong>Clarity:</strong> Use clear and professional language.</li>
-<li><strong>Objectivity:</strong> Record observed facts rather than personal assumptions.</li>
-<li><strong>Confidentiality:</strong> Protect patients' personal and medical information.</li>
-</ul>
+function filterArticles() {
 
-<h3>What Should Be Documented?</h3>
-<p>Nursing documentation should include relevant information about the patient's condition and care, such as:</p>
-<ul>
-<li>Patient assessment and observations.</li>
-<li>Vital signs and other clinical measurements.</li>
-<li>Nursing interventions and procedures performed.</li>
-<li>Medications administered and the patient's response.</li>
-<li>Changes in the patient's condition.</li>
-<li>Patient education and counselling.</li>
-<li>Communication with other healthcare professionals.</li>
-<li>Referrals and follow-up care.</li>
-</ul>
+  const searchInput = document.getElementById("searchInput");
 
-<h3>Characteristics of Effective Nursing Documentation</h3>
-<p>Good nursing documentation should be factual, accurate, organised, legible, dated and timed. It should identify the person making the entry and follow the documentation standards of the healthcare institution.</p>
+  const categoryFilter = document.getElementById("categoryFilter");
 
-<h3>Common Documentation Errors</h3>
-<ul>
-<li>Recording information inaccurately.</li>
-<li>Leaving important sections incomplete.</li>
-<li>Documenting care before it has been provided.</li>
-<li>Using unclear or unapproved abbreviations.</li>
-<li>Failing to record changes in a patient's condition.</li>
-<li>Altering records improperly.</li>
-</ul>
+  const searchText = searchInput.value.toLowerCase().trim();
 
-<h3>Professional and Legal Responsibilities</h3>
-<p>Nurses have a professional responsibility to maintain accurate and confidential patient records. Documentation should never be falsified, and nurses should not record procedures or medications that were not actually provided. Any correction must follow the approved procedure of the healthcare facility.</p>
+  const selectedCategory = categoryFilter.value;
 
-<h3>Conclusion</h3>
-<p>Nursing documentation is an essential part of professional nursing practice. Accurate and timely records support continuity of care, effective communication, patient safety and professional accountability. Every nurse should develop good documentation habits and follow established professional standards.</p>
+  const cards = document.querySelectorAll(".article-card");
 
-<div class="note">
-<strong>Educational Notice:</strong> This article is intended for educational purposes. Nurses should follow their professional regulatory requirements and the documentation policies of their healthcare institutions.
-</div>
-</section>
+  let visibleCount = 0;
 
-<!-- End of Nursing Documentation Article -->
+  cards.forEach(function(card) {
+
+    const cardText = card.innerText.toLowerCase();
+
+    const cardCategory = card.getAttribute("data-category");
+
+    const matchesSearch = cardText.includes(searchText);
+
+    const matchesCategory =
+      selectedCategory === "all" ||
+      cardCategory === selectedCategory;
+
+    if (matchesSearch && matchesCategory) {
+
+      card.style.display = "block";
+      visibleCount++;
+
+    } else {
+
+      card.style.display = "none";
+
+    }
+
+  });
+
+  document.getElementById("noResults").style.display =
+    visibleCount === 0 ? "block" : "none";
+
+}
+
+</script>
+
 </body>
-</html>
+  </html>
