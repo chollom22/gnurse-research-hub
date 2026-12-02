@@ -304,22 +304,25 @@ footer a {
 }
 
 @media print {
+
   body * {
-    visibility: hidden;
+    visibility: hidden !important;
   }
 
-  .article-page,
-  .article-page * {
-    visibility: visible;
+  .article-page.printing,
+  .article-page.printing * {
+    visibility: visible !important;
   }
 
-  .article-page {
+  .article-page.printing {
     display: block !important;
     position: absolute;
     left: 0;
     top: 0;
     width: 100%;
+    background: white;
     box-shadow: none;
+    padding: 15px;
   }
 
   .back-btn,
@@ -329,6 +332,7 @@ footer a {
   header {
     display: none !important;
   }
+
 }
 </style>
 </head>
@@ -1426,27 +1430,35 @@ function filterArticles() {
     visibleCount === 0 ? "block" : "none";
 
 }
-  function printArticle(button) {
-  const article = button.closest(".article-page");
+function printArticle(button) {
 
-  if (!article) return;
+  const selectedArticle = button.closest(".article-page");
 
-  document.querySelectorAll(".article-page").forEach(function(item) {
-    item.dataset.previousDisplay = item.style.display;
-    item.style.display = "none";
+  if (!selectedArticle) {
+    alert("Article not found.");
+    return;
+  }
+
+  // Remove printing class from all articles
+  document.querySelectorAll(".article-page").forEach(function(article) {
+    article.classList.remove("printing");
   });
 
-  article.style.display = "block";
+  // Select only the article being printed
+  selectedArticle.classList.add("printing");
 
+  // Open print preview
   window.print();
 
+  // Clean up after printing
   window.onafterprint = function() {
-    document.querySelectorAll(".article-page").forEach(function(item) {
-      item.style.display = item.dataset.previousDisplay || "none";
-    });
+
+    selectedArticle.classList.remove("printing");
 
     window.onafterprint = null;
+
   };
+
 }
 
 
