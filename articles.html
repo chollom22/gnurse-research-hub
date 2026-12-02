@@ -1215,18 +1215,6 @@ footer a {
 </main>
 
 <footer>
-  <p><strong>G Nurse Research Hub Nigeria</strong></p>
-  <p>Promoting Nursing Knowledge, Research and Professional Excellence.</p>
-  <p>
-    Contact:
-    <a href="mailto:gnurseresearchhub@gmail.com">
-      gnurseresearchhub@gmail.com
-    </a>
-  </p>
-  <p>© 2026 G Nurse Research Hub Nigeria. All rights reserved.</p>
-</footer>
-
-
 <script>
 
 /* OPEN THE SELECTED ARTICLE */
@@ -1327,6 +1315,60 @@ function filterArticles() {
     visibleCount === 0 ? "block" : "none";
 
 }
+  function printArticle(button) {
+  const article = button.closest(".article-page");
+
+  if (!article) return;
+
+  document.querySelectorAll(".article-page").forEach(function(item) {
+    item.dataset.previousDisplay = item.style.display;
+    item.style.display = "none";
+  });
+
+  article.style.display = "block";
+
+  window.print();
+
+  window.onafterprint = function() {
+    document.querySelectorAll(".article-page").forEach(function(item) {
+      item.style.display = item.dataset.previousDisplay || "none";
+    });
+
+    window.onafterprint = null;
+  };
+}
+
+
+async function shareArticle(button) {
+  const article = button.closest(".article-page");
+
+  if (!article) return;
+
+  const title = article.querySelector("h2").innerText;
+  const shareUrl = window.location.href.split("#")[0] +
+    "#" + article.id;
+
+  const shareData = {
+    title: title,
+    text: title + " - G Nurse Research Hub Nigeria",
+    url: shareUrl
+  };
+
+  try {
+    if (navigator.share) {
+      await navigator.share(shareData);
+    } else if (navigator.clipboard) {
+      await navigator.clipboard.writeText(shareUrl);
+      alert("Article link copied. You can now share it.");
+    } else {
+      prompt("Copy this article link:", shareUrl);
+    }
+  } catch (error) {
+    if (error.name !== "AbortError") {
+      alert("Unable to share automatically. Please copy the article link.");
+    }
+  }
+  }
 
 </script>
 
