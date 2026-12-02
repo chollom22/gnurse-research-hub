@@ -274,6 +274,62 @@ footer a {
     height: 70px;
   }
 }
+  .article-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+
+.action-btn {
+  border: none;
+  padding: 11px 17px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.print-btn {
+  background: #07562f;
+}
+
+.share-btn {
+  background: #087f8c;
+}
+
+.action-btn:hover {
+  opacity: 0.85;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .article-page,
+  .article-page * {
+    visibility: visible;
+  }
+
+  .article-page {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none;
+  }
+
+  .back-btn,
+  .article-actions,
+  footer,
+  nav,
+  header {
+    display: none !important;
+  }
+}
 </style>
 </head>
 
