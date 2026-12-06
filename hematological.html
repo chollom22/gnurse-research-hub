@@ -1,259 +1,133 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Nursing &amp; Health Articles | G Nurse Research Hub Nigeria</title>
-
-  <meta name="description" content="Explore nursing and medical education articles, study notes and learning resources at G Nurse Research Hub Nigeria.">
-
-  <meta name="keywords" content="Nursing articles, medical surgical nursing, nursing education, hematological disorders, G Nurse Research Hub Nigeria">
-
+  <title>Hematological Disorders | G Nurse Research Hub Nigeria</title>
+  <meta name="description" content="Nursing study notes on hematological disorders, including anaemia, haemostasis, white blood cell disorders, lymphomas, multiple myeloma and blood transfusion.">
+  <meta name="keywords" content="Hematological disorders, haematology, nursing, anaemia, leukaemia, blood transfusion, nursing management">
   <meta name="author" content="Chollom Godfrey Choji">
-
-  <link rel="icon" href="images/logo.png" type="image/png">
-
-  <!-- Google AdSense -->
-  <script async
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3660632082094744"
-    crossorigin="anonymous"></script>
-
-  <!-- CSS STARTS BELOW -->
+  <meta name="theme-color" content="#087f8c">
   <style>
-    
-/* HEMATOLOGICAL DISORDERS ARTICLE PAGE */
-.article-page {
-  display: none;
-  width: 100%;
-  max-width: 1000px;
-  margin: 25px auto;
-  padding: 25px;
-  background: #ffffff;
-  color: #263238;
-  border-radius: 12px;
-  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
-  line-height: 1.8;
-  box-sizing: border-box;
-  overflow-wrap: break-word;
-}
-
-/* Show the selected article */
-.article-page.active {
-  display: block;
-}
-
-/* Article heading */
-.article-page h2 {
-  color: #087f8c;
-  font-size: 27px;
-  line-height: 1.3;
-  margin: 20px 0;
-  text-align: center;
-  font-weight: 800;
-  border-bottom: 3px solid #087f8c;
-  padding-bottom: 15px;
-}
-
-/* Back button */
-.back-btn {
-  background: #07562f;
-  color: #ffffff;
-  border: none;
-  padding: 11px 18px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 15px;
-  font-weight: 600;
-  margin-bottom: 15px;
-}
-
-.back-btn:hover {
-  background: #087f8c;
-}
-
-/* Author information */
-.article-author {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  padding: 15px;
-  margin: 20px 0;
-  background: #f1f8f8;
-  border-left: 4px solid #087f8c;
-  border-radius: 8px;
-}
-
-.author-photo {
-  width: 65px;
-  height: 65px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 2px solid #087f8c;
-}
-
-.article-author strong {
-  display: block;
-  color: #07562f;
-  font-size: 16px;
-}
-
-.article-author p {
-  margin: 4px 0 0;
-  color: #666666;
-  font-size: 13px;
-}
-
-/* Print and Share buttons */
-.article-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 20px 0 25px;
-}
-
-.article-actions button {
-  background: #087f8c;
-  color: #ffffff;
-  border: none;
-  padding: 11px 17px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.article-actions button:hover {
-  background: #07562f;
-}
-
-/* Article text */
-.article-page p {
-  margin: 12px 0;
-  text-align: justify;
-}
-
-.article-page h3 {
-  color: #07562f;
-  font-size: 21px;
-  margin-top: 28px;
-  margin-bottom: 12px;
-}
-
-.article-page h4 {
-  color: #087f8c;
-  font-size: 17px;
-  margin-top: 20px;
-}
-
-.article-page ul,
-.article-page ol {
-  padding-left: 25px;
-  margin: 12px 0;
-}
-
-.article-page li {
-  margin-bottom: 8px;
-}
-
-/* Article tables */
-.article-page table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 20px 0;
-  font-size: 14px;
-}
-
-.article-page th,
-.article-page td {
-  border: 1px solid #d5dfe0;
-  padding: 10px;
-  text-align: left;
-  vertical-align: top;
-}
-
-.article-page th {
-  background: #087f8c;
-  color: #ffffff;
-}
-
-/* Mobile responsiveness */
-@media (max-width: 600px) {
-  .article-page {
-    padding: 15px;
-    margin: 10px auto;
-    border-radius: 0;
-  }
-
-  .article-page h2 {
-    font-size: 21px;
-  }
-
-  .article-author {
-    gap: 10px;
-    padding: 12px;
-  }
-
-  .author-photo {
-    width: 55px;
-    height: 55px;
-  }
-
-  .article-actions {
-    flex-direction: column;
-  }
-
-  .article-actions button {
-    width: 100%;
-  }
-
-  .article-page table {
-    font-size: 12px;
-  }
-
-  .article-page th,
-  .article-page td {
-    padding: 7px;
-  }
-}
-
-/* Printing */
-@media print {
-  .back-btn,
-  .article-actions {
-    display: none !important;
-  }
-
-  .article-page {
-    display: block !important;
-    max-width: 100%;
-    margin: 0;
-    padding: 0;
-    box-shadow: none;
-    border: none;
-  }
-
-  .article-page h2 {
-    color: #000000;
-  }
-}
-</style>
+    :root {
+      --teal: #087f8c;
+      --green: #07562f;
+      --ink: #263238;
+      --muted: #657477;
+      --line: #dce6e7;
+      --pale: #f1f8f8;
+      --paper: #ffffff;
+      --page: #f4f7f7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--page); color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif; line-height: 1.75;
+    }
+    .site-header {
+      background: linear-gradient(120deg, var(--green), var(--teal));
+      color: #fff; padding: 28px 16px; text-align: center;
+    }
+    .site-header h1 { margin: 0; font-size: clamp(22px, 4vw, 32px); }
+    .site-header p { margin: 7px 0 0; opacity: .94; }
+    .article-page {
+      width: min(100% - 28px, 980px); margin: 24px auto 45px;
+      padding: clamp(17px, 4vw, 38px); background: var(--paper);
+      border-radius: 12px; box-shadow: 0 4px 20px rgba(20,55,60,.08);
+    }
+    .back-btn, .article-actions button {
+      border: 0; border-radius: 7px; padding: 11px 17px;
+      font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .back-btn { background: var(--green); color: white; }
+    .back-btn:hover { background: var(--teal); }
+    .article-page h2 {
+      color: var(--teal); text-align: center; line-height: 1.3;
+      font-size: clamp(23px, 4vw, 30px); margin: 22px 0;
+      padding-bottom: 14px; border-bottom: 3px solid var(--teal);
+    }
+    .article-author {
+      display: flex; align-items: center; gap: 14px; padding: 14px;
+      margin: 20px 0; background: var(--pale);
+      border-left: 4px solid var(--teal); border-radius: 8px;
+    }
+    .author-photo {
+      width: 64px; height: 64px; border-radius: 50%;
+      object-fit: cover; border: 2px solid var(--teal);
+    }
+    .article-author strong { color: var(--green); display: block; }
+    .article-author p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+    .article-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 28px; }
+    .article-actions button { background: var(--teal); color: #fff; }
+    .article-actions button:hover { background: var(--green); }
+    .article-intro {
+      padding: 16px 18px; background: #f7fbfb;
+      border: 1px solid var(--line); border-radius: 8px;
+    }
+    .toc {
+      margin: 24px 0; padding: 18px 22px; background: var(--pale);
+      border-radius: 8px; border: 1px solid var(--line);
+    }
+    .toc h3 { margin-top: 0; }
+    .toc ol { columns: 2; column-gap: 35px; padding-left: 22px; }
+    .toc li { break-inside: avoid; margin: 4px 0; }
+    a { color: var(--teal); }
+    .article-page h3 {
+      color: var(--green); font-size: 21px; margin: 32px 0 10px;
+      padding-bottom: 6px; border-bottom: 1px solid var(--line);
+    }
+    .article-page h4 { color: var(--teal); font-size: 17px; margin: 21px 0 7px; }
+    p { margin: 11px 0; }
+    ul, ol { padding-left: 25px; }
+    li { margin: 5px 0; }
+    .note {
+      padding: 12px 15px; border-left: 4px solid var(--teal);
+      background: var(--pale); margin: 16px 0; border-radius: 5px;
+    }
+    .table-wrap { overflow-x: auto; margin: 18px 0; }
+    table { width: 100%; border-collapse: collapse; min-width: 570px; font-size: 14px; }
+    th, td { border: 1px solid var(--line); padding: 10px; text-align: left; vertical-align: top; }
+    th { background: var(--teal); color: #fff; }
+    tr:nth-child(even) td { background: #f8fbfb; }
+    .site-footer { text-align: center; color: var(--muted); padding: 20px; font-size: 13px; }
+    @media (max-width: 600px) {
+      .article-page { width: 100%; margin: 0 auto 25px; border-radius: 0; padding: 17px; }
+      .article-actions { flex-direction: column; }
+      .article-actions button { width: 100%; }
+      .toc ol { columns: 1; }
+      .article-author { gap: 10px; }
+      .author-photo { width: 54px; height: 54px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .site-header, .back-btn, .article-actions, .site-footer, .toc { display: none !important; }
+      .article-page { width: 100%; margin: 0; padding: 0; box-shadow: none; }
+      .article-page h2, .article-page h3, .article-page h4 { color: #000; }
+      a { color: #000; text-decoration: none; }
+      tr, img { break-inside: avoid; }
+    }
+  </style>
 </head>
-  <body>
+<body>
+
+<header class="site-header">
+  <h1>G Nurse Research Hub Nigeria</h1>
+  <p>Nursing and Medical Education</p>
+</header>
+
+<main>
 <section class="article-page" id="hematologyArticle">
 
-  <button class="back-btn" onclick="closeArticle()">
+  <button class="back-btn" type="button" onclick="goBackToArticles()">
     ← Back to Articles
   </button>
 
   <h2>HEMATOLOGICAL DISORDERS</h2>
 
   <div class="article-author">
-    <img src="author.jpg"
-         alt="Chollom Godfrey Choji"
-         class="author-photo">
-
+    <img src="author.jpg" alt="Chollom Godfrey Choji" class="author-photo"
+         onerror="this.style.display='none'">
     <div>
       <strong>Chollom Godfrey Choji</strong>
       <p>Author | G Nurse Research Hub Nigeria</p>
@@ -261,3846 +135,430 @@
   </div>
 
   <div class="article-actions">
-    <button type="button"
-            onclick="printArticle(this)">
-      🖨 Print Article
-    </button>
-
-    <button type="button"
-            onclick="shareCurrentArticle(this)">
-      ↗ Share Article
-    </button>
+    <button type="button" onclick="printArticle()">🖨 Print Article</button>
+    <button type="button" onclick="shareArticle()">↗ Share Article</button>
   </div>
-  <section class="article-section" id="hematological-disorders">
 
-  <h2>CHAPTER 6: NURSING MANAGEMENT OF HEMATOLOGICAL DISORDERS</h2>
+  <div class="article-intro">
+    <p><strong>Overview:</strong> This article reviews disorders affecting the blood, bone marrow, lymphatic system and spleen. It presents the major disease groups, their causes and manifestations, diagnostic assessment, treatment principles and nursing responsibilities.</p>
+    <p><strong>Learning objectives:</strong> After studying this article, the learner should be able to describe common haematological disorders, identify important clinical manifestations, outline diagnostic investigations and explain relevant medical and nursing management.</p>
+  </div>
 
-  <h3>1. INTRODUCTION TO HEMATOLOGY</h3>
+  <nav class="toc" aria-label="Table of contents">
+    <h3>Contents</h3>
+    <ol>
+      <li><a href="#intro">Introduction to haematology</a></li>
+      <li><a href="#assessment">Assessment and diagnostic studies</a></li>
+      <li><a href="#anaemia">Anaemia</a></li>
+      <li><a href="#iron">Iron-deficiency anaemia</a></li>
+      <li><a href="#megaloblastic">Megaloblastic anaemia</a></li>
+      <li><a href="#thalassaemia">Thalassaemia</a></li>
+      <li><a href="#aplastic">Aplastic anaemia</a></li>
+      <li><a href="#haemolytic">Haemolytic anaemia and G6PD deficiency</a></li>
+      <li><a href="#sickle">Sickle-cell disease</a></li>
+      <li><a href="#bloodloss">Blood-loss anaemia and erythrocytosis</a></li>
+      <li><a href="#haemostasis">Disorders of haemostasis</a></li>
+      <li><a href="#platelets">Platelet disorders</a></li>
+      <li><a href="#coagulation">Coagulation disorders</a></li>
+      <li><a href="#dic">Disseminated intravascular coagulation</a></li>
+      <li><a href="#wbc">White blood cell disorders</a></li>
+      <li><a href="#leukaemia">Leukaemia</a></li>
+      <li><a href="#lymphoma">Lymphomas and lymphatic disorders</a></li>
+      <li><a href="#mono">Infectious mononucleosis</a></li>
+      <li><a href="#myeloma">Multiple myeloma</a></li>
+      <li><a href="#spleen">Disorders of the spleen</a></li>
+      <li><a href="#transfusion">Blood transfusion</a></li>
+      <li><a href="#reactions">Transfusion reactions</a></li>
+      <li><a href="#donor">Blood donor screening</a></li>
+    </ol>
+  </nav>
 
-  <p>
-    Hematology is the study of blood and blood-forming tissues. It includes
-    blood cells, bone marrow, spleen and the lymphatic system.
-  </p>
-
-  <p><strong>Functions of blood include:</strong></p>
-  <ol>
-    <li>Transporting oxygen and carbon dioxide.</li>
-    <li>Helping in blood coagulation.</li>
-    <li>Protecting the body against infection.</li>
-    <li>Removing old and dead cells through the mononuclear phagocyte system (MPS), formerly called the reticuloendothelial system (RES).</li>
-  </ol>
-
-  <p>
-    Blood-cell production and destruction normally remain balanced.
-    Hematological disorders develop when this balance is disturbed or
-    when the coagulation mechanism is affected.
-  </p>
-
-  <h3>2. NURSING ASSESSMENT OF THE HEMATOLOGICAL SYSTEM</h3>
-
-  <p>
-    A thorough health history is important because many hematological
-    disorders have vague or similar symptoms.
-  </p>
-
-  <h4>A. Health History</h4>
-  <p>Ask about:</p>
+  <h3 id="intro">1. Introduction to Haematology</h3>
+  <p>Haematology is the study of blood, blood-forming organs and blood disorders. Blood consists of plasma and formed elements: red blood cells, white blood cells and platelets. The bone marrow is the principal site of blood-cell production in adults.</p>
   <ul>
-    <li>Shortness of breath and fatigue.</li>
-    <li>Bruising and bleeding, including tarry stools.</li>
-    <li>Constipation, fever and flu-like illness.</li>
-    <li>Enlarged lymph nodes.</li>
-    <li>Musculoskeletal pain.</li>
-    <li>Previous hematological problems, such as mononucleosis, malabsorption, liver disorders, thrombosis, spleen disorders and leukemia.</li>
+    <li><strong>Red blood cells:</strong> contain haemoglobin and transport oxygen to tissues.</li>
+    <li><strong>White blood cells:</strong> participate in defence against infection and other foreign substances.</li>
+    <li><strong>Platelets:</strong> help form the initial platelet plug during haemostasis.</li>
+    <li><strong>Plasma:</strong> carries proteins, nutrients, hormones, electrolytes and waste products; it also contains clotting factors.</li>
   </ul>
+  <p>Haematological disorders may result from abnormal production, destruction, function or loss of blood cells and plasma components.</p>
 
-  <h4>B. Family History</h4>
-  <p>
-    Ask about inherited disorders such as sickle cell disease and hemophilia.
-    Enquire about:
-  </p>
+  <h3 id="assessment">2. Nursing Assessment and Diagnostic Studies</h3>
+  <h4>Health history</h4>
+  <p>Obtain information about fatigue, weakness, breathlessness, dizziness, fever, recurrent infections, bruising, bleeding, bone pain, weight changes, dietary intake, medication use, previous illnesses, transfusions and family history of blood disorders.</p>
+  <h4>Physical assessment</h4>
   <ul>
-    <li>Anemia or jaundice among relatives.</li>
-    <li>Severe or prolonged bleeding after injuries, dental extraction or surgery.</li>
-    <li>Similar illnesses in parents, siblings and other relevant relatives.</li>
+    <li>Assess skin and mucous membranes for pallor, jaundice, petechiae, purpura and bruising.</li>
+    <li>Observe for lymph-node enlargement and abdominal enlargement that may indicate hepatomegaly or splenomegaly.</li>
+    <li>Assess pulse, respiratory rate, blood pressure, temperature, oxygenation and general activity tolerance.</li>
+    <li>Assess for bone or joint tenderness, oedema, bleeding and signs of infection.</li>
   </ul>
-
-  <h4>C. Drug and Chemical History</h4>
-  <p>
-    Some drugs and chemicals can cause or worsen blood disorders.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Drug group or example</th>
-        <th>Possible hematological effect</th>
-      </tr>
-    </thead>
+  <h4>Common diagnostic investigations</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Investigation</th><th>Purpose</th></tr></thead>
     <tbody>
-      <tr><td>Chloramphenicol</td><td>Anemia, neutropenia and thrombocytopenia</td></tr>
-      <tr><td>Carbamazepine</td><td>Anemia, leukopenia and thrombocytopenia</td></tr>
-      <tr><td>Phenylbutazone</td><td>Anemia, leukopenia, neutropenia and thrombocytopenia</td></tr>
-      <tr><td>Procainamide</td><td>Agranulocytosis</td></tr>
-      <tr><td>Antineoplastic drugs</td><td>Anemia, leukopenia, neutropenia and thrombocytopenia</td></tr>
-      <tr><td>NSAIDs</td><td>Inhibition of platelet aggregation</td></tr>
+      <tr><td>Complete blood count (CBC)</td><td>Measures haemoglobin, haematocrit, red-cell indices, white-cell count and platelet count.</td></tr>
+      <tr><td>Peripheral blood smear</td><td>Examines the size, shape, colour and appearance of blood cells.</td></tr>
+      <tr><td>Reticulocyte count</td><td>Assesses the bone marrow response to red-cell loss or destruction.</td></tr>
+      <tr><td>Iron studies</td><td>Evaluate iron stores and iron availability.</td></tr>
+      <tr><td>Vitamin B12 and folate tests</td><td>Investigate selected macrocytic and megaloblastic anaemias.</td></tr>
+      <tr><td>Coagulation tests</td><td>Assess clotting pathways and selected bleeding disorders.</td></tr>
+      <tr><td>Bone-marrow aspiration/biopsy</td><td>Evaluates marrow-cell production and possible marrow disease.</td></tr>
+      <tr><td>Blood grouping and crossmatching</td><td>Checks compatibility before transfusion.</td></tr>
     </tbody>
-  </table>
-
-  <p>
-    Ask about occupational exposure to harmful chemicals and the use of
-    prescribed and over-the-counter medicines.
-  </p>
-
-  <h4>D. Fever, Fatigue and Malaise</h4>
-  <p>
-    Obtain a history of fever, fatigue and general weakness because these
-    may occur in hematological disorders.
-  </p>
-
-  <h3>3. PHYSICAL EXAMINATION</h3>
-
-  <p>
-    Changes in different body systems may indicate hematological abnormalities.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Body area</th>
-        <th>Important findings and possible associations</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>Skin</td><td>Pallor—anemia; flushing—polycythemia; jaundice—hemolysis; petechiae, purpura and ecchymosis—platelet or clotting-factor deficiency.</td></tr>
-      <tr><td>Nails</td><td>Flattened, concave nails and longitudinal ridges—chronic severe iron-deficiency anemia.</td></tr>
-      <tr><td>Eyes</td><td>Conjunctival pallor—anemia; jaundiced sclera—hemolysis; retinal hemorrhage—especially with thrombocytopenia and anemia.</td></tr>
-      <tr><td>Mouth</td><td>Pallor, smooth tongue, oral ulcers, gum swelling or bleeding.</td></tr>
-      <tr><td>Lymph nodes</td><td>Lymphadenopathy and tenderness.</td></tr>
-      <tr><td>Chest</td><td>Sternal tenderness, tachycardia, murmurs and angina.</td></tr>
-      <tr><td>Abdomen</td><td>Hepatomegaly, splenomegaly and increasing abdominal girth.</td></tr>
-      <tr><td>Nervous system</td><td>Altered sensation, impaired reflexes and reduced consciousness.</td></tr>
-      <tr><td>Back and extremities</td><td>Back pain, joint pain and bone pain.</td></tr>
-    </tbody>
-  </table>
-
-  <h3>4. DIAGNOSTIC STUDIES OF THE HEMATOLOGICAL SYSTEM</h3>
-
-  <p>
-    The nurse should explain procedures clearly, reduce anxiety, give
-    appropriate preparation instructions and monitor the patient after
-    procedures.
-  </p>
-
-  <h4>A. Complete Blood Count and Related Tests</h4>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Test</th>
-        <th>What it measures</th>
-        <th>Reference values</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>Hemoglobin (Hb)</td><td>Oxygen-carrying capacity of RBCs</td><td>Male: 13–18 g/100 ml; female: 12–16 g/100 ml</td></tr>
-      <tr><td>Hematocrit (Hct)</td><td>Percentage of blood volume occupied by packed RBCs</td><td>Male: 45–52%; female: 37–48%</td></tr>
-      <tr><td>Total RBC count</td><td>Number of circulating red blood cells</td><td>Male: 4.6–6.1 million/mm³; female: 4.0–5.4 million/mm³</td></tr>
-      <tr><td>MCV</td><td>Average size of RBCs</td><td>80–95</td></tr>
-      <tr><td>MCH</td><td>Average weight of hemoglobin per RBC</td><td>27–33 pg</td></tr>
-      <tr><td>MCHC</td><td>Hemoglobin concentration in RBCs</td><td>32–36%</td></tr>
-      <tr><td>Total WBC count</td><td>Total number of leukocytes</td><td>5,000–10,000/mm³</td></tr>
-      <tr><td>Platelet count</td><td>Number of circulating platelets</td><td>150,000–400,000/mm³</td></tr>
-      <tr><td>ESR</td><td>Rate of RBC sedimentation</td><td>Male: 1–15 mm/hour; female: 1–20 mm/hour</td></tr>
-    </tbody>
-  </table>
-
-  <h4>WBC Differential Count</h4>
+  </table></div>
+  <h4>General nursing responsibilities</h4>
   <ul>
-    <li>Neutrophils: 55–70%.</li>
-    <li>Eosinophils: 1–4%.</li>
-    <li>Basophils: 0–1%.</li>
-    <li>Monocytes: 2–6%.</li>
-    <li>Lymphocytes: 25–40%.</li>
+    <li>Monitor vital signs and observe for deterioration.</li>
+    <li>Assess fatigue, activity tolerance, pain, nutrition and hydration.</li>
+    <li>Use infection-prevention measures, especially when neutropenia is present.</li>
+    <li>Observe for bleeding and apply bleeding precautions when platelet count or coagulation is impaired.</li>
+    <li>Administer prescribed treatment and monitor for therapeutic and adverse effects.</li>
+    <li>Explain investigations, treatment plans and home-care instructions to the patient and family.</li>
   </ul>
 
-  <h4>B. Blood Grouping and Rh Factor</h4>
-
-  <p>
-    ABO blood groups are determined by antigens on red blood cells and
-    antibodies in the serum.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Blood group</th>
-        <th>RBC antigens</th>
-        <th>Serum antibodies</th>
-        <th>Compatible donor groups</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>A</td><td>A</td><td>Anti-B</td><td>A and O</td></tr>
-      <tr><td>B</td><td>B</td><td>Anti-A</td><td>B and O</td></tr>
-      <tr><td>AB</td><td>A and B</td><td>Neither</td><td>A, B, AB and O</td></tr>
-      <tr><td>O</td><td>Neither</td><td>Anti-A and Anti-B</td><td>O</td></tr>
-    </tbody>
-  </table>
-
-  <h4>C. Other Hematological Studies</h4>
+  <h3 id="anaemia">3. Anaemia</h3>
+  <p>Anaemia is a reduction in the blood's oxygen-carrying capacity, commonly reflected by a reduced haemoglobin concentration or red-cell volume. It may result from inadequate red-cell production, increased red-cell destruction or blood loss.</p>
+  <h4>Common manifestations</h4>
   <ul>
-    <li><strong>Urine studies:</strong> Bence Jones protein testing is used to detect the protein found in most cases of multiple myeloma.</li>
-    <li><strong>Radioisotope studies:</strong> Liver/spleen scans assess the liver and spleen; bone scans assess bone structures; isotopic lymphangiography assesses lymph nodes and lymphatic structures.</li>
-    <li><strong>Radiological studies:</strong> Lymphangiography, CT and MRI help assess lymph nodes, spleen, liver and other tissues.</li>
-    <li><strong>Bone marrow biopsy:</strong> Examines blood-forming tissue and helps diagnose leukemia, multiple myeloma and some lymphomas.</li>
-    <li><strong>Lymph node biopsy:</strong> Obtains lymph tissue for histological examination.</li>
-  </ul>
-
-  <h4>D. Coagulation Studies</h4>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Test</th>
-        <th>Purpose or significance</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>Platelet count</td><td>Measures the number of circulating platelets.</td></tr>
-      <tr><td>Prothrombin time (PT)</td><td>Assesses the extrinsic coagulation pathway.</td></tr>
-      <tr><td>INR</td><td>Standardized reporting of PT.</td></tr>
-      <tr><td>Activated partial thromboplastin time (APTT)</td><td>Assesses the intrinsic coagulation pathway.</td></tr>
-      <tr><td>Activated clotting time (ACT)</td><td>Evaluates intrinsic coagulation status.</td></tr>
-      <tr><td>Thromboplastin generation test</td><td>Assesses thromboplastin generation.</td></tr>
-      <tr><td>Bleeding time</td><td>Measures the time taken for a small skin incision to stop bleeding.</td></tr>
-      <tr><td>Thrombin time</td><td>Reflects adequacy of thrombin activity.</td></tr>
-      <tr><td>Fibrinogen</td><td>Measures fibrinogen level.</td></tr>
-      <tr><td>Fibrin split products</td><td>Reflects fibrinolysis.</td></tr>
-      <tr><td>Clot retraction</td><td>Assesses clot shrinkage and may help identify platelet problems.</td></tr>
-      <tr><td>Capillary fragility test</td><td>Assesses capillary integrity.</td></tr>
-      <tr><td>Protamine sulphate test</td><td>Detects fibrin monomer.</td></tr>
-    </tbody>
-  </table>
-
-  <h4>Nursing Responsibilities During Diagnostic Procedures</h4>
-  <ul>
-    <li>Explain the procedure and obtain consent where required.</li>
-    <li>Give preparatory instructions and prescribed medication.</li>
-    <li>Maintain sterile technique for biopsy-related care.</li>
-    <li>Apply pressure and dress the biopsy site.</li>
-    <li>Observe for bleeding, edema and other complications.</li>
-    <li>Monitor the patient's comfort and response.</li>
-  </ul>
-
-  <h3>5. UNDERSTANDING ANEMIA</h3>
-
-  <p>
-    Anemia is a reduction below normal in the number of circulating red
-    blood cells, hemoglobin concentration or packed red cell volume.
-  </p>
-
-  <p>It may result from:</p>
-  <ol>
-    <li>Blood loss.</li>
-    <li>Reduced production of red blood cells.</li>
-    <li>Increased destruction of red blood cells.</li>
-  </ol>
-
-  <p>
-    Because RBCs transport oxygen, anemia can cause tissue hypoxia.
-    Anemia is a manifestation of an underlying pathological process
-    rather than a specific disease.
-  </p>
-
-  <h4>Classification According to Cause</h4>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Main cause</th>
-        <th>Examples</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>Decreased RBC production</td><td>Iron deficiency, thalassemia, megaloblastic anemia and aplastic anemia.</td></tr>
-      <tr><td>Blood loss</td><td>Trauma, hemorrhage, gastrointestinal bleeding and menorrhagia.</td></tr>
-      <tr><td>Increased RBC destruction</td><td>Sickle cell disease, G6PD deficiency, hereditary spherocytosis and immune hemolysis.</td></tr>
-    </tbody>
-  </table>
-
-  <h4>Morphological Classification</h4>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Main characteristic</th>
-        <th>Examples</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>Normocytic, normochromic</td><td>Normal-sized RBCs with normal hemoglobin concentration.</td><td>Acute blood loss, hemolysis, chronic renal disease and aplastic anemia.</td></tr>
-      <tr><td>Macrocytic, normochromic</td><td>Large RBCs.</td><td>Vitamin B12 deficiency, folic acid deficiency and liver disease.</td></tr>
-      <tr><td>Microcytic, hypochromic</td><td>Small RBCs with reduced hemoglobin concentration.</td><td>Iron-deficiency anemia and thalassemia.</td></tr>
-    </tbody>
-  </table>
-
-  <h4>6. CLINICAL MANIFESTATIONS OF ANEMIA</h4>
-
-  <p>
-    The manifestations depend on the severity of anemia and the presence
-    of other diseases.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Severity</th>
-        <th>Hemoglobin level</th>
-        <th>Main manifestations</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>Mild</td><td>10–14 g/dl</td><td>May have no symptoms; palpitations, dyspnea and sweating may occur.</td></tr>
-      <tr><td>Moderate</td><td>6–10 g/dl</td><td>Cardiac and pulmonary symptoms may occur even at rest.</td></tr>
-      <tr><td>Severe</td><td>Below 6 g/dl</td><td>Multiple body systems may be affected.</td></tr>
-    </tbody>
-  </table>
-
-  <p>
-    Other manifestations include pallor, jaundice, fatigue, tachycardia,
-    headache, dizziness, anorexia, glossitis, bone pain and sensitivity
-    to cold.
-  </p>
-
-  <h4>7. GENERAL MANAGEMENT OF ANEMIA</h4>
-
-  <p>
-    Management depends on the cause and the patient's condition.
-  </p>
-
-  <ul>
-    <li>Activity intolerance should be addressed.</li>
-    <li>Assess and manage nutritional problems.</li>
-    <li>Support effective management of the treatment regimen.</li>
-    <li>Assess for hypoxemia.</li>
-    <li>Treat the underlying cause.</li>
-    <li>Improve dietary intake where appropriate.</li>
-    <li>Administer prescribed medication and vitamin supplements.</li>
-    <li>Provide oxygen therapy and blood transfusion when indicated.</li>
-  </ul>
-
-  <h3>8. IRON-DEFICIENCY ANEMIA</h3>
-
-  <p>
-    Iron-deficiency anemia develops when the body's iron stores are
-    insufficient for normal hemoglobin production.
-  </p>
-
-  <p>
-    Iron is an essential component of hemoglobin. It is stored mainly
-    as ferritin and hemosiderin in the bone marrow, spleen and liver.
-  </p>
-
-  <h4>Causes</h4>
-  <ul>
-    <li>Inadequate dietary iron intake.</li>
-    <li>Poor absorption of iron.</li>
-    <li>Chronic blood loss, including menstrual and gastrointestinal bleeding.</li>
-    <li>Increased iron requirement during pregnancy.</li>
-    <li>Blood loss during delivery and lactation.</li>
-    <li>Some chronic illnesses and dialysis.</li>
-  </ul>
-
-  <h4>Clinical Manifestations</h4>
-  <ul>
-    <li>Pallor and fatigue.</li>
-    <li>Shortness of breath on exertion.</li>
-    <li>Brittle, concave nails with longitudinal ridges.</li>
-    <li>Glossitis: smooth, shiny, bright-red tongue.</li>
-    <li>Cheilosis: painful cracks at the corners of the mouth.</li>
-    <li>Headache, paresthesia and burning sensation of the tongue.</li>
-  </ul>
-
-  <h4>Diagnosis</h4>
-  <ul>
-    <li>Microcytic, hypochromic red blood cells.</li>
-    <li>Reduced serum iron.</li>
-    <li>Increased iron-binding capacity.</li>
-    <li>Reduced serum ferritin or absent iron stores in bone marrow.</li>
-    <li>Endoscopy or colonoscopy may be used to investigate gastrointestinal blood loss.</li>
-  </ul>
-
-  <h4>Management and Nursing Care</h4>
-  <ol>
-    <li>Identify and treat the cause of iron deficiency.</li>
-    <li>Replace iron stores through dietary improvement and iron supplements.</li>
-    <li>Teach the patient to take prescribed oral ferrous sulphate after meals and with orange juice or vitamin C to improve absorption.</li>
-    <li>Explain that iron may cause black or tarry stools.</li>
-    <li>Report nausea or diarrhoea to the healthcare provider.</li>
-    <li>Constipation may occur; a stool softener may be required.</li>
-    <li>Parenteral iron may be given when oral iron is not tolerated or absorbed.</li>
-    <li>Packed RBC transfusion may be used in selected cases.</li>
-  </ol>
-
-  <h4>Nutrients Involved in Blood Formation</h4>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Nutrient</th>
-        <th>Role</th>
-        <th>Food sources</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>Vitamin B12</td><td>RBC maturation.</td><td>Red meat, especially liver.</td></tr>
-      <tr><td>Folic acid</td><td>RBC maturation.</td><td>Green leafy vegetables, liver, meat, fish, legumes and whole grains.</td></tr>
-      <tr><td>Vitamin B6</td><td>Hemoglobin synthesis.</td><td>Liver, meat, eggs, dried fruits and legumes.</td></tr>
-      <tr><td>Amino acids</td><td>Nucleoprotein synthesis.</td><td>Eggs, meat, milk, fish, legumes and nuts.</td></tr>
-      <tr><td>Vitamin C</td><td>Helps convert folic acid to its active form and aids iron absorption.</td><td>Citrus fruits, leafy vegetables, strawberries and cantaloupe.</td></tr>
-    </tbody>
-  </table>
-
-  <h3>9. MEGALOBLASTIC OR MACROCYTIC ANEMIA</h3>
-
-  <p>
-    Megaloblastic anemia is characterized by abnormal RBC maturation due
-    to defective DNA synthesis. The red blood cells are large and abnormal
-    and are called megaloblasts.
-  </p>
-
-  <p>
-    The major causes are vitamin B12 deficiency and folic acid deficiency.
-  </p>
-
-  <h4>A. Vitamin B12 Deficiency</h4>
-
-  <p><strong>Causes include:</strong></p>
-  <ul>
-    <li>Inadequate dietary intake.</li>
-    <li>Lack of gastric intrinsic factor.</li>
-    <li>Gastrectomy.</li>
-    <li>Pernicious anemia.</li>
-    <li>Intestinal malabsorption.</li>
-    <li>Increased requirements.</li>
-  </ul>
-
-  <p><strong>Clinical manifestations:</strong></p>
-  <ul>
-    <li>General manifestations of anemia.</li>
-    <li>Sore tongue, anorexia, nausea and vomiting.</li>
-    <li>Abdominal pain.</li>
-    <li>Weakness and paresthesia of the hands and feet.</li>
-    <li>Reduced vibratory and position sensation.</li>
-    <li>Ataxia and muscle weakness.</li>
-    <li>Impaired thought processes, confusion and dementia.</li>
-  </ul>
-
-  <p><strong>Diagnosis and management:</strong></p>
-  <ul>
-    <li>The Schilling test is described in the diagnosis of pernicious anemia.</li>
-    <li>Treatment involves parenteral vitamin B12, commonly administered monthly.</li>
-    <li>Lifelong treatment may be required in pernicious anemia.</li>
-    <li>Nursing care includes preventing injury caused by reduced sensation, protecting the patient from burns and trauma, and ensuring continued treatment and follow-up.</li>
-  </ul>
-
-  <h4>B. Folic Acid Deficiency</h4>
-
-  <p><strong>Causes include:</strong></p>
-  <ul>
-    <li>Poor nutrition.</li>
-    <li>Malabsorption, especially small-bowel disorders.</li>
-    <li>Drugs that interfere with folic acid absorption or use.</li>
-    <li>Alcohol abuse.</li>
-    <li>Hemodialysis.</li>
-    <li>Pregnancy and increased requirements.</li>
-    <li>Malnutrition.</li>
-  </ul>
-
-  <p><strong>Clinical manifestations:</strong></p>
-  <ul>
-    <li>Symptoms of anemia.</li>
-    <li>Dyspepsia.</li>
-    <li>Smooth, beefy-red tongue.</li>
-    <li>Macrocytic anemia.</li>
-    <li>Neurological manifestations are absent; this helps distinguish folic acid deficiency from vitamin B12 deficiency.</li>
-  </ul>
-
-  <p><strong>Diagnosis and management:</strong></p>
-  <ul>
-    <li>Low serum folate.</li>
-    <li>Megaloblastic changes in bone marrow.</li>
-    <li>Oral folic acid and a balanced diet.</li>
-    <li>Identify and correct the underlying cause.</li>
-    <li>Teach the patient to eat folate-rich foods such as organ meat, eggs, cabbage, broccoli and citrus fruits.</li>
-  </ul>
-
-  <h3>10. THALASSEMIA</h3>
-
-  <p>
-    Thalassemia is an inherited disorder characterized by reduced production
-    of normal hemoglobin due to a problem with the globin protein chains.
-  </p>
-
-  <p>
-    Unlike iron-deficiency anemia, which involves inadequate heme synthesis,
-    thalassemia involves defective globin-chain production.
-  </p>
-
-  <h4>Types</h4>
-  <table>
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Genetic description</th>
-        <th>Severity</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>Thalassemia minor</td><td>One thalassemic gene and one normal gene.</td><td>Usually mild.</td></tr>
-      <tr><td>Thalassemia major</td><td>Two thalassemic genes.</td><td>Severe.</td></tr>
-    </tbody>
-  </table>
-
-  <h4>Pathophysiology</h4>
-  <p>
-    Reduced synthesis of one of the globin chains leads to decreased
-    hemoglobin production. The imbalance causes reduced RBC production
-    and chronic hemolytic anemia.
-  </p>
-
-  <h4>Clinical Manifestations</h4>
-
-  <p><strong>Thalassemia minor:</strong></p>
-  <ul>
-    <li>Frequently asymptomatic.</li>
-    <li>Sometimes splenomegaly.</li>
-    <li>Mild jaundice may occur.</li>
-  </ul>
-
-  <p><strong>Thalassemia major:</strong></p>
-  <ul>
-    <li>Pallor and general symptoms of anemia.</li>
-    <li>Marked splenomegaly.</li>
-    <li>Jaundice due to RBC destruction.</li>
-    <li>Expansion of bone marrow spaces.</li>
-    <li>Thickening of the skull and maxillary region.</li>
-    <li>Delayed physical and mental growth.</li>
-  </ul>
-
-  <h4>Management and Nursing Care</h4>
-  <ul>
-    <li>Thalassemia minor generally requires no treatment.</li>
-    <li>Thalassemia major is managed with transfusion therapy and iron-chelation therapy to reduce     iron overload caused by repeated blood transfusions.</li>
-    <li>Regular monitoring is necessary to assess the patient's condition and response to treatment.</li>
-    <li>Provide psychological support and educate the patient and family about the inherited nature of the disorder.</li>
-  </ul>
-
-  <h4>Nursing Care</h4>
-  <ul>
-    <li>Monitor the patient's haemoglobin level and general condition.</li>
-    <li>Observe for signs of anaemia, including pallor, fatigue and weakness.</li>
-    <li>Monitor for complications associated with repeated blood transfusions.</li>
-    <li>Administer prescribed medications and iron-chelation therapy as ordered.</li>
-    <li>Provide emotional support and explain the importance of regular follow-up.</li>
-    <li>Educate the patient and family about the disease and its hereditary nature.</li>
-  </ul>
-
-    <h3>Aplastic Anaemia</h3>
-
-  <h4>Definition</h4>
-  <p>
-    Aplastic anaemia is a severe disorder in which the bone marrow
-    becomes hypoplastic or fatty, resulting in reduced production
-    of blood cells. It causes pancytopenia, involving a reduction
-    in red blood cells, white blood cells and platelets.
-  </p>
-
-  <h4>Pathophysiology</h4>
-  <ul>
-    <li>There is depression or cessation of activity of the blood-forming elements of the bone marrow.</li>
-    <li>Reduced red blood cell production results in anaemia.</li>
-    <li>Reduced white blood cell production causes leukopenia.</li>
-    <li>Reduced platelet production causes thrombocytopenia.</li>
-    <li>The condition may develop acutely or chronically, depending on the cause.</li>
-  </ul>
-
-  <h4>Clinical Manifestations</h4>
-  <ul>
+    <li>Fatigue, weakness and reduced exercise tolerance.</li>
     <li>Pallor of the skin and mucous membranes.</li>
-    <li>Fatigue and weakness.</li>
-    <li>Palpitations and exertional dyspnoea.</li>
-    <li>Infections of the skin and mucous membranes due to severe granulocytopenia.</li>
-    <li>Bleeding into the skin and mucous membranes.</li>
-    <li>Spontaneous bleeding from the nose, gums, vagina and rectum due to severe thrombocytopenia.</li>
+    <li>Shortness of breath, dizziness, headache or faintness.</li>
+    <li>Tachycardia and palpitations; severe cases may produce cardiac strain.</li>
   </ul>
+  <h4>General management and nursing care</h4>
+  <p>Management depends on the cause and severity. It may include correction of nutritional deficiency, treatment of the underlying disease and blood transfusion when clinically indicated. Nursing care includes monitoring symptoms and observations, supporting nutrition, balancing activity with rest, administering prescribed therapy and evaluating response.</p>
 
-  <h4>Diagnosis</h4>
+  <h3 id="iron">4. Iron-Deficiency Anaemia</h3>
+  <p>Iron-deficiency anaemia develops when iron availability is insufficient for haemoglobin synthesis. Causes include inadequate dietary intake, increased requirements, impaired absorption and chronic blood loss.</p>
+  <h4>Clinical manifestations</h4>
   <ul>
-    <li>Complete blood count shows pancytopenia.</li>
-    <li>Reticulocyte count is low.</li>
-    <li>Bone marrow examination and biopsy confirm the diagnosis.</li>
+    <li>Weakness, fatigue, pallor and breathlessness on exertion.</li>
+    <li>Palpitations, headache and dizziness.</li>
+    <li>In some patients, brittle or spoon-shaped nails, sore tongue or cracks at the corners of the mouth.</li>
   </ul>
-
-  <h4>Management</h4>
+  <h4>Diagnosis and management</h4>
+  <p>Assessment commonly includes the CBC, red-cell indices and iron studies. Treatment addresses the cause and replenishes iron stores. Oral or parenteral iron may be prescribed according to the patient's condition.</p>
+  <h4>Nursing management</h4>
   <ul>
-    <li>Identify and remove the causative agent whenever possible.</li>
-    <li>Provide appropriate care until pancytopenia reverses.</li>
-    <li>Bone marrow transplantation from a donor with identical human leukocyte antigen is the treatment of choice for younger patients with severe aplastic anaemia.</li>
-    <li>Other patients may receive immunosuppressive therapy.</li>
-    <li>Steroid and androgen therapy have shown limited value and may produce toxic effects.</li>
+    <li>Explain the prescribed iron regimen and the importance of completing treatment.</li>
+    <li>Teach that oral iron may cause gastrointestinal discomfort, constipation and dark stools.</li>
+    <li>Encourage iron-containing foods as appropriate to the patient's dietary needs.</li>
+    <li>Monitor haemoglobin and clinical response as ordered.</li>
+    <li>Help identify and report possible sources of continuing blood loss.</li>
   </ul>
 
-  <h4>Nursing Management</h4>
+  <h3 id="megaloblastic">5. Megaloblastic Anaemia</h3>
+  <p>Megaloblastic anaemia results from impaired DNA synthesis, commonly due to vitamin B12 or folate deficiency. Red-cell precursors become abnormally large and maturation is ineffective.</p>
+  <h4>Vitamin B12 deficiency</h4>
+  <p>Possible causes include inadequate intake, impaired absorption and conditions affecting the stomach or terminal ileum. Manifestations may include anaemia, sore tongue and neurological disturbances such as numbness, tingling, altered sensation or difficulty with balance.</p>
+  <h4>Folate deficiency</h4>
+  <p>Folate deficiency may occur with poor intake, increased requirements, malabsorption or certain medicines. It can produce megaloblastic changes and anaemia. Neurological manifestations typical of vitamin B12 deficiency are not a feature of isolated folate deficiency.</p>
+  <h4>Management and nursing care</h4>
   <ul>
-    <li>Assess the patient carefully for complications of pancytopenia.</li>
-    <li>Prevent infection and monitor for signs of bleeding.</li>
-    <li>Encourage good handwashing technique.</li>
-    <li>Advise the patient to avoid sharing eating utensils and bath linens.</li>
-    <li>Encourage daily bathing and proper perineal hygiene.</li>
-    <li>Maintain good oral hygiene.</li>
-    <li>Avoid raw meat and other foods identified in the textbook's infection-prevention instructions.</li>
-    <li>Provide frequent rest periods and avoid activities that cause excessive fatigue.</li>
-    <li>Monitor for excessive fatigue and shortness of breath during activities.</li>
-    <li>Assist the patient in coping with anxiety and isolation associated with prolonged hospitalisation.</li>
-    <li>Provide emotional support and educate the patient and family about preventing infection and bleeding.</li>
+    <li>Identify and address the underlying cause.</li>
+    <li>Administer prescribed vitamin B12 or folate replacement.</li>
+    <li>Assess neurological symptoms when vitamin B12 deficiency is suspected.</li>
+    <li>Encourage appropriate dietary sources and monitor haematological response.</li>
+    <li>Do not assume folate alone is adequate until vitamin B12 deficiency has been considered.</li>
   </ul>
 
-  <h3>Hemolytic Anaemia</h3>
+  <h3 id="thalassaemia">6. Thalassaemia</h3>
+  <p>Thalassaemia is an inherited disorder involving reduced or absent synthesis of one or more globin chains of haemoglobin. The severity varies with the type and genetic pattern.</p>
+  <p>Clinical features may include chronic anaemia, pallor, jaundice, growth problems, bone changes and enlargement of the spleen or liver in more severe forms. Diagnosis is based on blood counts, blood-film findings and haemoglobin analysis.</p>
+  <h4>Management and nursing care</h4>
+  <ul>
+    <li>Support the prescribed transfusion programme when required.</li>
+    <li>Monitor for complications of repeated transfusions and iron overload.</li>
+    <li>Administer prescribed iron-chelation therapy when indicated.</li>
+    <li>Provide education about inheritance, follow-up and treatment adherence.</li>
+    <li>Support the patient and family with long-term care needs.</li>
+  </ul>
 
-  <h4>Definition</h4>
-  <p>
-    Hemolytic anaemia is the premature destruction of erythrocytes
-    occurring at a rate faster than the bone marrow can replace them.
-  </p>
+  <h3 id="aplastic">7. Aplastic Anaemia</h3>
+  <p>Aplastic anaemia is a bone-marrow failure condition in which production of red blood cells, white blood cells and platelets is reduced. It may be associated with drugs, chemicals, radiation, infections, immune mechanisms or an unknown cause.</p>
+  <h4>Clinical manifestations</h4>
+  <ul>
+    <li>Anaemia: pallor, weakness, fatigue and breathlessness.</li>
+    <li>Neutropenia: fever and recurrent or severe infections.</li>
+    <li>Thrombocytopenia: petechiae, bruising and mucosal bleeding.</li>
+  </ul>
+  <h4>Management and nursing care</h4>
+  <p>Treatment may include removal of an offending cause, transfusion support, infection treatment, immunosuppressive therapy or stem-cell transplantation in selected patients.</p>
+  <ul>
+    <li>Monitor temperature and report fever promptly.</li>
+    <li>Use infection-prevention measures and avoid unnecessary exposure to infection.</li>
+    <li>Observe for bleeding; avoid trauma and unnecessary invasive procedures.</li>
+    <li>Monitor blood counts and response to treatment.</li>
+    <li>Provide rest periods and assistance with activities when fatigue is severe.</li>
+  </ul>
 
-  <h4>Types of Hemolysis</h4>
+  <h3 id="haemolytic">8. Haemolytic Anaemia and G6PD Deficiency</h3>
+  <p>Haemolytic anaemia occurs when red blood cells are destroyed faster than the bone marrow can replace them. Causes may be inherited or acquired and may involve immune destruction, mechanical injury, infection, drugs or red-cell enzyme or membrane abnormalities.</p>
+  <h4>Clinical manifestations</h4>
+  <ul>
+    <li>Pallor, fatigue, jaundice and weakness.</li>
+    <li>Dark urine or haemoglobinuria in some cases.</li>
+    <li>Splenic enlargement and symptoms related to the underlying cause.</li>
+  </ul>
+  <h4>G6PD deficiency</h4>
+  <p>Glucose-6-phosphate dehydrogenase deficiency is an inherited red-cell enzyme deficiency that can make red cells vulnerable to oxidative injury. Episodes of haemolysis may follow exposure to particular medicines, infections or other oxidative triggers.</p>
+  <h4>Nursing management</h4>
+  <ul>
+    <li>Identify possible triggers and reinforce avoidance of known precipitating agents.</li>
+    <li>Monitor for jaundice, pallor, dark urine and changes in haemoglobin.</li>
+    <li>Maintain hydration as prescribed and monitor urine output during acute haemolysis.</li>
+    <li>Administer prescribed treatment and provide education about future episodes.</li>
+  </ul>
+
+  <h3 id="sickle">9. Sickle-Cell Disease</h3>
+  <p>Sickle-cell disease is an inherited haemoglobin disorder in which abnormal haemoglobin can cause red blood cells to become rigid and sickle-shaped under certain conditions. Sickled cells may cause haemolysis and obstruct small blood vessels, producing pain and tissue injury.</p>
+  <h4>Clinical manifestations and complications</h4>
+  <ul>
+    <li>Chronic anaemia, fatigue and jaundice.</li>
+    <li>Episodes of severe pain known as vaso-occlusive crises.</li>
+    <li>Infection and acute complications affecting organs.</li>
+    <li>Possible acute chest syndrome, stroke, renal complications and leg ulcers.</li>
+  </ul>
+  <h4>Management and nursing care</h4>
+  <ul>
+    <li>Assess pain regularly and administer prescribed analgesia.</li>
+    <li>Encourage appropriate fluid intake and administer fluids as prescribed.</li>
+    <li>Monitor oxygenation, respiratory symptoms, temperature and vital signs.</li>
+    <li>Identify and manage precipitating factors such as dehydration, infection and exposure to extreme conditions.</li>
+    <li>Promote prescribed preventive care and prompt evaluation of fever or new symptoms.</li>
+    <li>Provide education about the disease, crisis prevention and follow-up.</li>
+  </ul>
+
+  <h3 id="bloodloss">10. Blood-Loss Anaemia and Erythrocytosis</h3>
+  <h4>Blood-loss anaemia</h4>
+  <p>Blood loss may be acute or chronic. Acute loss can produce circulatory compromise, while chronic loss may gradually deplete iron stores and lead to iron-deficiency anaemia. Nursing priorities include identifying the source, assessing circulation and vital signs, monitoring blood counts and supporting prescribed fluid or blood replacement.</p>
+  <h4>Erythrocytosis / polycythaemia</h4>
+  <p>Erythrocytosis refers to an increased red-cell concentration. Polycythaemia vera is a myeloproliferative disorder associated with increased blood-cell production. Increased blood viscosity may contribute to headache, dizziness, visual disturbance, itching and thrombotic complications.</p>
+  <p>Management may include prescribed phlebotomy and medication. Nursing care includes monitoring symptoms, hydration, circulation and signs of thrombosis, and reinforcing follow-up.</p>
+
+  <h3 id="haemostasis">11. Disorders of Haemostasis</h3>
+  <p>Haemostasis is the process by which bleeding is stopped following blood-vessel injury. It involves vascular response, platelet-plug formation and activation of the coagulation system. A defect in any of these processes may cause excessive bleeding or abnormal clot formation.</p>
+  <p>Assessment includes the history and pattern of bleeding, bruising, medication use, family history, physical examination and appropriate platelet and coagulation investigations.</p>
+
+  <h3 id="platelets">12. Platelet Disorders</h3>
+  <h4>Thrombocytopenia</h4>
+  <p>Thrombocytopenia is a reduction in platelet count. It may result from decreased production, increased destruction, sequestration or consumption. Manifestations include petechiae, purpura, easy bruising, nosebleeds, gum bleeding and prolonged bleeding.</p>
+  <p><strong>Nursing care:</strong> assess for bleeding, avoid unnecessary trauma, use a soft toothbrush and electric razor where appropriate, avoid intramuscular injections when possible, apply prolonged pressure after venepuncture and report signs of internal bleeding.</p>
+  <h4>Thrombocytosis</h4>
+  <p>Thrombocytosis is an increased platelet count. It may be reactive to another condition or associated with a bone-marrow disorder. Patients require assessment for both thrombotic and bleeding manifestations. Management depends on the cause and clinical risk.</p>
+
+  <h3 id="coagulation">13. Coagulation Disorders</h3>
+  <h4>Haemophilia</h4>
+  <p>Haemophilia is an inherited coagulation disorder caused by deficiency of a clotting factor. Haemophilia A involves factor VIII deficiency and haemophilia B involves factor IX deficiency. Bleeding may occur into joints and muscles or continue after injury or procedures.</p>
+  <ul>
+    <li>Assess for joint pain, swelling, restricted movement and deep tissue bleeding.</li>
+    <li>Administer prescribed clotting-factor replacement.</li>
+    <li>Protect affected joints and avoid activities that increase injury risk during bleeding episodes.</li>
+    <li>Avoid aspirin and other medicines that may worsen bleeding unless specifically prescribed.</li>
+    <li>Teach the patient and family how to recognise bleeding and follow the treatment plan.</li>
+  </ul>
+  <h4>Vitamin K deficiency</h4>
+  <p>Vitamin K is required for normal production of several coagulation factors. Deficiency can impair clotting and increase bleeding. Management includes treating the cause and administering vitamin K as prescribed.</p>
+
+  <h3 id="dic">14. Disseminated Intravascular Coagulation (DIC)</h3>
+  <p>DIC is an acquired disorder involving widespread activation of coagulation, with consumption of platelets and clotting factors. It may produce both abnormal clot formation and serious bleeding. It is associated with severe underlying conditions.</p>
+  <h4>Clinical manifestations</h4>
+  <ul>
+    <li>Bleeding from puncture sites, wounds or mucous membranes.</li>
+    <li>Bruising, petechiae and blood in urine or other body fluids.</li>
+    <li>Signs of impaired organ perfusion or organ dysfunction.</li>
+  </ul>
+  <h4>Management and nursing care</h4>
+  <p>Treatment focuses on the underlying cause and support of circulation and coagulation as clinically indicated. Monitor bleeding, vital signs, urine output, laboratory results and signs of organ dysfunction. Prepare to administer prescribed blood components and other treatment.</p>
+
+  <h3 id="wbc">15. White Blood Cell Disorders</h3>
+  <h4>Neutropenia</h4>
+  <p>Neutropenia is a reduced number of circulating neutrophils and increases susceptibility to infection. Fever may be the only early sign of infection.</p>
+  <ul>
+    <li>Monitor temperature and report fever immediately according to the clinical protocol.</li>
+    <li>Perform hand hygiene and follow infection-prevention precautions.</li>
+    <li>Assess for subtle signs of infection and monitor blood counts.</li>
+    <li>Administer prescribed antimicrobial or growth-factor therapy.</li>
+  </ul>
+  <h4>Neutrophilia</h4>
+  <p>Neutrophilia is an increased neutrophil count and may occur in response to infection, inflammation, tissue injury, stress or selected medications. Assessment and treatment focus on the underlying cause.</p>
+
+  <h3 id="leukaemia">16. Leukaemia</h3>
+  <p>Leukaemia is a malignant disorder of blood-forming tissues characterised by abnormal proliferation of white-cell precursors. The abnormal cells may crowd the bone marrow and interfere with normal production of red blood cells, white blood cells and platelets.</p>
+  <h4>Major types</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Type</th><th>General description</th></tr></thead>
+    <tbody>
+      <tr><td>Acute lymphoblastic leukaemia (ALL)</td><td>Rapid proliferation of immature lymphoid cells.</td></tr>
+      <tr><td>Acute myeloid leukaemia (AML)</td><td>Rapid proliferation of immature myeloid cells.</td></tr>
+      <tr><td>Chronic lymphocytic leukaemia (CLL)</td><td>Usually slower accumulation of abnormal mature-appearing lymphocytes.</td></tr>
+      <tr><td>Chronic myeloid leukaemia (CML)</td><td>Clonal myeloid-cell disorder that commonly follows a chronic course.</td></tr>
+    </tbody>
+  </table></div>
+  <h4>Clinical manifestations</h4>
+  <ul>
+    <li>Anaemia-related fatigue, pallor and breathlessness.</li>
+    <li>Infection related to impaired normal white-cell function.</li>
+    <li>Bleeding, bruising and petechiae due to low platelet levels.</li>
+    <li>Bone pain, fever, weight loss and enlarged lymph nodes, liver or spleen.</li>
+  </ul>
+  <h4>Management and nursing care</h4>
+  <p>Treatment may include chemotherapy, targeted therapy, immunotherapy, transfusion support and stem-cell transplantation in selected cases. Nursing care includes infection prevention, bleeding precautions, monitoring for treatment complications, nutritional support, management of nausea and fatigue, pain relief and emotional support.</p>
+
+  <h3 id="lymphoma">17. Lymphomas and Lymphatic Disorders</h3>
+  <h4>Lymphoedema</h4>
+  <p>Lymphoedema is swelling caused by impaired lymphatic drainage and accumulation of lymph fluid in tissues. Care may include skin care, limb protection, prescribed compression, exercise and other measures directed by the treating team.</p>
+  <h4>Hodgkin lymphoma</h4>
+  <p>Hodgkin lymphoma is a malignant lymphatic disorder characterised by the presence of characteristic Reed–Sternberg cells. It commonly presents with painless lymph-node enlargement. Fever, night sweats, weight loss and itching may occur.</p>
+  <h4>Non-Hodgkin lymphoma</h4>
+  <p>Non-Hodgkin lymphoma is a diverse group of lymphoid malignancies. Presentation varies with the type and site of disease and may include lymph-node enlargement, systemic symptoms or involvement of organs outside lymph nodes.</p>
+  <h4>Nursing care</h4>
+  <ul>
+    <li>Monitor lymph-node changes, systemic symptoms and treatment effects.</li>
+    <li>Provide support during chemotherapy or radiotherapy.</li>
+    <li>Observe for infection, bleeding, fatigue and nutritional problems.</li>
+    <li>Support coping, understanding of treatment and follow-up attendance.</li>
+  </ul>
+
+  <h3 id="mono">18. Infectious Mononucleosis</h3>
+  <p>Infectious mononucleosis is an infectious illness commonly associated with Epstein–Barr virus. Manifestations may include fever, sore throat, lymph-node enlargement, fatigue and splenic enlargement.</p>
+  <p>Management is generally supportive. Nursing care includes promoting rest, adequate fluid intake, symptom relief as prescribed and education about avoiding activities that may injure an enlarged spleen until medically cleared.</p>
+
+  <h3 id="myeloma">19. Multiple Myeloma</h3>
+  <p>Multiple myeloma is a malignant proliferation of plasma cells in the bone marrow. It may cause bone destruction, anaemia, increased susceptibility to infection, renal impairment and abnormal protein production.</p>
+  <h4>Clinical manifestations</h4>
+  <ul>
+    <li>Bone pain, particularly in the back or ribs, and pathological fractures.</li>
+    <li>Fatigue and weakness associated with anaemia.</li>
+    <li>Recurrent infections.</li>
+    <li>Renal impairment and manifestations associated with abnormal calcium levels.</li>
+  </ul>
+  <h4>Nursing management</h4>
+  <ul>
+    <li>Assess pain, mobility, fracture risk, hydration and renal function.</li>
+    <li>Use safe handling and movement techniques to protect fragile bones.</li>
+    <li>Monitor for infection and administer prescribed treatment.</li>
+    <li>Support nutrition, activity within safe limits and emotional coping.</li>
+  </ul>
+
+  <h3 id="spleen">20. Disorders of the Spleen</h3>
+  <p>The spleen filters blood, removes aged or damaged blood cells and contributes to immune function. Splenic disorders may involve enlargement, altered sequestration or injury.</p>
+  <p>Splenomegaly may accompany haematological, infectious or other systemic disorders. Assessment includes abdominal symptoms, relevant blood counts and signs of the underlying disease. Patients with an enlarged spleen may require advice to avoid abdominal trauma because of the risk of splenic injury.</p>
+
+  <h3 id="transfusion">21. Blood Transfusion</h3>
+  <p>Blood transfusion is the administration of blood or blood components to replace deficient components or support the patient during specific clinical conditions. Components may include red blood cells, platelets, plasma and cryoprecipitate, depending on the indication.</p>
+  <h4>Before transfusion</h4>
+  <ul>
+    <li>Verify the prescription and ensure that required consent and compatibility testing have been completed.</li>
+    <li>Confirm the patient's identity using the approved identification process.</li>
+    <li>Check the blood component, compatibility label, expiry and integrity according to institutional policy.</li>
+    <li>Record baseline vital signs and assess the patient.</li>
+    <li>Use the approved blood-administration equipment and follow local transfusion policy.</li>
+  </ul>
+  <h4>During transfusion</h4>
+  <ul>
+    <li>Begin and monitor the transfusion according to institutional protocol; observe the patient closely at the start.</li>
+    <li>Monitor vital signs and watch for fever, chills, rash, itching, breathlessness, pain or circulatory changes.</li>
+    <li>Do not add medication to the blood component or use an incompatible solution in the same line.</li>
+    <li>Document the component, start and completion times, observations and patient response.</li>
+  </ul>
+  <h4>If a transfusion reaction is suspected</h4>
   <ol>
-    <li>
-      <strong>Extravascular hemolysis:</strong>
-      The spleen removes erythrocytes from circulation at an increased
-      rate. Destruction occurs mainly in the macrophages of the spleen,
-      liver and bone marrow.
-    </li>
-    <li>
-      <strong>Intravascular hemolysis:</strong>
-      Erythrocytes are destroyed within the circulation, releasing
-      their contents into the plasma.
-    </li>
+    <li>Stop the transfusion immediately.</li>
+    <li>Maintain venous access with compatible intravenous fluid according to local protocol.</li>
+    <li>Assess the patient, check vital signs and summon the responsible clinician.</li>
+    <li>Recheck patient and component identification and notify the blood bank/transfusion service.</li>
+    <li>Follow instructions for returning the blood bag and tubing and collecting required specimens.</li>
+    <li>Document the event, observations, actions and patient outcome.</li>
   </ol>
 
-  <h4>Etiology</h4>
-  <p><strong>Acquired causes</strong></p>
-  <ul>
-    <li>Immune-mediated destruction, including transfusion reactions, haemolytic disease of the newborn and autoimmune haemolytic anaemia.</li>
-    <li>Traumatic destruction associated with prosthetic heart valves, structural heart abnormalities, haemolytic uraemic syndrome, disseminated intravascular coagulation and haemodialysis.</li>
-    <li>Chemical causes, including oxidative drugs, arsenic, lead, copper and snake venom.</li>
-    <li>Physical causes such as burns and radiation injury.</li>
-    <li>Hypophosphataemia.</li>
-  </ul>
-
-  <p><strong>Hereditary causes</strong></p>
-  <ul>
-    <li>Structural defects of the red blood cell membrane.</li>
-    <li>Enzyme deficiencies, including glucose-6-phosphate dehydrogenase deficiency.</li>
-    <li>Abnormalities of haemoglobin synthesis or structure, including sickle cell disease and thalassaemia.</li>
-  </ul>
-
-  <h4>Clinical Manifestations</h4>
-  <ul>
-    <li>Manifestations depend on the rate and severity of haemolysis.</li>
-    <li>Dyspnoea and palpitations may occur during severe haemolysis.</li>
-    <li>Congestive heart failure may occur in severe episodes.</li>
-  </ul>
-
-  <h3>Hereditary Spherocytosis</h3>
-  <p>
-    Hereditary spherocytosis is a hereditary red blood cell membrane
-    disorder associated with increased fragility of erythrocytes
-    and their destruction, particularly in the spleen.
-  </p>
-
-  <h3>Enzyme Deficiency Anaemia</h3>
-
-  <h4>Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency</h4>
-  <p>
-    G6PD deficiency is an inherited enzyme deficiency that interferes
-    with glucose metabolism in red blood cells. Exposure to oxidative
-    foods or drugs increases the metabolic requirements of the cells.
-    Older red blood cells become damaged and are destroyed by haemolysis.
-  </p>
-
-  <h4>Clinical Manifestations</h4>
-  <ul>
-    <li>Back pain.</li>
-    <li>Jaundice.</li>
-    <li>Haemoglobinuria.</li>
-    <li>Haemolytic episodes may persist for 7 to 10 days after exposure to oxidising agents.</li>
-  </ul>
-
-  <h4>Diagnosis</h4>
-  <p>
-    Diagnosis is established by an assay for the G6PD enzyme.
-  </p>
-
-  <h4>Management</h4>
-  <ul>
-    <li>Identify and stop the causative drug or agent.</li>
-    <li>Provide rest and adequate hydration during acute haemolysis.</li>
-    <li>Assess kidney function.</li>
-    <li>Treat infections promptly.</li>
-    <li>Blood transfusion may be necessary during haemolytic episodes.</li>
-    <li>Screen high-risk individuals for G6PD deficiency before administering oxidative drugs.</li>
-  </ul>
-
-  <h4>Nursing Care</h4>
-  <ul>
-    <li>Manage acute haemolytic episodes.</li>
-    <li>Monitor hydration and kidney function.</li>
-    <li>Educate the patient and family about factors that precipitate haemolysis.</li>
-    <li>Teach the patient to avoid precipitating drugs.</li>
-    <li>Emphasise prompt treatment of bacterial and viral infections.</li>
-  </ul>
-
-  <h3>Sickle Cell Disease</h3>
-
-  <h4>Definition and Etiology</h4>
-  <p>
-    Sickle cell disease is a group of inherited disorders caused by
-    abnormal properties of red blood cells resulting from mutant
-    sickle haemoglobin (HbS). Sickle cell anaemia is an autosomal
-    recessive disorder in which the individual is homozygous for HbS.
-  </p>
-
-  <h4>Genetic Forms</h4>
-  <table>
-    <thead>
-      <tr>
-        <th>Genetic condition</th>
-        <th>Haemoglobin</th>
-        <th>Clinical condition</th>
-      </tr>
-    </thead>
+  <h3 id="reactions">22. Transfusion Reactions and Complications</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Reaction</th><th>Possible manifestations</th><th>Important response</th></tr></thead>
     <tbody>
-      <tr>
-        <td>Homozygous normal</td>
-        <td>HbA, HbA</td>
-        <td>Normal haemoglobin</td>
-      </tr>
-      <tr>
-        <td>Heterozygous</td>
-        <td>HbA, HbS</td>
-        <td>Sickle cell trait</td>
-      </tr>
-      <tr>
-        <td>Homozygous for HbS</td>
-        <td>HbS, HbS</td>
-        <td>Sickle cell anaemia</td>
-      </tr>
+      <tr><td>Acute haemolytic reaction</td><td>Fever, chills, back or flank pain, hypotension, haemoglobinuria, bleeding, shock and renal injury.</td><td>Stop transfusion; urgent assessment, notify clinician and blood bank, send required samples and monitor renal function and urine output.</td></tr>
+      <tr><td>Febrile non-haemolytic reaction</td><td>Fever, chills, headache and discomfort during or after transfusion.</td><td>Stop and assess; exclude more serious causes. Treat as prescribed and follow instructions before any restart.</td></tr>
+      <tr><td>Mild allergic reaction</td><td>Itching, flushing and urticaria.</td><td>Stop and assess; administer prescribed treatment. Restart only if specifically authorised under protocol.</td></tr>
+      <tr><td>Severe allergic / anaphylactic reaction</td><td>Wheezing, respiratory distress, angio-oedema, hypotension or shock.</td><td>Stop transfusion and initiate emergency management immediately. Do not restart the implicated component.</td></tr>
+      <tr><td>Delayed haemolytic reaction</td><td>Later fever, jaundice, anaemia, dark urine or unexpected fall in haemoglobin.</td><td>Notify the clinical team and transfusion service; investigate and monitor as directed.</td></tr>
+      <tr><td>Transfusion-associated circulatory overload</td><td>Dyspnoea, cough, hypertension, raised venous pressure and pulmonary congestion.</td><td>Stop or slow as directed, sit the patient upright, provide oxygen and prescribed treatment; notify the clinician.</td></tr>
+      <tr><td>Transfusion-related acute lung injury</td><td>Acute respiratory distress and hypoxaemia during or shortly after transfusion.</td><td>Stop transfusion, provide urgent respiratory support and notify the clinician and blood bank.</td></tr>
+      <tr><td>Septic reaction</td><td>High fever, rigors, vomiting, hypotension and shock.</td><td>Stop transfusion, obtain cultures as ordered, notify the clinical team and blood bank, and administer prescribed urgent treatment.</td></tr>
+      <tr><td>Graft-versus-host disease</td><td>Fever, rash, diarrhoea, liver dysfunction and marrow suppression after transfusion.</td><td>Urgent specialist management; prevention in at-risk patients includes appropriately irradiated components.</td></tr>
     </tbody>
-  </table>
+  </table></div>
+  <div class="note"><strong>Safety reminder:</strong> Any suspected transfusion reaction requires immediate cessation of the transfusion and prompt assessment. Follow the facility's transfusion-reaction protocol and the blood bank's instructions.</div>
 
-  <p>
-    When both parents have sickle cell trait, there is a 25% chance
-    with each pregnancy of having a child with sickle cell anaemia.
-  </p>
-
-  <h4>Clinical Manifestations</h4>
-  <p>
-    The clinical manifestations and complications are associated
-    with chronic haemolysis and sickling of red blood cells.
-  </p>
-
-  <h4>Management and Nursing Care</h4>
+  <h3 id="donor">23. Blood Donor Screening</h3>
+  <p>Donor screening is undertaken to protect both the donor and the recipient. It includes a health history, physical assessment and required laboratory testing according to the current national blood-service requirements.</p>
+  <p>Screening considers factors such as:</p>
   <ul>
-    <li>Manage acute episodes and complications.</li>
-    <li>Educate the patient and family about factors that precipitate sickling episodes.</li>
-    <li>Teach the importance of preventing and promptly treating bacterial and viral illnesses.</li>
-    <li>Educate the patient about avoiding precipitating drugs.</li>
+    <li>Current illness, fever or infection.</li>
+    <li>History or risk of transfusion-transmissible infections, assessed using approved testing and current eligibility criteria.</li>
+    <li>Anaemia or haemoglobin below the accepted donation threshold.</li>
+    <li>Abnormal vital signs or a condition that could make donation unsafe.</li>
+    <li>Significant cardiovascular, respiratory, hepatic or other medical conditions.</li>
+    <li>Recent surgery, pregnancy, transfusion, vaccination, medication use or other circumstances requiring temporary or permanent deferral under current guidelines.</li>
+    <li>Bleeding disorders or other conditions that may place the donor at risk.</li>
   </ul>
-  <h3>Erythrocytosis</h3>
-
-<p>
-  Erythrocytosis refers to an abnormal increase in erythrocytes.
-  The increase may be secondary to hypoxia, certain erythropoietin-producing
-  tumours or a primary disorder such as polycythaemia vera. In hypoxia,
-  red blood cells increase as a compensatory mechanism to carry additional oxygen.
-</p>
-
-<h3>Polycythaemia Vera</h3>
-
-<p>
-  Polycythaemia vera is a myeloproliferative disorder of the pluripotent
-  stem cell. It involves an increased number of red blood cells.
-  The increase may impair blood circulation because of increased blood
-  viscosity and blood volume.
-</p>
-
-<h4>Etiology</h4>
-<ul>
-  <li><strong>Primary polycythaemia:</strong> Results from a chromosomal mutation in a single pluripotent stem cell. It may be associated with thrombocytosis and leukocytosis.</li>
-  <li><strong>Secondary polycythaemia:</strong> Results from hypoxia, which stimulates erythrocyte production. Causes include high altitude, pulmonary disease, cardiovascular disease, alveolar hypoventilation, defective oxygen transport and tissue hypoxia.</li>
-</ul>
-
-<h4>Pathophysiology</h4>
-<p>
-  Polycythaemia vera is a bone marrow disorder characterised by
-  erythrocytosis, usually with simultaneous leukocytosis and
-  thrombocytosis. It causes hypervolaemia, increased blood viscosity
-  and platelet dysfunction.
-</p>
-
-<h4>Clinical Manifestations</h4>
-<ul>
-  <li>Headache, vertigo and dizziness.</li>
-  <li>Tinnitus and visual disturbances.</li>
-  <li>Angina and congestive heart failure.</li>
-  <li>Intermittent claudication and thrombophlebitis.</li>
-  <li>Thrombosis and tissue hypoxia.</li>
-  <li>Generalised pruritus.</li>
-  <li>Petechiae, ecchymosis, epistaxis and gastrointestinal bleeding.</li>
-  <li>Hepatomegaly and splenomegaly.</li>
-  <li>Early satiety and abdominal fullness.</li>
-  <li>Peptic ulcer pain and a ruddy complexion (plethora).</li>
-  <li>Hyperuricaemia, which may cause secondary gout.</li>
-</ul>
-
-<p>
-  The most serious complication is cerebrovascular accident (CVA)
-  secondary to thrombosis.
-</p>
-
-<h4>Management</h4>
-<p>
-  Diagnosis is confirmed by blood tests showing increased haemoglobin,
-  haematocrit, white blood cells and platelets. Other investigations
-  include bone marrow examination, which may show hypercellularity,
-  and assessment of uric acid and other laboratory levels.
-</p>
-
-<p>
-  Treatment aims to reduce blood volume, blood viscosity and bone
-  marrow activity. It includes:
-</p>
-<ul>
-  <li>Periodic phlebotomy to reduce red cell mass and maintain haemoglobin and haematocrit at normal levels.</li>
-  <li>Alkylating agents such as busulfan, hydroxyurea and melphalan.</li>
-  <li>Radioactive phosphorus or interferon to inhibit bone marrow activity.</li>
-</ul>
-
-<h4>Nursing Management</h4>
-<ul>
-  <li>Assist with or perform phlebotomy according to institutional policy.</li>
-  <li>Monitor fluid intake and output during hydration therapy to prevent fluid overload or dehydration.</li>
-  <li>Administer prescribed myelosuppressive drugs and observe the patient for side effects.</li>
-  <li>Teach the patient about medications and their side effects.</li>
-  <li>Explain the importance of regular medical care, blood tests and phlebotomy.</li>
-  <li>Monitor for iron deficiency that may result from repeated phlebotomy.</li>
-  <li>Manage complications as they occur.</li>
-</ul>
-
-<h3>Anaemia Caused by Blood Loss</h3>
-
-<p>
-  Anaemia resulting from blood loss may be caused by either acute
-  or chronic blood loss.
-</p>
-
-<h4>Etiology and Pathophysiology</h4>
-
-<p><strong>Acute blood loss:</strong> Occurs as a result of sudden haemorrhage. Causes include trauma, complications of surgery and diseases that disrupt vascular integrity.</p>
-
-<p>
-  Sudden blood loss reduces the total blood volume and may lead to
-  hypovolaemic shock. When blood loss occurs more gradually, the body
-  may maintain blood volume by increasing plasma volume. However,
-  the number of red blood cells available to carry oxygen is reduced.
-</p>
-
-<p><strong>Chronic blood loss:</strong> Sources include bleeding ulcers, haemorrhoids, menstrual blood loss and postmenopausal bleeding.</p>
-
-<h4>Clinical Manifestations</h4>
-<p>
-  The manifestations of acute blood loss depend on the degree of
-  blood volume lost.
-</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Blood volume lost</th>
-      <th>Clinical manifestations</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>10%</td>
-      <td>No clinical manifestations.</td>
-    </tr>
-    <tr>
-      <td>20%</td>
-      <td>No detectable signs or symptoms at rest; tachycardia with exercise and slight postural hypertension.</td>
-    </tr>
-    <tr>
-      <td>30%</td>
-      <td>Normal supine blood pressure and pulse at rest; postural hypertension and tachycardia with exercise.</td>
-    </tr>
-    <tr>
-      <td>40%</td>
-      <td>Blood pressure, central venous pressure and cardiac output below normal at rest; rapid, thready pulse and cold, clammy skin.</td>
-    </tr>
-    <tr>
-      <td>50%</td>
-      <td>Shock and potential death.</td>
-    </tr>
-  </tbody>
-</table>
-
-<h4>Management</h4>
-<ul>
-  <li>Replace blood volume to prevent shock.</li>
-  <li>Identify the source of haemorrhage and stop the blood loss.</li>
-  <li>Administer intravenous fluids as prescribed. These may include dextran, hetastarch, albumin or crystalloid electrolyte solutions such as Ringer's lactate.</li>
-  <li>Administer packed red blood cells when blood loss is significant.</li>
-  <li>Provide iron supplementation when indicated to support erythrocyte production.</li>
-  <li>In chronic blood loss, identify and manage the underlying cause.</li>
-</ul>
-
-<h3>Disorders of Haemostasis</h3>
-
-<p>
-  The haemostatic process involves the vascular endothelium, platelets
-  and coagulation factors. These normally function together to stop
-  haemorrhage and repair vascular injury. Disruption of any of these
-  components may result in bleeding or thrombotic disorders.
-</p>
-
-<h4>Common Disorders</h4>
-
-<p><strong>1. Platelet disorders</strong></p>
-<ul>
-  <li><strong>Thrombocytopenia:</strong> Decreased number of platelets.</li>
-  <li><strong>Thrombocytosis:</strong> Increased number of platelets.</li>
-  <li><strong>Bleeding syndrome:</strong> Disorders of platelet function.</li>
-</ul>
-
-<p><strong>2. Coagulation disorders</strong></p>
-<ul>
-  <li><strong>Haemophilia A:</strong> Deficiency of factor VIII.</li>
-  <li><strong>Haemophilia B:</strong> Deficiency of factor IX.</li>
-  <li><strong>Von Willebrand disease:</strong> Deficiency or dysfunction of von Willebrand factor, affecting platelet aggregation.</li>
-  <li><strong>Vitamin K deficiency:</strong> Deficiency of clotting factors II, VII, IX and X.</li>
-  <li><strong>Disseminated intravascular coagulation:</strong> An abnormal process involving widespread clotting followed by depletion of clotting components and bleeding.</li>
-</ul>
-
-<h3>Thrombocytopenia</h3>
-
-<p>
-  Thrombocytopenia is defined as a lower-than-normal number of
-  circulating platelets. The normal platelet range given in the
-  textbook is 150,000 to 400,000.
-  </p>
-  <h4>Etiology</h4>
-
-<p>
-  Platelet disorders may be inherited, but the majority are acquired.
-  Acquired disorders occur because of decreased platelet production
-  or increased platelet destruction. Some abnormalities may also
-  follow the ingestion of certain foods and drugs.
-</p>
-
-<h5>1. Decreased Platelet Production</h5>
-
-<ul>
-  <li><strong>Inherited:</strong>
-    <ul>
-      <li>Fanconi's syndrome (pancytopenia).</li>
-      <li>Hereditary thrombocytopenia.</li>
-    </ul>
-  </li>
-  <li><strong>Acquired:</strong>
-    <ul>
-      <li>Aplastic anaemia.</li>
-      <li>Haematological malignant disorders.</li>
-      <li>Myelosuppressive drugs.</li>
-      <li>Chronic alcoholism.</li>
-      <li>Exposure to ionising radiation.</li>
-      <li>Viral infections.</li>
-      <li>Deficiencies of cobalamin and folic acid.</li>
-    </ul>
-  </li>
-</ul>
-
-<h5>2. Increased Platelet Destruction</h5>
-
-<ul>
-  <li><strong>Non-immune:</strong>
-    <ul>
-      <li>Thrombotic thrombocytopenic purpura.</li>
-      <li>Pregnancy.</li>
-      <li>Infection.</li>
-      <li>Drug-induced destruction.</li>
-      <li>Severe burns.</li>
-    </ul>
-  </li>
-  <li><strong>Immune:</strong>
-    <ul>
-      <li>Immune thrombocytopenic purpura.</li>
-      <li>Human immunodeficiency virus infection.</li>
-      <li>Drug-induced destruction.</li>
-    </ul>
-  </li>
-  <li>Splenomegaly.</li>
-</ul>
-
-<h5>3. Drugs and Substances Causing Abnormalities in Platelet Function</h5>
-
-<ul>
-  <li><strong>Suppression of platelet production:</strong>
-    <ul>
-      <li>Thiazide diuretics.</li>
-      <li>Alcohol.</li>
-      <li>Oestrogen.</li>
-      <li>Chemotherapeutic drugs.</li>
-    </ul>
-  </li>
-  <li><strong>Abnormal platelet aggregation:</strong>
-    <ul>
-      <li>NSAIDs, including ibuprofen, indomethacin and naproxen.</li>
-      <li>Antibiotics, including penicillin and cephalosporins.</li>
-      <li>Analgesics such as aspirin and aspirin-containing drugs.</li>
-      <li>Spices such as ginger, cumin, turmeric, cloves and garlic.</li>
-      <li>Vitamins C and E.</li>
-      <li>Heparin.</li>
-    </ul>
-  </li>
-</ul>
-
-<h4>Pathophysiology</h4>
-
-<p>
-  The major signs of thrombocytopenia observable on physical
-  examination are petechiae, ecchymosis and purpura. Petechiae
-  occur in platelet disorders. The patient may give a history of
-  menorrhagia, epistaxis and gingival bleeding.
-</p>
-
-<p>
-  The patient should be questioned about recent viral infections,
-  which may produce transient thrombocytopenia, drugs currently
-  being used and the extent of alcohol consumption.
-</p>
-
-<h4>Clinical Manifestations</h4>
-
-<p>
-  Although thrombocytopenia has different causes, its clinical
-  manifestations are similar.
-</p>
-
-<ul>
-  <li><strong>Petechiae:</strong> Small, flat, pinpoint red or reddish-brown spots caused by bleeding into the skin.</li>
-  <li><strong>Purpura:</strong> Reddish skin bruising resulting when petechiae become numerous.</li>
-  <li><strong>Ecchymoses:</strong> Larger purplish lesions caused by haemorrhage. They may be flat or raised, and pain and tenderness may sometimes be present.</li>
-  <li>Prolonged bleeding after routine procedures such as venipuncture or intramuscular injections.</li>
-  <li>Weakness, fainting, dizziness and tachycardia.</li>
-  <li>Abdominal pain and other manifestations of internal blood loss.</li>
-</ul>
-
-<p>
-  The major complication of thrombocytopenia is haemorrhage.
-  Haemorrhage may be gradual or acute, internal or external.
-  It may occur in any part of the body, including the joints,
-  retina and brain. Cerebral haemorrhage may be fatal.
-</p>
-
-<h4>Management</h4>
-
-<p>
-  Diagnostic studies include complete laboratory investigations
-  to determine the status of all blood components. The commonly
-  used tests for platelet assessment include:
-</p>
-
-<ul>
-  <li>Platelet count.</li>
-  <li>Peripheral blood smear.</li>
-  <li>Bleeding time.</li>
-  <li>Bone marrow examination to determine the presence of megakaryocytes, the precursors of platelets, and to identify other abnormalities such as neoplastic invasion, aplastic anaemia or fibrosis.</li>
-</ul>
-
-<p><strong>Treatment according to the cause includes:</strong></p>
-
-<h5>1. Immune Thrombocytopenic Purpura (ITP)</h5>
-
-<ul>
-  <li>Corticosteroids.</li>
-  <li>Platelet transfusions.</li>
-  <li>Intravenous immunoglobulin.</li>
-  <li>Danazol (an androgen).</li>
-  <li>Immunosuppressive drugs such as cyclophosphamide and azathioprine.</li>
-  <li>Splenectomy.</li>
-</ul>
-
-<p>
-  Corticosteroids decrease antibody production and the
-  phagocytosis of antibody-coated platelets. Splenectomy removes
-  the principal organ involved in the destruction of these
-  antibody-coated platelets.
-</p>
-
-<h5>2. Thrombotic Thrombocytopenic Purpura (TTP)</h5>
-
-<ul>
-  <li>Plasma infusion.</li>
-  <li>Plasmapheresis and plasma exchange.</li>
-  <li>High-dose prednisone.</li>
-  <li>Splenectomy.</li>
-</ul>
-
-<h5>3. Decreased Platelet Production</h5>
-
-<ul>
-  <li>Identification and treatment of the underlying cause.</li>
-  <li>Corticosteroids.</li>
-  <li>Platelet transfusion.</li>
-  <li>Thrombopoietin (investigational).</li>
-</ul>
-
-<p>
-  The goal during acute episodes of thrombocytopenia is to prevent
-  or control haemorrhage. The nurse should assess bleeding sites
-  and take appropriate measures according to institutional
-  policies and standard guidelines.
-</p>
-
-<h4>Nursing Management</h4>
-
-<p>
-  A major concern in caring for patients with a decreased platelet
-  count is the associated bleeding tendency. Bleeding following
-  trauma is likely when the platelet count is below 60,000/mm³.
-  Spontaneous haemorrhage may become life-threatening when the
-  platelet count is below 20,000/mm³.
-</p>
-
-<p>
-  Continuous nursing assessment is essential and includes
-  observation for increased ecchymoses, petechiae, bleeding
-  from other sites and changes in mental status. Avoidance
-  of trauma is important.
-</p>
-
-<h5>Bleeding Precautions</h5>
-
-<ul>
-  <li>Test all urine and stools for blood using the guaiac test.</li>
-  <li>Do not take the patient's temperature rectally.</li>
-  <li>Do not administer intramuscular injections.</li>
-  <li>Apply pressure to venipuncture sites for 5 minutes and arterial puncture sites for 10 minutes.</li>
-  <li>Avoid unnecessary procedures that may cause bleeding.</li>
-</ul>
-
-<h5>Patient Education</h5>
-
-<ul>
-  <li>Explain the nature of the disorder.</li>
-  <li>Teach the patient to recognise signs of decreased platelets, including petechiae, ecchymosis, gingival bleeding, haematuria and menorrhagia.</li>
-  <li>Explain the names, dosages, frequency and side effects of prescribed medications, particularly corticosteroids.</li>
-  <li>Emphasise the importance of not stopping corticosteroids abruptly.</li>
-</ul>
-
-<h5>Measures to Prevent Injury</h5>
-
-<ul>
-  <li>Use a soft toothbrush or oral swab for mouth care.</li>
-  <li>Do not use dental floss.</li>
-  <li>Keep the mouth clean and free of debris.</li>
-  <li>Avoid rectal medications and enemas.</li>
-  <li>Use an electric shaver.</li>
-  <li>Apply direct pressure for 5–10 minutes if bleeding occurs.</li>
-  <li>Avoid contact sports, electrosurgery and tooth extraction.</li>
-  <li>Avoid blood-thinning drugs such as aspirin because they decrease platelet sticking ability.</li>
-  <li>Read the labels of over-the-counter medications and understand their effects on platelet function.</li>
-  <li>Attend regular medical follow-up appointments.</li>
-</ul>
-
-<p>
-  Thrombocytosis is defined as the presence of an abnormally
-  high number of circulating platelets.
-</p>
-
-<h4>Etiology and Pathophysiology</h4>
-
-<p>
-  Mild bleeding syndrome may occur when platelets are
-  quantitatively normal but functionally defective.
-</p>
-
-<p>
-  Drugs, particularly aspirin, are a common cause of platelet
-  abnormalities. Aspirin inhibits the release of intrinsic
-  platelet adenosine diphosphate (ADP), producing a defect
-  in platelet aggregation. This defect remains for the
-  lifespan of the platelet.
-</p>
-
-<p>
-  Thrombocytosis is categorised as:
-</p>
-
-<ul>
-  <li>Reactive thrombocytosis (hyperactive bone marrow).</li>
-  <li>Essential thrombocytosis (myeloproliferative syndrome).</li>
-</ul>
-
-<p>Associated conditions include:</p>
-
-<ul>
-  <li>Polycythaemia vera.</li>
-  <li>Myelofibrosis.</li>
-  <li>Splenectomy.</li>
-  <li>Iron-deficiency anaemia.</li>
-  <li>Chronic inflammatory diseases.</li>
-  <li>Haemorrhagic thrombocythaemia.</li>
-  <li>Advanced carcinoma.</li>
-</ul>
-
-<h4>Clinical Manifestations</h4>
-
-<ul>
-  <li>Thrombosis.</li>
-  <li>Increased bleeding tendency.</li>
-  <li>Platelet count above 1,000,000/ml.</li>
-</ul>
-
-<h4>Management</h4>
-
-<p>
-  The abnormality may be detected by a bleeding-time test
-  or, more sensitively, by platelet aggregation tests.
-  Patients with platelet-function disorders have clinical
-  manifestations and care needs similar to those of
-  persons with thrombocytopenia.
-</p>
-
-<p>Treatment includes:</p>
-
-<ul>
-  <li>Control of the underlying cause.</li>
-  <li>Myelosuppressive drug therapy.</li>
-  <li>Plasmapheresis to reduce the circulating platelet count.</li>
-  <li>Antiplatelet agents such as aspirin and dipyridamole.</li>
-</ul>
-
-<h3>Disorders of Coagulation</h3>
-
-<h4>Haemophilia</h4>
-
-<h5>Etiology and Pathophysiology</h5>
-
-<p>
-  Haemophilia is a hereditary bleeding disorder caused by
-  defective or deficient coagulation factors. The major
-  forms include:
-</p>
-
-<ul>
-  <li>
-    <strong>Haemophilia A:</strong> Classic haemophilia
-    caused by factor VIII deficiency.
-  </li>
-  <li>
-    <strong>Haemophilia B:</strong> Christmas disease
-    caused by factor IX deficiency.
-  </li>
-  <li>
-    <strong>Haemophilia C:</strong> Caused by factor XI deficiency.
-  </li>
-  <li>
-    <strong>Von Willebrand disease:</strong> A related
-    disorder involving dysfunction of von Willebrand factor.
-  </li>
-</ul>
-
-<p>
-  Haemophilias A and B are inherited as sex-linked recessive
-  disorders and are therefore almost exclusively limited
-  to males. Von Willebrand disease is autosomal dominant
-  and occurs in both sexes; a recessive form may occur in
-  severe disease.
-</p>
-
-<h5>Clinical Manifestations</h5>
-
-<ul>
-  <li>Slow, persistent and prolonged bleeding from minor trauma and small cuts.</li>
-  <li>Delayed bleeding after minor injuries, sometimes occurring several hours or days later.</li>
-  <li>Uncontrollable haemorrhage after dental extraction or irritation of the gums with a hard-bristle toothbrush.</li>
-  <li>Epistaxis, especially after a blow to the face.</li>
-  <li>Gastrointestinal bleeding from ulcers and gastritis.</li>
-  <li>Haematuria following genitourinary trauma.</li>
-  <li>Ecchymoses and subcutaneous haematomas.</li>
-  <li>Pain, anaesthesia and paralysis caused by nerve compression from haematoma formation.</li>
-  <li>Haemarthrosis, which may lead to joint deformity and crippling.</li>
-</ul>
-
-<p>
-  Haemarthrosis commonly affects the knees, elbows,
-  shoulders, hips and ankles. Life-threatening bleeding
-  may involve the retroperitoneal area, intracranial
-  structures and soft tissues.
-</p>
-
-<h5>Management</h5>
-
-<p>
-  Diagnosis is made through specific assays for factors
-  VIII, IX and XI. The partial thromboplastin time (PTT)
-  is prolonged in haemophilia A, B and C, while the
-  platelet count and prothrombin time are normal.
-</p>
-
-<p>
-  Treatment involves replacement of the deficient
-  coagulation factor. Local measures may include ice
-  packs, manual pressure, dressings, immobilisation,
-  elevation and topical coagulating agents such as
-  fibrin foam and thrombin.
-</p>
-
-<p>
-  Cryoprecipitate contains mainly factor VIII and
-  fibrinogen. Factor concentrates are also used in
-  treatment. Fresh frozen plasma, which was formerly
-  used for replacement therapy, is rarely used now.
-</p>
-
-<h5>Nursing Management</h5>
-
-<ul>
-  <li>
-    Control topical bleeding quickly by applying direct
-    pressure or ice packs. Topical haemostatic agents
-    such as Gelfoam, fibrin foam and thrombin may be used.
-  </li>
-  <li>
-    Administer the prescribed specific coagulation-factor
-    concentrate to raise the level of the deficient factor.
-  </li>
-  <li>
-    When joint bleeding occurs, completely rest the
-    affected joint and administer the prescribed
-    antihaemophilic factors.
-  </li>
-  <li>
-    Apply ice to the affected joint and administer
-    prescribed analgesics. Aspirin and aspirin-containing
-    compounds should never be used.
-  </li>
-  <li>
-    Begin range-of-motion exercises and physical therapy
-    after bleeding has ceased.
-  </li>
-  <li>
-    Avoid weight-bearing until swelling has resolved and
-    muscle strength has returned.
-  </li>
-  <li>
-    Observe for life-threatening complications, including
-    airway obstruction caused by bleeding into the neck
-    and pharynx, and intracranial bleeding.
-  </li>
-  <li>
-    Provide psychosocial support and assess the patient's
-    adaptation to the illness.
-  </li>
-  <li>
-    Teach the patient to recognise disease-related
-    complications and identify conditions requiring
-    hospitalisation.
-  </li>
-  <li>
-    Encourage daily oral hygiene without causing trauma
-    and teach measures for preventing cuts and injuries.
-  </li>
-  <li>
-    Advise the patient to wear a medical alert tag.
-  </li>
-  <li>
-    Genetic counselling is necessary because haemophilia
-    is hereditary.
-  </li>
-</ul>
-
-<h3>Vitamin K Deficiency</h3>
-
-<p>
-  Vitamin K is a fat-soluble vitamin that acts as a
-  cofactor in the synthesis of clotting factors II, VII,
-  IX and X. Approximately 50% of the required vitamin K
-  is obtained from the normal diet, while the remaining
-  50% is produced by intestinal bacteria.
-</p>
-
-<h4>Etiology</h4>
-
-<p>
-  Vitamin K deficiency may occur in people with reduced
-  dietary intake and in those receiving broad-spectrum
-  antibiotics, such as neomycin sulphate, which decreases
-  the growth of intestinal bacteria.
-</p>
-
-<p>
-  Interference with vitamin K absorption occurs in
-  intestinal diseases such as ulcerative colitis and
-  Crohn's disease, biliary disease and malabsorption
-  syndrome. Drugs such as large doses of salicylates,
-  quinine and barbiturates interfere with vitamin K function.
-</p>
-
-<h4>Clinical Manifestations</h4>
-
-<ul>
-  <li>Symptoms of anaemia associated with the underlying disorder.</li>
-  <li>Bleeding from mucous membranes.</li>
-  <li>Bleeding into tissues.</li>
-  <li>Postoperative haemorrhage.</li>
-  <li>Massive gastrointestinal bleeding in severe cases.</li>
-</ul>
-
-<h4>Management</h4>
-
-<p>
-  Diagnostic features include prolonged prothrombin time
-  (PT) and partial thromboplastin time (PTT), together
-  with decreased levels of vitamin K-dependent clotting
-  factors.
-</p>
-
-<p>
-  Treatment consists of treating the underlying disorder
-  and discontinuing causative drugs. For mild disorders,
-  a water-soluble vitamin K preparation (menadione) is
-  given orally or parenterally. In severe disorders,
-  a fat-soluble vitamin K preparation (phytonadione)
-  may be given.
-</p>
-
-<p>
-  Fresh frozen plasma partially corrects the disorder
-  immediately, whereas vitamin K therapy takes 6 to 24
-  hours to become effective.
-</p>
-
-<h4>Nursing Management</h4>
-
-<ul>
-  <li>Monitor vital signs.</li>
-  <li>Teach safety precautions to prevent bruising and bleeding episodes.</li>
-  <li>Advise the patient to avoid traumatic toothbrushing.</li>
-  <li>Avoid intramuscular injections.</li>
-  <li>Apply direct pressure immediately to any bleeding site.</li>
-</ul>
-
-<h3>Disseminated Intravascular Coagulation (DIC)</h3>
-
-<p>
-  Disseminated intravascular coagulation (DIC) is a
-  serious bleeding disorder resulting from abnormally
-  initiated and accelerated clotting.
-</p>
-
-<h4>Etiology</h4>
-
-<p>
-  DIC is not a disease itself. It is an abnormal response
-  of the normal clotting cascade stimulated by another
-  disease process or disorder.
-</p>
-
-<p><strong>1. Acute DIC</strong></p>
-
-<ul>
-  <li>
-    <strong>Shock:</strong> Haemorrhagic, cardiogenic
-    and anaphylactic shock.
-  </li>
-  <li>Septicaemia.</li>
-  <li>
-    <strong>Haemolytic processes:</strong>
-    Transfusion of mismatched blood and acute haemolysis
-    from infection or immunological disorders.
-  </li>
-  <li>
-    <strong>Obstetric conditions:</strong>
-    Abruptio placentae, amniotic fluid embolism,
-    toxemia and septic abortion.
-  </li>
-  <li>
-    <strong>Tissue damage:</strong>
-    Extensive burns, trauma, heat stroke, severe head
-    injury, transplant rejection, postoperative damage,
-    fat and pulmonary emboli, snake bites,
-    glomerulonephritis, acute anoxia and prosthetic devices.
-  </li>
-</ul>
-
-<p><strong>2. Subacute DIC</strong></p>
-
-<ul>
-  <li>
-    <strong>Neoplastic disease:</strong>
-    Adenocarcinoma, acute leukaemias, metastatic cancer
-    and pheochromocytoma.
-  </li>
-  <li><strong>Obstetric condition:</strong> Retained dead fetus.</li>
-</ul>
-
-<p><strong>3. Chronic DIC</strong></p>
-
-<ul>
-  <li>Liver disease.</li>
-  <li>Systemic lupus erythematosus (SLE).</li>
-  <li>Localised malignancy.</li>
-</ul>
-
-<p>
-  Other associated conditions include vascular diseases
-  such as aortic aneurysm, fat embolism, vasculitis,
-  crush injuries, brain injury, burns and ischaemia.
-</p>
-<h4>Pathophysiology</h4>
-
-<p>
-  The primary disease initiates the clotting process. The
-  response is generalised and occurs throughout the vascular
-  system, creating a state of hypercoagulability.
-</p>
-
-<p>
-  The fibrinolytic processes, which normally limit clot
-  extension and dissolve clots, are then stimulated. As
-  clotting factors become depleted and fibrinolysis
-  continues, a state of hypocoagulability develops.
-</p>
-
-<p>
-  The most common consequence of DIC is haemorrhage. This
-  occurs because of:
-</p>
-
-<ul>
-  <li>Decreased platelets.</li>
-  <li>
-    Depletion of clotting factors II, V, VIII and
-    fibrinogen.
-  </li>
-  <li>
-    Production of fibrin degradation products (FDP)
-    through fibrinolysis. These products act as
-    anticoagulants and increase the tendency to bleed.
-  </li>
-</ul>
-
-<h4>Clinical Manifestations</h4>
-
-<p>
-  As DIC progresses, bleeding may occur from mucous
-  membranes and tissues, including petechiae and
-  ecchymoses. Oral, gastrointestinal, genitourinary
-  and rectal bleeding may also occur, together with
-  bleeding after injections and venipuncture.
-</p>
-
-<p>Other manifestations include hypoxia, tachypnoea,
-haemoptysis, hypotension, acidosis and fever.</p>
-
-<p><strong>Neurological manifestations</strong></p>
-<ul>
-  <li>Confusion.</li>
-  <li>Irritability.</li>
-  <li>Headache.</li>
-  <li>Dizziness.</li>
-  <li>Seizures.</li>
-  <li>Fever.</li>
-  <li>Increased intracranial pressure (IICP).</li>
-  <li>Vertigo.</li>
-  <li>Loss of consciousness (LOC).</li>
-</ul>
-
-<p><strong>Sensory manifestations</strong></p>
-<ul>
-  <li>Blurred vision.</li>
-  <li>Intraocular haemorrhage.</li>
-  <li>Inner-ear bleeding.</li>
-  <li>Conjunctival haemorrhage.</li>
-  <li>Epistaxis.</li>
-</ul>
-
-<p><strong>Cardiovascular manifestations</strong></p>
-<ul>
-  <li>Tachycardia.</li>
-  <li>Chest pain.</li>
-  <li>Hypotension.</li>
-  <li>Absence of peripheral pulses.</li>
-  <li>
-    Abnormal or increased bleeding from venipuncture
-    or intravenous insertion sites.
-  </li>
-</ul>
-
-<p><strong>Genitourinary manifestations</strong></p>
-<ul>
-  <li>Progressive oliguria.</li>
-  <li>Haematuria.</li>
-  <li>Renal failure.</li>
-  <li>Bleeding around an indwelling Foley catheter.</li>
-  <li>Severe menstrual bleeding.</li>
-  <li>Vaginal bleeding.</li>
-  <li>Proteinuria.</li>
-</ul>
-
-<p><strong>Gastrointestinal manifestations</strong></p>
-<ul>
-  <li>Melena.</li>
-  <li>High-pitched bowel sounds.</li>
-  <li>Nausea.</li>
-  <li>Vomiting.</li>
-  <li>Abdominal distension.</li>
-  <li>Haematemesis.</li>
-</ul>
-
-<p><strong>Integumentary manifestations</strong></p>
-<ul>
-  <li>Cool, moist skin.</li>
-  <li>Cyanosis.</li>
-  <li>Petechiae.</li>
-  <li>Mottling.</li>
-  <li>Ecchymosis.</li>
-  <li>Purpura.</li>
-</ul>
-
-<p><strong>General manifestations</strong></p>
-<ul>
-  <li>Acidosis.</li>
-  <li>Acral cyanosis.</li>
-</ul>
-
-<h4>Management</h4>
-
-<p>
-  Diagnosis of DIC is confirmed by laboratory findings.
-  Abnormal red blood cells may be seen on peripheral
-  blood smear. Fibrinolysis is reflected by increased
-  fibrin split products and D-dimers.
-</p>
-
-<p>
-  Fibrinogen level and platelet count are decreased.
-  Prothrombin time (PT), partial thromboplastin time
-  (PTT) and thrombin time (TT) are prolonged. Assays
-  show decreased levels of factors V, VIII and IX.
-</p>
-
-<p>
-  Management always begins with treatment of the primary
-  disease. The goal is to control bleeding and restore
-  normal levels of clotting factors.
-</p>
-
-<p>
-  Blood products such as fresh frozen plasma, platelet
-  packs, cryoprecipitate and fresh whole blood may be
-  administered to replace depleted factors.
-</p>
-
-<p>
-  Heparin has been used to inhibit the underlying
-  thrombotic process; however, it may promote rather
-  than decrease bleeding, and its use is controversial.
-</p>
-
-<h4>Nursing Management</h4>
-
-<p>
-  Nursing management of a patient with DIC is extremely
-  challenging. The patient is critically ill and commonly
-  has numerous sites of bleeding.
-</p>
-
-<ul>
-  <li>
-    Observe and record the amount and nature of drainage
-    from chest and nasogastric tubes.
-  </li>
-  <li>
-    Monitor oozing from surgical incisions and progressive
-    discolouration of the skin.
-  </li>
-  <li>
-    Continually observe for new bleeding sites and
-    increases or decreases in bleeding, especially when
-    heparin therapy is being used.
-  </li>
-  <li>
-    Give medications orally or intravenously whenever
-    possible. Use small-gauge needles when injections
-    are necessary.
-  </li>
-  <li>
-    Apply all precautions necessary to prevent
-    haemorrhage, as described under thrombocytopenia.
-  </li>
-  <li>
-    Maintain fluid balance carefully because patients
-    with DIC usually lose large quantities of blood and
-    receive frequent transfusions and other fluid
-    replacements.
-  </li>
-  <li>
-    Monitor blood transfusion rates carefully and watch
-    for signs of fluid overload, such as a bounding pulse
-    and increasing central venous pressure.
-  </li>
-  <li>
-    Maintain accurate intake and output records.
-  </li>
-  <li>
-    Provide emotional support to family members and
-    educate them about the disease process, treatment
-    modalities and necessary precautions.
-  </li>
-</ul>
-
-<h3>Disorders of White Blood Cells (WBCs)</h3>
-
-<p>
-  The white blood cell (WBC), or leukocyte, system is
-  composed of neutrophils, lymphocytes, monocytes,
-  basophils and eosinophils. All except lymphocytes
-  are derived from a common stem cell.
-</p>
-
-<p>
-  The primary function of WBCs is to provide humoral
-  and cellular responses to infections. Neutrophils
-  are primarily responsible for phagocytosis and
-  destruction of bacteria and infectious organisms.
-  Lymphocytes are the principal cells involved in
-  immunity, including delayed hypersensitivity and
-  antibody production.
-</p>
-
-<p>
-  Any compromise in the integrity of the WBC system
-  makes a person susceptible to infection.
-</p>
-
-<p>
-  Leukopenia refers to a decrease in the total WBC
-  count, involving granulocytes, monocytes and
-  lymphocytes.
-</p>
-
-<p>
-  Granulocytopenia is a deficiency of granulocytes,
-  which include neutrophils, eosinophils and basophils.
-</p>
-
-<h3>Neutropenia</h3>
-
-<p>
-  Neutrophilic granulocytes play a major role in
-  phagocytising pathogenic microbes. Their levels
-  are closely monitored in clinical practice as an
-  indicator of a patient's risk for infection.
-</p>
-
-<p>
-  A reduction in neutrophils is termed neutropenia
-  or granulocytopenia. Neutropenia is defined in
-  the textbook as a neutrophil count of less than
-  2,000/mm³.
-</p>
-
-<h4>Etiology</h4>
-
-<p>
-  Neutropenia is not a disease but a syndrome that
-  occurs with various conditions. It may also be an
-  expected, side or unintended effect of certain
-  medications.
-</p>
-
-<p><strong>Haematological disorders</strong></p>
-<ul>
-  <li>Idiopathic neutropenia.</li>
-  <li>Cyclic neutropenia.</li>
-  <li>Aplastic anaemia.</li>
-  <li>Leukaemia.</li>
-</ul>
-
-<p><strong>Autoimmune disorders</strong></p>
-<ul>
-  <li>Systemic lupus erythematosus.</li>
-  <li>Felty's syndrome.</li>
-  <li>Rheumatoid arthritis.</li>
-</ul>
-
-<p><strong>Infections</strong></p>
-<ul>
-  <li>Viral infections, such as hepatitis, influenza, HIV and measles.</li>
-  <li>
-    Fulminant bacterial infections, such as typhoid fever
-    and miliary tuberculosis.
-  </li>
-</ul>
-
-<p><strong>Drug-induced causes</strong></p>
-<ul>
-  <li>
-    Antitumour antibiotics, such as daunorubicin and
-    doxorubicin.
-  </li>
-  <li>
-    Alkylating agents, such as nitrogen mustard,
-    busulfan and chlorambucil.
-  </li>
-  <li>
-    Antimetabolites, such as methotrexate and
-    6-mercaptopurine.
-  </li>
-  <li>Anti-inflammatory drugs, such as phenylbutazone.</li>
-  <li>
-    Antibacterial drugs, such as chloramphenicol,
-    trimethoprim-sulfamethoxazole and penicillin.
-  </li>
-  <li>Anticonvulsant drugs, such as phenytoin.</li>
-  <li>Antithyroid drugs.</li>
-  <li>Hypoglycaemic drugs, such as tolbutamide.</li>
-  <li>Phenothiazines, such as chlorpromazine.</li>
-  <li>
-    Psychotropic and antidepressant drugs, such as
-    clozapine and imipramine.
-  </li>
-  <li>
-    Miscellaneous drugs, including gold, penicillamine,
-    mepacrine and amodiaquine.
-  </li>
-  <li>Zidovudine (AZT).</li>
-</ul>
-
-<p><strong>Other causes</strong></p>
-<ul>
-  <li>Severe sepsis.</li>
-  <li>
-    Bone marrow infiltration, such as carcinoma,
-    tuberculosis and lymphoma.
-  </li>
-  <li>
-    Hypersplenism, including portal hypertension,
-    Felty's syndrome and storage diseases such as
-    Gaucher's disease.
-  </li>
-  <li>Nutritional deficiency of cobalamin and folic acid.</li>
-</ul>
-
-<h4>Pathophysiology</h4>
-
-<p>
-  Patients with neutropenia are predisposed to infection
-  by non-pathogenic organisms that normally constitute
-  the body's normal flora, as well as opportunistic
-  pathogens.
-</p>
-
-<p>
-  When the WBC count is depressed or immature WBCs
-  are present, normal phagocytic mechanisms are impaired.
-  Because of the diminished phagocytic response, the
-  classic signs of inflammation—redness, heat and
-  swelling—may not occur.
-</p>
-
-<p>
-  WBCs are major components of pus. Therefore, pus
-  formation may also be absent in patients with
-  neutropenia. Fever is consequently very significant
-  in recognising infection in a neutropenic patient.
-</p>
-
-<h4>Clinical Manifestations</h4>
-
-<p>
-  Fever in a neutropenic patient is generally assumed
-  to be caused by infection and requires immediate
-  attention. The immunocompromised condition can lead
-  to rapid, sometimes fatal progression of minor
-  infections to sepsis.
-</p>
-
-<p>
-  Common entry points for pathogenic organisms include
-  the mucous membranes of the throat and mouth, skin,
-  perineal area and pulmonary system.
-</p>
-
-<p>Clinical manifestations include:</p>
-
-<ul>
-  <li>Sore throat and difficulty swallowing.</li>
-  <li>Ulcerative lesions of the pharyngeal and buccal mucosa.</li>
-  <li>Diarrhoea.</li>
-  <li>Rectal tenderness.</li>
-  <li>Vaginal itching or discharge.</li>
-  <li>Shortness of breath.</li>
-  <li>Non-productive cough.</li>
-</ul>
-
-<p>
-  These seemingly minor complaints may progress to
-  fever, chills, sepsis and septic shock if not
-  recognised and treated early.
-</p>
-
-<h4>Management</h4>
-
-<p>
-  The primary diagnostic tests for assessing neutropenia
-  are the peripheral WBC count and bone marrow aspiration
-  and biopsy. A peripheral smear is used to assess
-  immature forms of WBCs.
-</p>
-
-<p>
-  Haematocrit level, reticulocyte count and platelet
-  count are performed to evaluate general bone marrow
-  function. Cultures of the nose, throat, sputum, urine,
-  stool and blood, as indicated, together with a chest
-  X-ray, may be necessary to confirm infection.
-</p>
-
-<p>Collaborative and nursing care include:</p>
-
-<ul>
-  <li>Determining the cause of neutropenia.</li>
-  <li>Identifying the offending organisms if infection has developed.</li>
-  <li>
-    Instituting prophylactic, empirical or therapeutic
-    antibiotic therapy.
-  </li>
-  <li>
-    Administering haematopoietic growth factors, such as
-    granulocyte colony-stimulating factor (G-CSF).
-  </li>
-  <li>
-    Instituting protective isolation practices, including
-    strict handwashing, visitor restrictions and a private
-    room. High-efficiency particulate air (HEPA) filtration
-    or a laminar airflow (LAF) environment may be used.
-  </li>
-  <li>
-    Removing the cause when possible, such as stopping
-    the medication responsible for drug-induced neutropenia.
-  </li>
-  <li>
-    Teaching the patient precautions to prevent infection
-    and complications of neutropenia.
-  </li>
-</ul>
-
-<h3>Neutrophilia</h3>
-
-<p>
-  Neutrophilia is defined in the textbook as a neutrophil
-  count greater than 10,000/mm³. Such an increase is a
-  normal response to infections, primarily bacterial
-  infections.
-</p>
-
-<p>
-  Prolonged elevation of the neutrophil count, especially
-  in the absence of an apparent cause, requires a careful
-  search for the underlying cause. Persistent elevated
-  neutrophil counts are associated with polycythaemia
-  vera, myeloid metaplasia and various systemic and
-  inflammatory disorders.
-</p>
-
-<h3>leukemia</h3>
-<p>
-  Leukaemia is the general term used to describe a group
-  of malignant disorders affecting the blood and
-  blood-forming tissues of the bone marrow, lymph system
-  and spleen.
-</p>
-
-<p>
-  Leukaemia occurs in all age groups. It results in an
-  accumulation of dysfunctional cells because of a loss
-  of regulation in cell division. It follows a progressive
-  course that is eventually fatal if untreated.
-</p>
-
-<h4>Etiology</h4>
-
-<p>
-  The exact cause of leukaemia is unknown. Regardless
-  of the specific type, there is generally no single
-  causative agent. Most cases result from a combination
-  of predisposing genetic and environmental factors.
-</p>
-
-<p>Predisposing factors include:</p>
-
-<ul>
-  <li>
-    Chromosomal abnormalities associated with Down
-    syndrome, Von Recklinghausen's neurofibromatosis
-    and Fanconi's anaemia.
-  </li>
-  <li>Chronic exposure to chemicals such as benzene.</li>
-  <li>Drugs that cause aplastic anaemia.</li>
-  <li>Radiation exposure.</li>
-  <li>
-    Previous cytotoxic therapy for Hodgkin's disease,
-    non-Hodgkin's lymphoma, multiple myeloma,
-    polycythaemia vera, and breast, lung and testicular
-    cancers.
-  </li>
-</ul>
-
-<h4>Classification of Leukaemia</h4>
-
-<p>
-  Leukaemias are classified as acute or chronic and are
-  further divided according to cell type or maturity.
-</p>
-
-<p><strong>Acute leukaemia</strong></p>
-
-<p>
-  Acute leukaemia is characterised by clonal proliferation
-  of immature haematopoietic cells. It develops following
-  malignant transformation of a single haematopoietic
-  progenitor cell, followed by cellular replication and
-  expansion of the transformed clone.
-</p>
-
-<p>
-  The major characteristic of the neoplastic cell is
-  defective maturation beyond the myeloblast or
-  promyelocyte level in acute myelogenous leukaemia
-  (AML), and the lymphoblast level in acute lymphocytic
-  leukaemia (ALL).
-</p>
-
-<p>Acute leukaemias include:</p>
-
-<ul>
-  <li>Acute lymphocytic leukaemia (ALL).</li>
-  <li>
-    Acute non-lymphocytic leukaemia (ANLL), which
-    includes acute myelogenous leukaemia (AML),
-    promyelocytic leukaemia and monocytic leukaemia.
-  </li>
-</ul>
-
-<p><strong>Chronic leukaemia</strong></p>
-
-<p>Chronic leukaemia includes:</p>
-
-<ul>
-  <li>Chronic lymphocytic leukaemia (CLL).</li>
-  <li>Chronic granulocytic or myelogenous leukaemia (CML).</li>
-</ul>
-
-<h4>1. Acute Lymphocytic Leukaemia (ALL)</h4>
-
-<p>
-  Acute lymphocytic leukaemia usually occurs before
-  14 years of age. The peak incidence is between
-  2 and 9 years of age, although it also occurs in
-  older adults.
-</p>
-
-<h5>Pathophysiology</h5>
-
-<p>
-  ALL is a malignant disorder arising from a single
-  lymphoid stem cell, with impaired maturation and
-  accumulation of malignant cells in the bone marrow.
-</p>
-
-<p>
-  Diagnosis is confirmed by bone marrow aspiration
-  or biopsy, which typically shows different stages
-  of lymphoid development, from very immature to
-  almost normal cells. The degree of immaturity helps
-  determine the prognosis; a greater number of
-  immature cells indicates a poorer prognosis.
-</p>
-
-<h5>Clinical Manifestations</h5>
-
-<p>
-  The major manifestations include anaemia, bleeding,
-  lymphadenopathy and increased susceptibility to
-  infection.
-</p>
-
-<ul>
-  <li>Fever.</li>
-  <li>Pallor.</li>
-  <li>Bleeding.</li>
-  <li>Anorexia.</li>
-  <li>Fatigue and weakness.</li>
-  <li>Bone, joint and abdominal pain.</li>
-  <li>Generalised lymphadenopathy.</li>
-  <li>Respiratory tract infections.</li>
-  <li>Mucous membrane bleeding.</li>
-  <li>Ecchymoses.</li>
-  <li>Weight loss.</li>
-  <li>Hepatomegaly.</li>
-  <li>Headache and mouth sores.</li>
-  <li>
-    Neurological manifestations, including central
-    nervous system involvement and increased
-    intracranial pressure secondary to meningeal
-    infiltration.
-  </li>
-</ul>
-
-<h5>Management</h5>
-
-<p>Diagnostic findings include:</p>
-
-<ul>
-  <li>Low red blood cell count.</li>
-  <li>Low haemoglobin and haematocrit.</li>
-  <li>Low platelet count.</li>
-  <li>Low, normal or high WBC count.</li>
-  <li>
-    Transverse lines of rarefaction at the ends of
-    the metaphyses of long bones on X-ray.
-  </li>
-  <li>Hypercellular bone marrow containing lymphoblasts.</li>
-  <li>Possible presence of lymphoblasts in cerebrospinal fluid.</li>
-  <li>Immature lymphoblasts on blood smear.</li>
-</ul>
-
-<p>
-  Treatment involves the use of chemotherapeutic agents.
-  The chemotherapy protocol has three phases:
-</p>
-
-<ol>
-  <li>
-    <strong>Induction:</strong> Often uses vincristine
-    and prednisone.
-  </li>
-  <li>
-    <strong>Consolidation:</strong> Uses a modified
-    course of intensive therapy to eradicate remaining
-    disease.
-  </li>
-  <li>
-    <strong>Maintenance:</strong> Usually involves a
-    combination of drugs, including the antimetabolites
-    6-mercaptopurine and methotrexate.
-  </li>
-</ol>
-
-<p>
-  Prophylactic treatment of the central nervous system
-  may involve intrathecal administration of methotrexate,
-  with or without craniospinal radiation, to eradicate
-  leukaemic cells.
-</p>
-
-<p>
-  Patients are advised to eat a diet high in protein
-  and fibre, maintain adequate fluid intake, prevent
-  infection through handwashing and avoiding crowds,
-  avoid injury, take measures to reduce nausea and
-  promote appetite, and maintain oral hygiene.
-</p>
-
-<p>
-  Smoking and spicy or hot foods should be avoided
-  because they may alter taste or irritate the buccal
-  mucous membrane. Patients should also be taught
-  about their medications.
-</p>
-
-<h4>2. Acute Myelogenous Leukaemia (AML)</h4>
-
-<p>
-  Acute myelogenous leukaemia is a disease of the
-  pluripotent myeloid stem cell. Its cause is unknown.
-  It occurs at any age but is more common during
-  adolescence and after 55 years of age. Its incidence
-  increases with advancing age, with a peak between
-  60 and 70 years.
-</p>
-
-<h5>Pathophysiology</h5>
-
-<p>
-  AML arises from a single myeloid stem cell and is
-  characterised by the development of immature
-  myeloblasts in the bone marrow.
-</p>
-
-<h5>Clinical Manifestations</h5>
-
-<p>
-  Clinical manifestations are similar to those of ALL
-  and include:
-</p>
-
-<ul>
-  <li>Fatigue and weakness.</li>
-  <li>Headache and mouth sores.</li>
-  <li>Minimal hepatomegaly and lymphadenopathy.</li>
-  <li>Anaemia.</li>
-  <li>Bleeding.</li>
-  <li>Fever.</li>
-  <li>Infection.</li>
-  <li>Sternal tenderness.</li>
-</ul>
-
-<h5>Management</h5>
-
-<p>Diagnostic findings include:</p>
-
-<ul>
-  <li>Low red blood cell count.</li>
-  <li>Low haemoglobin and haematocrit.</li>
-  <li>Low platelet count.</li>
-  <li>Low to high WBC count with myeloblasts.</li>
-  <li>Highly cellular bone marrow containing myeloblasts.</li>
-</ul>
-
-<p>
-  Treatment includes the use of cytarabine,
-  6-thioguanine and doxorubicin or daunomycin.
-  Bone marrow transplantation may benefit some patients.
-</p>
-
-<h4>3. Chronic Lymphocytic Leukaemia (CLL)</h4>
-
-<p>
-  The incidence of CLL increases with age and is rare
-  below 35 years. It is more common in men than women.
-</p>
-
-<h5>Pathophysiology</h5>
-
-<p>
-  CLL is a neoplasm of activated lymphocytes. The
-  leukaemic cells resemble mature, small lymphocytes
-  of peripheral blood and accumulate in large numbers
-  in the bone marrow, blood, lymph nodes and spleen.
-</p>
-
-<p>
-  CLL is characterised by proliferation of small,
-  abnormal, mature B lymphocytes. This often leads
-  to decreased synthesis of immunoglobulin and a
-  depressed antibody response.
-</p>
-
-<p>
-  The accumulation of abnormal lymphocytes begins
-  in the lymph nodes and spreads to other lymphatic
-  tissues and the spleen. Mature lymphocytes in the
-  peripheral blood smear and bone marrow are greatly
-  increased.
-</p>
-
-<h5>Clinical Manifestations</h5>
-
-<p>
-  Patients are usually asymptomatic, and the disease
-  is often detected during examination for unrelated
-  conditions.
-</p>
-
-<ul>
-  <li>Chronic fatigue.</li>
-  <li>Anorexia.</li>
-  <li>Splenomegaly.</li>
-  <li>Lymphadenopathy.</li>
-  <li>Hepatomegaly.</li>
-  <li>Weakness.</li>
-  <li>Pruritic vesicular skin lesions.</li>
-  <li>Anaemia.</li>
-  <li>Thrombocytopenia.</li>
-  <li>Elevated WBC count, usually between 20,000 and 100,000.</li>
-</ul>
-
-<p>
-  Increased blood viscosity may occur, and a clotting
-  episode may be the first manifestation of the disease.
-  Bone marrow examination shows infiltration by
-  lymphocytes.
-</p>
-
-<h5>Management</h5>
-
-<p>
-  The median survival time described in the textbook
-  is 4.5 to 5.5 years. As a general rule, treatment
-  begins when symptoms appear, particularly anaemia,
-  thrombocytopenia or enlargement of the lymph nodes
-  and spleen.
-</p>
-
-<p>
-  Chemotherapeutic agents commonly used include
-  alkylating agents such as chlorambucil and
-  glucocorticoids.
-</p>
-
-<p>
-  Although treatment is not curative, remission may
-  be induced by chemotherapy or radiation of the
-  thymus, spleen or entire body. Patient and family
-  education is similar to that described for AML.
-</p>
-
-<h4>4. Chronic Myelogenous Leukaemia (CML)</h4>
-
-<p>
-  Chronic myelogenous leukaemia occurs between
-  25 and 60 years of age, with a peak incidence
-  around 45 years. Although its exact cause is unknown,
-  benzene exposure and high doses of radiation have
-  been associated with CML.
-</p>
-
-<p>
-  The Philadelphia chromosome, resulting from
-  translocation between chromosomes 22 and 9,
-  is identified in persons diagnosed with CML.
-</p>
-
-<h5>Pathophysiology</h5>
-
-<p>
-  The primary defect in CML involves an abnormal cell
-  leading to uncontrolled proliferation of granulocytic
-  cells. As a result, the number of circulating
-  granulocytes increases sharply.
-</p>
-
-<h5>Clinical Manifestations</h5>
-
-<p>
-  Patients may initially have no symptoms. Other
-  manifestations include:
-</p>
-
-<ul>
-  <li>Fatigue and weakness.</li>
-  <li>Fever.</li>
-  <li>Sternal tenderness.</li>
-  <li>Weight loss.</li>
-  <li>Joint and bone pain.</li>
-  <li>Massive splenomegaly.</li>
-  <li>Increased sweating.</li>
-</ul>
-
-<p>
-  CML may progress from a chronic, indolent phase
-  into a rapidly progressive neoplastic process,
-  sometimes indistinguishable from acute leukaemia.
-</p>
-
-<p>
-  The accelerated or blast phase is characterised by
-  increasing granulocytes in the peripheral blood,
-  associated anaemia and thrombocytopenia. Fever
-  and adenopathy may also develop.
-</p>
-
-<h5>Management</h5>
-
-<p>Diagnostic findings include:</p>
-
-<ul>
-  <li>Low red blood cell count, haemoglobin and haematocrit.</li>
-  <li>High platelet count in the early stage and lower count later.</li>
-  <li>Increased polymorphonuclear neutrophils.</li>
-  <li>Normal number of lymphocytes.</li>
-  <li>Normal or low number of monocytes in the WBC differential.</li>
-  <li>Low leukocyte alkaline phosphatase.</li>
-  <li>Presence of the Philadelphia chromosome.</li>
-</ul>
-
-<p>
-  The goal of therapy is to control the proliferation
-  of WBCs. Commonly used drugs include hydroxyurea
-  and busulfan. WBC counts must be monitored during
-  therapy.
-</p>
-
-<p>
-  When CML progresses to the blast phase,
-  anthracyclines and cytosine arabinoside have been
-  used. Bone marrow transplantation is described in
-  the textbook as the only potentially curative therapy.
-</p>
-
-<h4>Nursing Interventions for Patients with Leukaemia</h4>
-
-<ul>
-  <li>Take measures to prevent infection.</li>
-  <li>Promote patient safety.</li>
-  <li>Provide oral hygiene.</li>
-  <li>Prevent fatigue.</li>
-  <li>Promote effective coping.</li>
-  <li>
-    Educate patients and families about the disease
-    process, oral care, medications and follow-up care.
-  </li>
-</ul>
-
-<h3>5. Lymphoedema</h3>
-
-<p>
-  Lymphoedema is an abnormal accumulation of lymph
-  within the tissues caused by impaired lymph flow.
-</p>
-
-<h4>Classification</h4>
-
-<p>Lymphoedema is classified as primary or secondary.</p>
-
-<ul>
-  <li>
-    <strong>Primary lymphoedema:</strong> Results from
-    hypoplastic, aplastic or hyperplastic development
-    of the lymphatic vessels. Symptoms may appear at
-    birth, during puberty or in middle age.
-  </li>
-  <li>
-    <strong>Secondary or acquired lymphoedema:</strong>
-    Usually develops following trauma to the lymph
-    nodes. Common causes include surgical removal
-    of lymph nodes, radiation-induced fibrosis,
-    inflammation, lymphomas and parasitic infection
-    such as filarial infection.
-  </li>
-</ul>
-
-<h4>Pathophysiology</h4>
-
-<p>
-  The lymphatic vessels carry lymph from the tissues
-  back into the venous circulation. This system consists
-  of small, thin vessels distributed throughout the
-  body, close to the veins.
-</p>
-
-<p>
-  The lymphatics begin as capillaries that drain lymph
-  and tissue fluid containing cells, cellular debris
-  and proteins. The lymph flows through oval bodies
-  called lymph nodes, which remove harmful agents
-  such as bacteria and toxins.
-</p><p>
-  Lymph flows into the thoracic duct and right lymphatic
-  duct, which empty into the junction of the internal
-  jugular vein and subclavian vein.
-</p>
-
-<p>Pathophysiological changes may include:</p>
-
-<ol>
-  <li>Roughening of the surface of the affected vessel.</li>
-  <li>
-    Dilatation of some lymph channels, with thickening
-    and oedema of the lymphatic tissue.
-  </li>
-  <li>
-    Fibrosis and separation of elastic fibres, which
-    may occur during an inflammatory state.
-  </li>
-</ol>
-
-<p>
-  Recurrent episodes of lymphoedema may cause fibrosis
-  and hyperplasia of lymph vessels, leading to severe
-  enlargement of the affected extremity called
-  elephantiasis.
-</p>
-
-<h4>Clinical Manifestations</h4>
-
-<p>
-  Lymphoedema of the lower extremities begins with mild
-  swelling at the ankle, which gradually extends to the
-  entire limb. Initially, the oedema is soft and pitting,
-  but it progresses to firm, rubbery, non-pitting oedema.
-</p>
-
-<p>
-  Left-leg swelling is more common than right-leg
-  swelling. The condition is aggravated by:
-</p>
-
-<ul>
-  <li>Prolonged standing.</li>
-  <li>Pregnancy.</li>
-  <li>Obesity.</li>
-  <li>Warm weather.</li>
-  <li>Menstruation.</li>
-</ul>
-
-<h4>Management</h4>
-
-<p>Diagnostic tests include:</p>
-
-<ul>
-  <li>
-    Lymphangiography.
-  </li>
-  <li>
-    Radioisotope lymphography, which involves injections
-    into the foot followed by scanning.
-  </li>
-  <li>
-    CT scan, which may show a honeycomb pattern in the
-    subcutaneous compartment.
-  </li>
-</ul>
-
-<p>Treatment includes:</p>
-
-<ul>
-  <li>
-    Elevating the foot of the bed on blocks to a height
-    of 8 inches.
-  </li>
-  <li>Wearing compression support stockings.</li>
-  <li>Using an intermittent pneumatic compression device.</li>
-  <li>
-    Monitoring the circumference of the extremities
-    to determine treatment effectiveness.
-  </li>
-  <li>
-    Using prescribed diuretics to temporarily decrease
-    the size of the limb.
-  </li>
-  <li>
-    Long-term antibiotic therapy when indicated to
-    control recurrent cellulitis and infection.
-  </li>
-  <li>
-    Surgery in severe cases that do not respond to
-    medical management. Surgery may also reduce
-    recurrent infections.
-  </li>
-</ul>
-
-<p>
-  Microsurgery involving vein grafting to small lymph
-  vessels has been successful.
-</p>
-
-<p>
-  There is no special diet for treating lymphoedema.
-  However, patients receiving diuretic therapy require
-  adequate potassium. Salty and spicy foods that
-  predispose to fluid retention and oedema should
-  be avoided.
-</p>
-
-<p>
-  Patients should avoid standing still for long periods.
-  If infection is present, bed rest with the legs
-  elevated is advised.
-</p>
-
-<h3>Lymphomas</h3>
-
-<p>
-  Lymphomas are malignant neoplasms originating in
-  the bone marrow and lymphatic structures, resulting
-  in the proliferation of lymphocytes. The cause of
-  the increasing incidence is not entirely understood.
-</p>
-
-<p>The two major types of lymphoma are:</p>
-
-<ul>
-  <li>Hodgkin's disease.</li>
-  <li>Non-Hodgkin's lymphoma.</li>
-</ul>
-
-<h3>Hodgkin's Disease</h3>
-
-<p>
-  Hodgkin's disease is a malignant disorder of the
-  lymph nodes first described by Thomas Hodgkin in
-  1832. It is characterised by proliferation of abnormal
-  giant, multinucleated cells called Reed-Sternberg
-  cells, which are located in lymph nodes.
-</p>
-
-<h4>Etiology</h4>
-
-<p>
-  The exact cause of Hodgkin's disease is unknown.
-  Several factors are thought to contribute to its
-  development, including:
-</p>
-
-<ul>
-  <li>Infection with Epstein-Barr virus (EBV).</li>
-  <li>Genetic predisposition.</li>
-  <li>Exposure to occupational toxins.</li>
-</ul>
-
-<p>
-  The first peak incidence occurs between 30 and
-  40 years, while the second peak occurs between
-  55 and 77 years.
-</p>
-
-<h4>Pathophysiology</h4>
-
-<p>
-  The presence of Reed-Sternberg (RS) cells is the
-  pathological hallmark of Hodgkin's disease.
-</p>
-
-<p>
-  Four histological types of Hodgkin's disease are
-  recognised:
-</p>
-
-<ul>
-  <li>Lymphocyte predominant.</li>
-  <li>Nodular sclerosis.</li>
-  <li>Mixed cellularity.</li>
-  <li>Lymphocyte depletion.</li>
-</ul>
-
-<h4>Clinical Manifestations</h4>
-
-<p>
-  The onset of symptoms is usually insidious. The
-  initial development is most often enlargement of
-  the cervical, axillary or inguinal lymph nodes.
-  The enlarged nodes are discrete, movable and
-  non-tender.
-</p>
-
-<p>
-  The nodes are usually painless unless pressure
-  is exerted on adjacent nerves.
-</p>
-
-<p>Other manifestations include:</p>
-
-<ul>
-  <li>Weight loss.</li>
-  <li>Fatigue and weakness.</li>
-  <li>Fever and chills.</li>
-  <li>Tachycardia.</li>
-  <li>Night sweats.</li>
-  <li>
-    Fever, night sweats and weight loss, collectively
-    called B symptoms, which correlate with a poorer
-    prognosis.
-  </li>
-  <li>
-    Rapid onset of pain at the site of the disease
-    after ingestion of even small amounts of alcohol.
-  </li>
-  <li>
-    Cough, dyspnoea, stridor and dysphagia due to
-    mediastinal lymph node involvement.
-  </li>
-</ul>
-
-<p>
-  In advanced disease, hepatomegaly and splenomegaly
-  may occur. Anaemia results from increased destruction
-  and decreased production of erythrocytes.
-</p>
-
-<p>Other manifestations depend on the site of spread:</p>
-
-<ul>
-  <li>
-    Intrathoracic involvement may lead to superior
-    vena cava syndrome.
-  </li>
-  <li>
-    Enlarged retroperitoneal nodes may cause palpable
-    abdominal masses or interfere with renal function.
-  </li>
-  <li>Jaundice may occur due to liver involvement.</li>
-  <li>
-    Spinal cord compression from extradural involvement
-    may cause paraplegia.
-  </li>
-  <li>Bone involvement may cause bone pain.</li>
-</ul>
-
-<h4>Management</h4>
-
-<p>
-  Important investigations include peripheral blood
-  analysis, lymph node biopsy, bone marrow examination
-  and radiological evaluation. The information obtained
-  from these investigations is used to determine the
-  stage of the disease.
-</p>
-
-<h5>Staging of Hodgkin's Disease</h5>
-
-<ul>
-  <li>
-    <strong>Stage I:</strong> Involvement of a single
-    lymph node region or a single extranodal site.
-  </li>
-  <li>
-    <strong>Stage II:</strong> Involvement of two or
-    more lymph node regions on the same side of the
-    diaphragm, or localised involvement of an extranodal
-    site and one or more lymph node regions on the
-    same side of the diaphragm.
-  </li>
-  <li>
-    <strong>Stage III:</strong> Involvement of lymph
-    node regions on both sides of the diaphragm. This
-    may include a single extranodal site or the spleen.
-  </li>
-  <li>
-    <strong>Stage IV:</strong> Diffuse or disseminated
-    disease involving one or more extralymphatic organs
-    or tissues, with or without associated lymph node
-    involvement.
-  </li>
-</ul>
-
-<h5>Treatment According to Stage</h5>
-
-<table>
-  <thead>
-    <tr>
-      <th>Stage</th>
-      <th>Recommended treatment</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>I and II (A or B)</td>
-      <td>Radiation therapy.</td>
-    </tr>
-    <tr>
-      <td>
-        I and II (A or B) with a mediastinal mass
-      </td>
-      <td>
-        Combination chemotherapy followed by radiation
-        to the involved field.
-      </td>
-    </tr>
-    <tr>
-      <td>III A (minimal abdominal disease)</td>
-      <td>
-        Combination chemotherapy with radiation to
-        involved sites.
-      </td>
-    </tr>
-    <tr>
-      <td>III B and IV (A or B)</td>
-      <td>Combination chemotherapy.</td>
-    </tr>
-  </tbody>
-</table>
-
-<h5>Chemotherapy Regimens</h5>
-
-<p>
-  The textbook describes two chemotherapeutic regimens
-  for Hodgkin's disease:
-</p>
-
-<p><strong>MOPP regimen</strong></p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Drug</th>
-      <th>Schedule stated in the textbook</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Nitrogen mustard</td>
-      <td>Days 1 and 8.</td>
-    </tr>
-    <tr>
-      <td>Vincristine (Oncovin)</td>
-      <td>Days 1 and 8.</td>
-    </tr>
-    <tr>
-      <td>Procarbazine</td>
-      <td>Days 1 and 14.</td>
-    </tr>
-    <tr>
-      <td>Prednisone</td>
-      <td>Days 1 and 14, in cycles 1 and 4 only.</td>
-    </tr>
-  </tbody>
-</table>
-
-<p><strong>ABVD regimen</strong></p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Drug</th>
-      <th>Schedule stated in the textbook</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Doxorubicin (Adriamycin)</td>
-      <td>Days 1 and 15.</td>
-    </tr>
-    <tr>
-      <td>Bleomycin</td>
-      <td>Days 1 and 15.</td>
-    </tr>
-    <tr>
-      <td>Vinblastine</td>
-      <td>Days 1 and 15.</td>
-    </tr>
-    <tr>
-      <td>Dacarbazine</td>
-      <td>Days 1 and 15.</td>
-    </tr>
-  </tbody>
-</table>
-
-<h4>Nursing Management</h4>
-
-<p>
-  Nursing care is largely based on managing
-  pancytopenia and other side effects of therapy.
-  Patients undergoing radiotherapy require special
-  nursing interventions.
-</p>
-
-<p>
-  Psychosocial considerations are also important,
-  as in the care of patients with leukaemia.
-</p>
-
-<p>
-  The drug administration regimen described in the
-  textbook is a two-week course each month or as
-  ordered by the physician.
-</p>
-
-<h3>Non-Hodgkin's Lymphoma (NHL)</h3>
-
-<p>
-  Non-Hodgkin's lymphoma is a heterogeneous group
-  of malignant neoplasms of the immune system
-  affecting all age groups.
-</p>
-
-<h4>Etiology</h4>
-
-<p>
-  The cause of NHL is unknown, although viruses have
-  been implicated. An association has been reported
-  between NHL and immunosuppressed states, particularly
-  in people with AIDS and organ transplant recipients.
-</p>
-
-<p>
-  Increased incidence has also been reported in people
-  with certain autoimmune disorders, such as
-  Sjögren's syndrome. The disease is more common
-  in men, usually after 60 years of age.
-</p>
-
-<p>
-  Burkitt's lymphoma, a high-grade tumour, is more
-  common in children and people with AIDS.
-</p>
-
-<h4>Pathophysiology</h4>
-
-<p>
-  NHL is classified according to different cellular
-  and lymph node characteristics. The clinical
-  presentation and course vary from indolent
-  (slowly developing) to rapidly progressive disease.
-</p>
-
-<p>Common types include:</p>
-
-<ul>
-  <li>Burkitt's lymphoma.</li>
-  <li>Reticulum cell sarcoma.</li>
-  <li>Lymphosarcoma.</li>
-</ul>
-
-<p>
-  NHL has been classified into lymphocytic, histiocytic
-  and mixed cell types. Each may appear as nodular
-  or diffuse on microscopic examination.
-</p>
-
-<p><strong>Favourable histology</strong></p>
-
-<ul>
-  <li>Nodular poorly differentiated lymphocytic lymphoma (NLPD).</li>
-  <li>Nodular mixed lymphocyte and histiocytic lymphoma (NML).</li>
-  <li>
-    Well-differentiated lymphocytic lymphoma of the
-    nodular (NLWD) or diffuse type (DLWD).
-  </li>
-</ul>
-
-<p><strong>Unfavourable histology</strong></p>
-
-<ul>
-  <li>Nodular histiocytic lymphoma (NHL).</li>
-  <li>Diffuse poorly differentiated lymphocytic lymphoma (DPDL).</li>
-  <li>Diffuse histiocytic lymphoma (DHL).</li>
-  <li>Diffuse mixed lymphoma (DML).</li>
-  <li>Diffuse undifferentiated lymphoma (DUL).</li>
-</ul>
-
-<p>
-  In general, a nodular pattern of cell structure
-  conveys a more favourable prognosis than a diffuse
-  pattern.
-</p>
-
-<p>
-  All NHLs involve lymphocytes arrested at various
-  stages of development. However, there is no
-  hallmark feature in NHL that parallels the
-  Reed-Sternberg cell of Hodgkin's disease.
-</p>
-
-<h4>Clinical Manifestations</h4>
-
-<p>
-  NHL may originate outside the lymphoid tissue,
-  and its method of spread can be unpredictable.
-  Most patients have widely disseminated disease
-  at the time of diagnosis.
-</p>
-
-<p>
-  The primary manifestation is painless lymphoid
-  enlargement. Patients commonly have non-tender
-  peripheral lymphadenopathy, which may appear bulky.
-</p>
-
-<p>
-  The liver and spleen may be moderately enlarged.
-  Other symptoms include:
-</p>
-
-<ul>
-  <li>Unexplained fever.</li>
-  <li>Night sweats.</li>
-  <li>Weight loss.</li>
-  <li>Symptoms related to affected organs.</li>
-</ul>
-
-<h4>Management</h4>
-
-<p>
-  Diagnosis is made by examination of pathological
-  lymphoid tissue. Lymph node biopsy establishes the
-  cell type and pattern. Once the diagnosis is made,
-  the extent of the disease must be determined through
-  staging, using an evaluation similar to that for
-  Hodgkin's disease.
-</p>
-
-<p>
-  Treatment involves radiotherapy and chemotherapy.
-  More aggressive lymphomas are often more responsive
-  to treatment and more likely to be cured. In contrast,
-  indolent lymphomas usually have a longer natural
-  course but are difficult to treat effectively.
-</p>
-
-<p>
-  Radiotherapy alone may be effective for stage I
-  disease, while a combination of radiation therapy
-  and chemotherapy is used for other stages.
-</p>
-
-<p>
-  Initial chemotherapy may use alkylating agents such
-  as cyclophosphamide and chlorambucil. Various drug
-  combinations have been used to overcome resistance.
-</p>
-
-<p>
-  The textbook describes the following combination
-  regimens:
-</p>
-
-<ul>
-  <li>
-    <strong>CDVP:</strong> Cyclophosphamide,
-    doxorubicin, vincristine and prednisone.
-  </li>
-  <li>
-    <strong>CVP:</strong> Cyclophosphamide,
-    vincristine and prednisone.
-  </li>
-  <li>
-    <strong>CVPP:</strong> Cyclophosphamide,
-    vincristine (Oncovin), procarbazine and prednisone.
-  </li>
-</ul>
-
-<p>
-  High-dose therapy with peripheral blood stem cell
-  or bone marrow transplantation is also commonly
-  employed.
-</p>
-
-<p>
-  Biological therapies such as interferon, interleukin-2
-  and tumour necrosis factor are also being investigated
-  for the treatment of NHL.
-</p>
-
-<h4>Nursing Management</h4>
-
-<p>
-  The nurse has an important role in helping patients
-  develop a realistic approach to the illness and
-  successfully meet the demands and limitations
-  imposed by the disease and its treatment.
-  </p>
-  <h3>Infectious Mononucleosis</h3>
-
-<p>
-  Infectious mononucleosis is an acute disease caused by
-  the Epstein-Barr virus (EBV), a herpes-like virus. It
-  occurs more often in young persons, with the highest
-  incidence between 15 and 30 years of age.
-</p>
-
-<p>
-  It is a benign disease with a favourable prognosis.
-  The onset may be subtle, with flu-like symptoms.
-  Malaise is a common early complaint and is often
-  accompanied by fever, lymphadenopathy, sore throat,
-  headache, generalised aches and pains, and moderate
-  enlargement of the liver and spleen. Pruritus, palatal
-  petechiae, jaundice and rash may also occur.
-</p>
-
-<p>
-  Transmission occurs through intimate contact and
-  spread of the virus in saliva. Rare complications
-  include splenic rupture and encephalitis.
-</p>
-
-<h4>Management</h4>
-
-<p>
-  Diagnosis is established by the heterophile
-  agglutination or Monospot blood test. Other laboratory
-  findings include an increase in atypical lymphocytes.
-  At the height of the disease, the white blood cell
-  count may range between 10,000 and 20,000 cells/mm³.
-</p>
-
-<p>
-  Infectious mononucleosis is self-limiting. Rest is
-  important, and affected persons usually recover
-  spontaneously within two to three weeks. The
-  effectiveness of antiviral therapy has not been
-  established. Corticosteroids may be indicated in severe
-  cases involving tonsillar enlargement and possible
-  airway obstruction. Acetaminophen helps relieve fever,
-  sore throat and muscle pain.
-</p>
-
-<p>
-  Most patients can return to activities that do not
-  require heavy exertion within one to two weeks and
-  to normal activities within four to six weeks. Some
-  patients experience persistent fatigue for several
-  months.
-</p>
-
-<h4>Nursing Management</h4>
-
-<p>
-  Nursing management is supportive and focuses on
-  relieving symptoms and promoting rest.
-</p>
-
-<ul>
-  <li>Encourage adequate rest.</li>
-  <li>Instruct the patient to avoid heavy lifting and contact sports for at least one month and until splenomegaly resolves.</li>
-  <li>Explain that an enlarged spleen is susceptible to rupture.</li>
-  <li>Encourage increased fluid intake.</li>
-  <li>Teach appropriate handwashing to prevent the spread of infection.</li>
-  <li>Advise the patient against donating blood.</li>
-  <li>Teach the patient to avoid activities that may expose others to infected oral secretions.</li>
-</ul>
-
-<h3>Multiple Myeloma</h3>
-
-<p>
-  Multiple myeloma, also called plasma cell myeloma,
-  is a condition in which neoplastic plasma cells
-  infiltrate the bone marrow and destroy bone.
-</p>
-
-<h4>Etiology</h4>
-
-<p>
-  Several factors have been suggested as possible
-  causes, including chronic inflammation, chronic
-  hypersensitivity reactions and viral influences.
-  However, no actual cause has been established.
-</p>
-
-<h4>Pathophysiology</h4>
-
-<p>
-  The disease involves excessive production of plasma
-  cells. Plasma cells are activated B cells that normally
-  produce immunoglobulins (antibodies) to protect the
-  body. In multiple myeloma, malignant plasma cells
-  infiltrate the bone marrow and produce abnormal
-  and excessive amounts of immunoglobulins, usually
-  IgG, IgA, IgD or IgE. These abnormal
-  immunoglobulins are known as myeloma proteins.
-</p>
-
-<p>
-  Excessive and abnormal production of cytokines,
-  including IL-4, IL-5 and IL-6, also contributes to
-  bone destruction. As myeloma proteins increase,
-  normal plasma cells decrease, further compromising
-  the body's normal immune response.
-</p>
-
-<p>
-  Eventually, the malignant plasma cells destroy bone
-  and invade the lymph nodes, spleen and kidneys.
-</p>
-
-<h4>Clinical Manifestations</h4>
-
-<p>
-  The condition develops slowly and insidiously.
-  Symptoms may not appear until the disease is
-  advanced. Skeletal pain is the major manifestation,
-  particularly in the pelvis, spine and ribs.
-</p>
-
-<ul>
-  <li>Diffuse osteoporosis as myeloma proteins destroy bone.</li>
-  <li>Osteolytic lesions in the skull, vertebrae and ribs.</li>
-  <li>Vertebral destruction and collapse, which may cause spinal cord compression.</li>
-  <li>Pathological fractures due to loss of bone integrity.</li>
-  <li>Hypercalcaemia resulting from the loss of calcium from bones.</li>
-  <li>Polyuria, anorexia and confusion associated with hypercalcaemia.</li>
-  <li>Hyperuricaemia and possible renal failure.</li>
-  <li>Anaemia, thrombocytopenia and granulocytopenia due to replacement of normal bone marrow elements by plasma cells.</li>
-</ul>
-
-<p>
-  Spinal cord compression may require emergency
-  measures such as radiation, surgery or chemotherapy
-  to prevent paraplegia.
-</p>
-
-<h4>Management</h4>
-
-<p>
-  Diagnosis is confirmed through laboratory tests,
-  radiological examinations and bone marrow
-  examination.
-</p>
-
-<p>
-  Treatment includes pamidronate for skeletal pain.
-  Maintaining adequate hydration is a primary nursing
-  consideration to minimise hypercalcaemia.
-  Weight-bearing activity helps bones reabsorb some
-  circulating calcium. Calcium and corticosteroids may
-  augment calcium excretion.
-</p>
-
-<p>
-  Once chemotherapy is initiated, uric acid levels may
-  rise because of increased cell destruction.
-  Hyperuricaemia is managed by ensuring adequate
-  hydration and administering allopurinol.
-</p>
-
-<p>
-  Suitable analgesics are used to reduce pain. Because
-  of the risk of pathological fractures, care must be
-  taken when moving and ambulating the patient.
-  Braces, particularly spinal braces, may help control
-  pain. The patient's psychosocial needs also require
-  attention.
-</p>
-
-<h3>Disorders of the Spleen</h3>
-
-<p>
-  The spleen performs many functions and may be
-  affected by several illnesses. Hypersplenism refers
-  to the occurrence of splenomegaly with peripheral
-  cytopenia, including anaemia, leukopenia and
-  thrombocytopenia.
-</p>
-
-<h4>Causes of Splenomegaly</h4>
-
-<ul>
-  <li><strong>Hereditary haemolytic anaemias:</strong> Sickle cell disease and thalassaemia.</li>
-  <li><strong>Autoimmune cytopenia:</strong> Acquired haemolytic anaemia and immune thrombocytopenia.</li>
-  <li><strong>Infections and inflammation:</strong> Bacterial endocarditis, infectious mononucleosis, systemic lupus erythematosus, sarcoidosis, HIV infection and viral hepatitis.</li>
-  <li><strong>Infiltrative diseases:</strong> Acute and chronic leukaemia, lymphomas and polycythaemia vera.</li>
-  <li><strong>Congestion:</strong> Cirrhosis of the liver and congestive heart failure.</li>
-</ul>
-
-<h4>Clinical Manifestations</h4>
-
-<p>
-  When the spleen enlarges, its normal filtering and
-  sequestering capacity increases. Consequently, the
-  number of circulating blood cells may decrease.
-</p>
-
-<p>
-  Slight to moderate enlargement of the spleen is
-  usually asymptomatic and may be discovered during
-  routine abdominal examination. Even massive
-  splenomegaly may be well tolerated, although the
-  patient may complain of abdominal discomfort and
-  early satiety.
-</p>
-
-<h4>Diagnostic Assessment</h4>
-
-<p>
-  Techniques used to assess spleen size include:
-</p>
-
-<ul>
-  <li>Technetium colloid liver-spleen scan.</li>
-  <li>Computed tomography (CT) scan.</li>
-  <li>Ultrasound scan.</li>
-</ul>
-
-<h4>Management</h4>
-
-<p>
-  Laparotomy and splenectomy may occasionally be
-  indicated in the treatment of splenomegaly.
-  Splenectomy can produce a marked increase in
-  peripheral red blood cells, white blood cells and
-  platelet counts.
-</p>
-
-<p>
-  Another major indication for splenectomy is splenic
-  rupture. The spleen may rupture following trauma,
-  accidental tearing during another surgical procedure
-  or diseases such as infectious mononucleosis.
-</p>
-
-<p>
-  Nursing responsibilities for patients with spleen
-  disorders vary according to the nature of the problem.
-</p>
-
-<h3>Blood Transfusion</h3>
-
-<p>
-  Traditionally, blood transfusion referred to the
-  administration of whole blood. It now has a broader
-  meaning because specific blood components, such as
-  platelets, red blood cells and plasma, can be
-  administered separately.
-</p>
-
-<p>
-  Blood component therapy is frequently used in
-  managing haematological diseases, and many
-  therapeutic and surgical procedures depend on blood
-  product support. However, transfusion only provides
-  temporary support until the underlying problem is
-  resolved. Because transfusions are not free from
-  hazards, they should be used only when necessary.
-</p>
-
-<h4>Types of Blood Components</h4>
-
-<h5>1. Red Blood Cells</h5>
-
-<p><strong>i. Packed Red Blood Cells (PRBCs)</strong></p>
-
-<p>
-  Packed red blood cells are separated from plasma
-  and platelets. They are prepared from whole blood
-  through sedimentation or centrifugation. One unit
-  contains approximately 250–350 ml.
-</p>
-
-<p>
-  They are indicated for severe or symptomatic
-  anaemia and acute or moderate blood loss. Their use
-  allows the remaining blood components, such as
-  platelets, albumin and plasma, to be used for other
-  purposes. They also present less danger of fluid
-  overload than whole blood.
-</p>
-
-<p><strong>ii. Autologous PRBCs</strong></p>
-
-<p>
-  These are used in elective surgery when blood
-  replacement is expected. The units may be stored
-  for up to 35 days.
-</p>
-
-<p><strong>iii. Washed RBCs</strong></p>
-
-<p>
-  Red blood cells are washed with sterile isotonic
-  saline before transfusion. They are used in patients
-  who have previously experienced allergic reactions
-  to transfusion. Washing removes increased amounts
-  of immunoglobulins and proteins.
-</p>
-
-<p><strong>iv. Frozen RBCs</strong></p>
-
-<p>
-  Frozen red blood cells are prepared using glycerol
-  for protection before freezing. They may be stored
-  for three years at approximately −87°C.
-</p>
-
-<p>
-  They are indicated when autotransfusion is needed
-  or in patients with previous febrile transfusion
-  reactions. After thawing, the cells are washed to
-  remove glycerol and must be used within 24 hours.
-</p>
-
-<p><strong>v. Leukocyte-poor RBCs</strong></p>
-
-<p>
-  These are red blood cells from which most
-  leukocytes have been removed. They are used when
-  a patient has previous sensitivity to leukocyte
-  antigens following transfusion or pregnancy.
-</p>
-
-<p><strong>vi. Neocytes</strong></p>
-
-<p>
-  Neocytes are red blood cell units containing a high
-  number of reticulocytes (young red blood cells).
-  They are used in transfusion-dependent anaemias
-  and may reduce problems associated with iron
-  overload, although they are expensive.
-</p>
-
-<h5>2. Other Cellular Components</h5>
-
-<p><strong>i. Platelets</strong></p>
-
-<p>
-  <strong>Random donor platelet packs:</strong>
-  Platelets are prepared from fresh whole blood within
-  four hours after collection. One unit contains
-  approximately 30–60 ml of platelet concentrate.
-  Platelets are used when bleeding is caused by
-  thrombocytopenia and in disseminated intravascular
-  coagulation (DIC).
-</p>
-
-<p>
-  Platelet preparations may be packed, washed or
-  made leukocyte-poor.
-</p>
-
-<p>
-  <strong>Pheresis packs:</strong> Multiple units of
-  platelets can be obtained from one donor through
-  platelet pheresis. Platelets from an HLA-matched
-  donor may be used for allosensitised patients with
-  thrombocytopenia. The expected platelet increase
-  is approximately 10,000/µl. Failure to achieve this
-  rise may be due to fever, sepsis, splenomegaly or DIC.
-</p>
-
-<p><strong>ii. Granulocytes</strong></p>
-
-<p>
-  Granulocytes are granular leukocytes separated by
-  apheresis. They are used for granulocytopenia
-  resulting from malignancy or chemotherapy.
-  Allergen sensitisation may occur, with chills and
-  fever.
-</p>
-
-<h5>3. Plasma Components</h5>
-
-<p><strong>i. Fresh Frozen Plasma (FFP)</strong></p>
-
-<p>
-  Fresh frozen plasma is prepared by separating the
-  liquid portion of whole blood from the cells and
-  freezing it within four hours of collection. One unit
-  contains approximately 200–250 ml. It is rich in
-  clotting factors but contains no platelets.
-</p>
-
-<p>
-  It may be stored for one year and must be used
-  within two hours after thawing. It is indicated for
-  bleeding caused by clotting factor deficiencies,
-  including DIC, haemorrhage, massive transfusion,
-  liver disease, haemophilia and defibrination.
-</p>
-
-<p><strong>ii. Factor Concentrates VIII and IX</strong></p>
-
-<p>
-  These are prepared from large donor pools and
-  heated to inactivate HIV. Factor VIII is used for
-  haemophilia A, while factor IX is used for
-  haemophilia B. There is an increased risk of
-  hepatitis with these concentrates and
-  thromboembolism with factor IX.
-</p>
-
-<p><strong>iii. Cryoprecipitate</strong></p>
-
-<p>
-  Cryoprecipitate is the precipitated material obtained
-  from fresh frozen plasma when it is thawed. It is
-  used for haemophilia A, burns, hypofibrinogenaemia
-  and uraemic bleeding. It contains factors VIII and
-  XIII and fibrinogen.
-</p>
-
-<p><strong>iv. Serum Albumin</strong></p>
-
-<p>
-  Albumin is chemically processed from pooled
-  plasma. It can be stored for five years and is
-  available as 5% or 25% solution.
-</p>
-
-<p>
-  Albumin is used in hypovolaemic shock,
-  hypoalbuminaemia, burns and haemorrhagic shock.
-  The 25% solution is hyperosmolar and moves water
-  from the extravascular to the intravascular space.
-</p>
-
-<p><strong>v. Immunoserum Globulin</strong></p>
-
-<p>
-  Immunoserum globulin is obtained from the plasma
-  of selected donors with specific antibodies. It is
-  used in hypogammaglobulinaemia and as prophylaxis
-  against hepatitis A and tetanus. It is administered
-  intramuscularly.
-</p>
-
-<h4>Administrative Procedure of Blood Components</h4>
-
-<p>
-  Blood components can be administered safely
-  through a 19-gauge or larger needle into a
-  free-flowing intravenous line. Larger needles may
-  be preferred when rapid transfusion is required.
-  Smaller needles may be used for platelets, albumin
-  and cryoprecipitate.
-</p>
-
-<p>
-  The blood administration tubing should contain a
-  filter and have a stopcock or another means of
-  maintaining a closed system, with blood on one side
-  and isotonic saline solution on the other.
-  Dextrose solutions and Ringer's lactate should not
-  be used because they induce red blood cell
-  haemolysis. No medications or other additives
-  should be administered through the same tubing
-  unless it has been cleaned with saline solution.
-</p>
-
-<p>
-  When blood or blood components are obtained from
-  the blood bank, positive identification of the donor
-  blood and recipient must be performed. The nurse
-  must follow the institution's policies and
-  procedures. The blood bank is responsible for
-  typing and crossmatching the donor's blood with
-  that of the recipient.
-</p>
-
-<p>
-  Blood should be administered as soon as it arrives
-  from the blood bank. It should not be refrigerated
-  on the nursing unit. If it cannot be used properly,
-  it should be returned to the blood bank.
-</p>
-
-<p>
-  During the first 15 minutes or the first 50 ml of
-  blood infusion, the nurse should remain with the
-  patient because adverse reactions are most likely
-  to occur during this period. The infusion rate
-  during this period should not exceed 2 ml/minute.
-</p>
-
-<p>
-  After the first 15 minutes, the infusion rate depends
-  on the patient's clinical condition and the product
-  being administered. Most patients who are not at
-  risk of fluid overload can tolerate one unit of
-  packed RBCs over two hours. The transfusion must
-  not take longer than four hours. Blood remaining
-  after four hours should not be infused.
-</p>
-
-<h4>Immediate Actions During a Blood Transfusion Reaction</h4>
-
-<ul>
-  <li>Stop the blood transfusion.</li>
-  <li>Maintain a patent intravenous line with saline solution.</li>
-  <li>Notify the blood bank and physician immediately.</li>
-  <li>Recheck the identification tags and numbers.</li>
-  <li>Monitor vital signs and urine output.</li>
-  <li>Treat symptoms according to the physician's order.</li>
-  <li>Send the blood bag and tubing to the blood bank for examination.</li>
-  <li>Complete the transfusion reaction reports.</li>
-  <li>Collect the required blood and urine specimens at intervals specified by hospital policy to evaluate for haemolysis.</li>
-  <li>Document the reaction on the transfusion reaction form and in the patient's chart.</li>
-</ul>
-
-<h4>Non-immunological Transfusion Reactions</h4>
-
-<p>
-  The major non-immunological transfusion reactions
-  include the following:
-</p>
-
-<p><strong>1. Circulatory Overload</strong></p>
-
-<p>
-  Circulatory overload may occur when blood is
-  administered too rapidly or in large quantities.
-  Elderly patients are particularly vulnerable.
-  The patient develops signs of fluid overload and
-  pulmonary congestion.
-</p>
-
-<p><strong>Signs and symptoms include:</strong></p>
-
-<ul>
-  <li>Dyspnoea.</li>
-  <li>Chest tightness.</li>
-  <li>Headache.</li>
-  <li>Hypertension.</li>
-  <li>Cough.</li>
-  <li>Cyanosis.</li>
-  <li>Peripheral oedema.</li>
-  <li>Jugular vein distension.</li>
-  <li>Rales.</li>
-  <li>Abnormal heart sounds.</li>
-</ul>
-
-<p>
-  Management involves stopping the transfusion.
-  Oxygen and diuretics may be administered as
-  prescribed.
-</p>
-
-<p><strong>2. Sepsis</strong></p>
-
-<p>
-  Bacterial contamination may occur during the
-  collection or handling of blood. Signs of sepsis
-  usually begin almost immediately. The transfusion
-  is stopped, and the patient receives antibiotics
-  and treatment for shock when necessary.
-</p>
-
-<p><strong>Signs and symptoms include:</strong></p>
-
-<ul>
-  <li>Fever greater than 40°C.</li>
-  <li>Abdominal cramps.</li>
-  <li>Nausea.</li>
-  <li>Vomiting.</li>
-  <li>Diarrhoea.</li>
-  <li>Septic shock.</li>
-</ul>
-
-<p><strong>3. Disease Transmission</strong></p>
-
-<p>
-  Hepatitis, cytomegalovirus (CMV) and HIV are
-  among the diseases that may be transmitted through
-  blood transfusion. The textbook notes that hepatitis
-  A and B are effectively identified with current
-  screening capabilities, while hepatitis C remains
-  readily transmissible.
-</p>
-
-<h4>Nursing Responsibilities During Blood Transfusion</h4>
-
-<ul>
-  <li>Carefully verify the identity of the patient receiving the transfusion.</li>
-  <li>Check the blood unit label and confirm that the recipient's details match the patient's wristband.</li>
-  <li>Check the expiration date of the blood.</li>
-  <li>Examine the colour and consistency of the blood. Blood containing clots, gas or a dark purple colour may be contaminated and should not be infused.</li>
-  <li>Obtain baseline vital signs and monitor them frequently throughout the procedure.</li>
-  <li>Administer all blood products through micron mesh filters.</li>
-  <li>Assess the patient for unusual sensations throughout the transfusion to help identify reactions early.</li>
-  <li>Infuse blood within four hours after it is removed from the blood bank.</li>
-  <li>Return blood to the blood bank if it cannot be infused within four hours.</li>
-  <li>Follow institutional guidelines for disposal of the empty blood bag and tubing.</li>
-  <li>Record the patient's response to the infusion.</li>
-  <li>Report any adverse effect to the primary care provider immediately.</li>
-  <li>Return the blood bag and tubing to the laboratory for testing if a reaction occurs.</li>
-</ul>
-
-<h4>Complications of Blood Transfusion</h4>
-
-<p>
-  Transfusion complications may be significant and
-  require careful evaluation of the patient. The
-  common immunological reactions and their
-  management are discussed below.
-</p>
-
-<p><strong>1. Acute Haemolytic Reaction</strong></p>
-
-<p>
-  Acute haemolytic reactions are caused by the
-  transfusion of ABO-incompatible blood. This is a
-  type II cytotoxic hypersensitivity reaction.
-  Antibodies in the recipient's plasma attach to
-  antigens on transfused red blood cells, causing
-  their destruction.
-</p>
-
-<p><strong>Clinical manifestations include:</strong></p>
-
-<ul>
-  <li>Chills and fever.</li>
-  <li>Low back pain.</li>
-  <li>Tachycardia and tachypnoea.</li>
-  <li>Hypotension and vascular collapse.</li>
-  <li>Haemoglobinuria and haemoglobinaemia.</li>
-  <li>Bleeding.</li>
-    <li>Acute renal failure.</li>
-  <li>Shock.</li>
-  <li>Cardiac arrest and death.</li>
-</ul>
-
-<p><strong>Management:</strong></p>
-<h3>Blood Donor Screening Guidelines</h3>
-
-<p>
-  Prevention is essential in blood transfusion.
-  Accurate prescreening of potential donors, careful
-  laboratory testing and close monitoring of patients
-  are important components of safe transfusion
-  practice.
-</p>
-
-<p>
-  According to the textbook, persons with the
-  following conditions or histories are not permitted
-  to donate blood:
-</p>
-
-<ul>
-  <li>History of infectious diseases such as hepatitis, HIV infection, AIDS, tuberculosis, syphilis or malaria.</li>
-  <li>Malignant diseases.</li>
-  <li>Allergies or asthma.</li>
-  <li>Polycythaemia vera.</li>
-  <li>Abnormal bleeding tendencies.</li>
-  <li>Current hypotension.</li>
-  <li>Current anaemia.</li>
-  <li>Recent pregnancy or major surgery.</li>
-  <li>Blood transfusion within the last six months.</li>
-  <li>History of jaundice.</li>
-  <li>Diseases of the heart, lungs or liver.</li>
-  <li>Immunisation with attenuated viral vaccines, such as rubella or rabies vaccine.</li>
-  <li>Haemoglobin level below 13.5 g/dl for men or 12.4 g/dl for women.</li>
-  <li>Abnormal vital signs, particularly fever.</li>
-</ul>
-
-  </section>
-
-/* =================================
-   ARTICLE NAVIGATION
-================================= */
-
-function openArticle(articleId) {
-  const articlesPage = document.getElementById('articlesPage');
-  const selectedArticle = document.getElementById(articleId);
-
-  if (!selectedArticle) {
-    console.error('Article not found:', articleId);
-    return;
-  }
-
-  articlesPage.style.display = 'none';
-
-  document.querySelectorAll('.article-page').forEach(article => {
-    article.classList.remove('active');
-  });
-
-  selectedArticle.classList.add('active');
-
-  window.scrollTo(0, 0);
-}
-
-
-/* =================================
-   CLOSE ARTICLE / BACK TO ARTICLES
-================================= */
-
-function closeArticle() {
-  document.querySelectorAll('.article-page').forEach(article => {
-    article.classList.remove('active');
-  });
-
-  document.getElementById('articlesPage').style.display = 'block';
-
-  window.scrollTo(0, 0);
-}
-
-
-/* =================================
-   PRINT SELECTED ARTICLE ONLY
-================================= */
-
-function printArticle(button) {
-  const article = button.closest('.article-page');
-
-  if (!article) return;
-
-  document.querySelectorAll('.article-page').forEach(item => {
-    item.dataset.wasActive = item.classList.contains('active');
-  });
-
-  document.querySelectorAll('.article-page').forEach(item => {
-    item.classList.remove('active');
-  });
-
-  article.classList.add('active');
-
-  window.print();
-
-  article.classList.remove('active');
-
-  document.querySelectorAll('.article-page').forEach(item => {
-    if (item.dataset.wasActive === 'true') {
-      item.classList.add('active');
-    }
-
-    delete item.dataset.wasActive;
-  });
-}
-
-
-/* =================================
-   SHARE SELECTED ARTICLE
-================================= */
-
-async function shareCurrentArticle(button) {
-  const article = button.closest('.article-page');
-
-  if (!article) return;
-
-  const articleTitle =
-    article.querySelector('h2')?.textContent.trim() ||
-    'Nursing Article';
-
-  const articleUrl = new URL(window.location.href);
-
-  articleUrl.hash = article.id;
-
-  const shareData = {
-    title: articleTitle + ' | G Nurse Research Hub Nigeria',
-    text: 'Read this nursing article on G Nurse Research Hub Nigeria.',
-    url: articleUrl.href
-  };
-
-  try {
-    if (navigator.share) {
-      await navigator.share(shareData);
-    } else if (navigator.clipboard && window.isSecureContext) {
-      await navigator.clipboard.writeText(shareData.url);
-      alert('Article link copied successfully!');
+  <p>Eligibility thresholds and deferral periods must be determined using the current rules of the authorised blood service; they should not be assumed from an outdated list.</p>
+
+  <h3>Conclusion</h3>
+  <p>Haematological disorders affect oxygen transport, immune defence, haemostasis and the function of blood-forming tissues. Accurate assessment, timely recognition of complications, appropriate treatment and careful nursing observation are central to patient care. Nurses also play an important role in patient education, infection prevention, bleeding precautions, transfusion safety and long-term support.</p>
+
+  <div class="note">
+    <strong>Study note:</strong> These notes are intended for learning and revision. Clinical decisions, transfusion procedures and donor eligibility must follow the current institutional and national protocols.
+  </div>
+
+</section>
+</main>
+
+<footer class="site-footer">
+  © <span id="year"></span> G Nurse Research Hub Nigeria. All rights reserved.
+</footer>
+
+<script>
+  // Return to the article listing page.
+  function goBackToArticles() {
+    if (document.referrer && new URL(document.referrer).origin === window.location.origin) {
+      window.history.back();
     } else {
-      prompt('Copy this article link:', shareData.url);
-    }
-  } catch (error) {
-    if (error.name !== 'AbortError') {
-      console.error('Sharing failed:', error);
+      window.location.href = "articles.html";
     }
   }
-}
 
+  // Print this standalone article.
+  function printArticle() {
+    window.print();
+  }
 
-/* =================================
-   OPEN ARTICLE FROM SHARED LINK
-================================= */
+  // Share the current article link.
+  async function shareArticle() {
+    const shareData = {
+      title: "Hematological Disorders | G Nurse Research Hub Nigeria",
+      text: "Read Hematological Disorders by Chollom Godfrey Choji.",
+      url: window.location.href
+    };
 
-window.addEventListener('DOMContentLoaded', function() {
-  const articleId = window.location.hash.substring(1);
-
-  if (articleId) {
-    const article = document.getElementById(articleId);
-
-    if (article && article.classList.contains('article-page')) {
-      openArticle(articleId);
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+      } else if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(shareData.url);
+        alert("Article link copied successfully.");
+      } else {
+        window.prompt("Copy this article link:", shareData.url);
+      }
+    } catch (error) {
+      if (error.name !== "AbortError") {
+        window.prompt("Copy this article link:", shareData.url);
+      }
     }
   }
-});
-  </body>
 
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
 </html>
