@@ -1,4 +1,28 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nursing &amp; Health Articles | G Nurse Research Hub Nigeria</title>
+
+  <meta name="description" content="Explore nursing and medical education articles, study notes and learning resources at G Nurse Research Hub Nigeria.">
+
+  <meta name="keywords" content="Nursing articles, medical surgical nursing, nursing education, hematological disorders, G Nurse Research Hub Nigeria">
+
+  <meta name="author" content="Chollom Godfrey Choji">
+
+  <link rel="icon" href="images/logo.png" type="image/png">
+
+  <!-- Google AdSense -->
+  <script async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3660632082094744"
+    crossorigin="anonymous"></script>
+
+  <!-- CSS STARTS BELOW -->
+  <style>
+    
 /* HEMATOLOGICAL DISORDERS ARTICLE PAGE */
 .article-page {
   display: none;
@@ -214,7 +238,9 @@
     color: #000000;
   }
 }
-
+</style>
+</head>
+  <body>
 <section class="article-page" id="hematologyArticle">
 
   <button class="back-btn" onclick="closeArticle()">
@@ -3946,3 +3972,135 @@ haemoptysis, hypotension, acidosis and fever.</p>
 </ul>
 
   </section>
+
+/* =================================
+   ARTICLE NAVIGATION
+================================= */
+
+function openArticle(articleId) {
+  const articlesPage = document.getElementById('articlesPage');
+  const selectedArticle = document.getElementById(articleId);
+
+  if (!selectedArticle) {
+    console.error('Article not found:', articleId);
+    return;
+  }
+
+  articlesPage.style.display = 'none';
+
+  document.querySelectorAll('.article-page').forEach(article => {
+    article.classList.remove('active');
+  });
+
+  selectedArticle.classList.add('active');
+
+  window.scrollTo(0, 0);
+}
+
+
+/* =================================
+   CLOSE ARTICLE / BACK TO ARTICLES
+================================= */
+
+function closeArticle() {
+  document.querySelectorAll('.article-page').forEach(article => {
+    article.classList.remove('active');
+  });
+
+  document.getElementById('articlesPage').style.display = 'block';
+
+  window.scrollTo(0, 0);
+}
+
+
+/* =================================
+   PRINT SELECTED ARTICLE ONLY
+================================= */
+
+function printArticle(button) {
+  const article = button.closest('.article-page');
+
+  if (!article) return;
+
+  document.querySelectorAll('.article-page').forEach(item => {
+    item.dataset.wasActive = item.classList.contains('active');
+  });
+
+  document.querySelectorAll('.article-page').forEach(item => {
+    item.classList.remove('active');
+  });
+
+  article.classList.add('active');
+
+  window.print();
+
+  article.classList.remove('active');
+
+  document.querySelectorAll('.article-page').forEach(item => {
+    if (item.dataset.wasActive === 'true') {
+      item.classList.add('active');
+    }
+
+    delete item.dataset.wasActive;
+  });
+}
+
+
+/* =================================
+   SHARE SELECTED ARTICLE
+================================= */
+
+async function shareCurrentArticle(button) {
+  const article = button.closest('.article-page');
+
+  if (!article) return;
+
+  const articleTitle =
+    article.querySelector('h2')?.textContent.trim() ||
+    'Nursing Article';
+
+  const articleUrl = new URL(window.location.href);
+
+  articleUrl.hash = article.id;
+
+  const shareData = {
+    title: articleTitle + ' | G Nurse Research Hub Nigeria',
+    text: 'Read this nursing article on G Nurse Research Hub Nigeria.',
+    url: articleUrl.href
+  };
+
+  try {
+    if (navigator.share) {
+      await navigator.share(shareData);
+    } else if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(shareData.url);
+      alert('Article link copied successfully!');
+    } else {
+      prompt('Copy this article link:', shareData.url);
+    }
+  } catch (error) {
+    if (error.name !== 'AbortError') {
+      console.error('Sharing failed:', error);
+    }
+  }
+}
+
+
+/* =================================
+   OPEN ARTICLE FROM SHARED LINK
+================================= */
+
+window.addEventListener('DOMContentLoaded', function() {
+  const articleId = window.location.hash.substring(1);
+
+  if (articleId) {
+    const article = document.getElementById(articleId);
+
+    if (article && article.classList.contains('article-page')) {
+      openArticle(articleId);
+    }
+  }
+});
+  </body>
+
+</html>
