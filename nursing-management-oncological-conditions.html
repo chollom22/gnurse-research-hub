@@ -38,6 +38,15 @@ th{background:var(--pale);color:var(--green)}
 <h1>NURSING MANAGEMENT OF ONCOLOGICAL CONDITIONS</h1>
 <p class="lead">Comprehensive, direct learning notes based on Chapter 18, <em>Essentials of Medical Surgical Nursing</em> by B. T. Basavanthappa. The notes follow the textbook chapter and do not intentionally introduce outside material.</p>
 <div class="author"><img src="author.jpg" alt="Chollom Godfrey Choji"><span>Prepared by Chollom Godfrey Choji</span></div>
+  <div class="article-actions">
+  <button class="print-btn" onclick="printArticle(this)">
+    🖨️ Print Article
+  </button>
+
+  <button class="share-btn" onclick="shareCurrentArticle(this)">
+    🔗 Share Article
+  </button>
+</div>
 </header>
 
 <nav class="toc note">
@@ -57,7 +66,6 @@ th{background:var(--pale);color:var(--green)}
 <li><a href="#effects">Effects of cancer treatment</a></li>
 </ol>
 </nav>
-
 <section id="intro">
 <h2>1. Introduction and cancer terminology</h2>
 <p><strong>Oncology</strong> is the study and treatment of tumours. The word <em>onco</em> comes from the Greek word <em>onkos</em>, meaning mass. An <strong>oncogene</strong> is a gene that, under certain circumstances, can transform a cell into a tumour cell.</p>
@@ -488,11 +496,92 @@ th{background:var(--pale);color:var(--green)}
 <ul><li><strong>Pneumonitis:</strong> Radiation to the lungs may cause a dry hacking cough, fever and exertional dyspnoea, often appearing 2–3 months after treatment begins. Fibrosis may become evident on X-ray after 6–12 months and increase susceptibility to respiratory infection. The chapter also associates this problem with certain chemotherapy drugs.</li></ul>
 <h3>Cardiovascular system</h3>
 <ul><li><strong>Pericarditis and myocarditis:</strong> Infrequent complications of radiation to the chest wall; they may occur up to one year after treatment.</li></ul>
+</main>
+  
 </section>
 
 <div class="note">
 <strong>Scope of these notes:</strong> This document summarizes the general oncology chapter (Chapter 18, printed pages 747–769) of the supplied B. T. Basavanthappa textbook. The chapter refers readers to other chapters for detailed management of individual cancers such as lung, oral, oesophageal, stomach, colorectal, blood, renal, breast, reproductive, prostate, thyroid, skin, musculoskeletal, eye and nervous-system tumours. Those separate disease chapters are not reproduced here.
 </div>
-</main>
+  <script>
+function printArticle(button) {
+  const article = button.closest('.article-page, .article-section');
+  if (!article) return;
+
+  const printContent = article.cloneNode(true);
+
+  printContent.querySelectorAll(
+    '.back-btn, .article-actions, button'
+  ).forEach(element => element.remove());
+
+  const printWindow = window.open('', '_blank');
+
+  printWindow.document.write(`
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>${article.querySelector('h2')?.innerText || 'Article'}</title>
+      <style>
+        body {
+          font-family: Arial, sans-serif;
+          line-height: 1.6;
+          padding: 25px;
+          color: #222;
+        }
+        h2, h3 {
+          color: #07562f;
+        }
+        img {
+          max-width: 100%;
+        }
+        table {
+          width: 100%;
+          border-collapse: collapse;
+        }
+        th, td {
+          border: 1px solid #ccc;
+          padding: 8px;
+        }
+        @media print {
+          body { padding: 0; }
+        }
+      </style>
+    </head>
+    <body>${printContent.innerHTML}</body>
+    </html>
+  `);
+
+  printWindow.document.close();
+  printWindow.onload = function() {
+    printWindow.print();
+  };
+}
+
+async function shareCurrentArticle(button) {
+  const article = button.closest('.article-page, .article-section');
+  if (!article) return;
+
+  const url = new URL(window.location.href);
+  url.hash = article.id;
+
+  const title = article.querySelector('h2')?.innerText || 'Article';
+
+  try {
+    if (navigator.share) {
+      await navigator.share({
+        title: title,
+        text: title,
+        url: url.href
+      });
+    } else {
+      await navigator.clipboard.writeText(url.href);
+      alert('Article link copied successfully.');
+    }
+  } catch (error) {
+    console.log('Sharing cancelled or unavailable.');
+  }
+}
+  </script>
+
 </body>
 </html>
