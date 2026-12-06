@@ -1,0 +1,992 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fundamentals of Nursing | G Nurse Research Hub Nigeria</title>
+
+<meta name="description" content="Fundamentals of Nursing publications covering nursing history, nursing practice, assessment, patient care and other essential nursing topics.">
+
+<style>
+
+/* =========================
+   GENERAL STYLE
+========================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fb;
+  color: #263238;
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(120deg, #075b91, #512a83);
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 14px;
+}
+
+.site-name {
+  font-weight: bold;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.container {
+  width: 94%;
+  max-width: 1100px;
+  margin: 25px auto;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.introduction {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.introduction h2 {
+  color: #075b91;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   SEARCH AND FILTER
+========================= */
+
+.search-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-area input,
+.search-area select {
+  flex: 1;
+  min-width: 180px;
+  padding: 13px;
+  border: 1px solid #ccd5df;
+  border-radius: 7px;
+  font-size: 15px;
+  background: white;
+}
+
+.search-area input:focus,
+.search-area select:focus {
+  outline: 2px solid #1685c4;
+}
+
+/* =========================
+   UNIT HEADINGS
+========================= */
+
+.unit-section {
+  margin-bottom: 30px;
+}
+
+.unit-heading {
+  background: #075b91;
+  color: white;
+  padding: 13px 16px;
+  border-radius: 7px;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   PUBLICATION CARDS
+========================= */
+
+.publication-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 15px;
+}
+
+.publication-card {
+  background: white;
+  border-radius: 9px;
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.04);
+  display: flex;
+  flex-direction: column;
+}
+
+.publication-card h3 {
+  color: #253b65;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.publication-card p {
+  font-size: 13px;
+  color: #65717d;
+  flex-grow: 1;
+}
+
+.category {
+  display: inline-block;
+  background: #e9f2ff;
+  color: #075b91;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 4px 9px;
+  border-radius: 20px;
+  margin-bottom: 9px;
+  width: fit-content;
+}
+
+.read-btn {
+  background: #075b91;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-top: 14px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.read-btn:hover {
+  background: #512a83;
+}
+
+/* =========================
+   ARTICLE PAGE
+========================= */
+
+.article-page {
+  display: none;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  margin-bottom: 30px;
+}
+
+.article-page.active {
+  display: block;
+}
+
+.article-page h2 {
+  color: #075b91;
+  margin: 20px 0;
+  font-size: 24px;
+  line-height: 1.4;
+}
+
+.article-page h3 {
+  color: #512a83;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+.article-page h4 {
+  color: #075b91;
+  margin-top: 17px;
+  margin-bottom: 7px;
+}
+
+.article-page p {
+  margin-bottom: 13px;
+  text-align: justify;
+}
+
+.article-page ul,
+.article-page ol {
+  padding-left: 25px;
+  margin-bottom: 15px;
+}
+
+.article-page li {
+  margin-bottom: 8px;
+}
+
+/* =========================
+   AUTHOR INFORMATION
+========================= */
+
+.article-author {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #f2f6fc;
+  padding: 12px;
+  border-left: 4px solid #075b91;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.author-photo {
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #075b91;
+}
+
+.article-author strong {
+  color: #253b65;
+}
+
+.article-author p {
+  font-size: 13px;
+  margin: 2px 0 0;
+}
+
+/* =========================
+   ARTICLE ACTION BUTTONS
+========================= */
+
+.article-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.article-actions button,
+.back-btn {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.article-actions button {
+  background: #512a83;
+  color: white;
+}
+
+.article-actions button:hover {
+  background: #075b91;
+}
+
+.back-btn {
+  background: #e8edf5;
+  color: #253b65;
+}
+
+.back-btn:hover {
+  background: #d6e2f1;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  text-align: center;
+  padding: 25px 12px;
+  margin-top: 40px;
+  background: #182b48;
+  color: white;
+  font-size: 13px;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media(max-width:600px) {
+
+  header h1 {
+    font-size: 23px;
+  }
+
+  .container {
+    width: 94%;
+  }
+
+  .article-page {
+    padding: 16px;
+  }
+
+  .article-page h2 {
+    font-size: 21px;
+  }
+
+  .article-actions button {
+    flex: 1;
+  }
+
+  .publication-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================
+   PRINT STYLE
+========================= */
+
+@media print {
+
+  body {
+    background: white;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  .article-page.print-target,
+  .article-page.print-target * {
+    visibility: visible !important;
+  }
+
+  .article-page.print-target {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    box-shadow: none;
+  }
+
+  .back-btn,
+  .article-actions {
+    display: none !important;
+  }
+
+  .article-page h2 {
+    margin-top: 10px;
+  }
+
+  .article-page p {
+    text-align: justify;
+  }
+
+  @page {
+    margin: 18mm;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+  <div class="site-name">
+    G NURSE RESEARCH HUB NIGERIA
+  </div>
+
+  <h1>FUNDAMENTALS OF NURSING</h1>
+
+  <p>
+    Nursing Knowledge • Clinical Practice • Professional Development
+  </p>
+
+</header>
+
+<main class="container">
+
+  <!-- INTRODUCTION -->
+
+  <section class="introduction">
+
+    <h2>About This Publication Series</h2>
+
+    <p>
+      Welcome to the Fundamentals of Nursing publication
+      section of G Nurse Research Hub Nigeria.
+    </p>
+
+    <p>
+      This section provides organized learning materials
+      covering the fundamental concepts, principles,
+      responsibilities and practices of nursing.
+      Each topic is presented as an individual publication
+      to support nursing students and professionals.
+    </p>
+
+    <p>
+      Select a topic below to read its publication.
+    </p>
+
+  </section>
+
+  <!-- SEARCH AND FILTER -->
+
+  <div class="search-area">
+
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="Search nursing topics..."
+      oninput="filterTopics()"
+      aria-label="Search nursing topics">
+
+    <select
+      id="unitFilter"
+      onchange="filterTopics()"
+      aria-label="Filter by unit">
+
+      <option value="all">All Units</option>
+
+    </select>
+
+  </div>
+
+  <!-- PUBLICATION LIST -->
+
+  <div id="publicationList">
+
+  </div>
+
+  <!-- =========================
+       ARTICLE 1
+       ADD FUTURE ARTICLES HERE
+  ========================= -->
+
+  <section class="article-page" id="article-1">
+
+    <button class="back-btn" onclick="closeArticle()">
+      ← Back to Articles
+    </button>
+
+    <h2>HISTORICAL AND CONTEMPORARY NURSING PRACTICE</h2>
+
+    <div class="article-author">
+
+      <img src="images/author.jpg"
+           alt="Chollom Godfrey Choji"
+           class="author-photo">
+
+      <div>
+        <strong>Chollom Godfrey Choji</strong>
+        <p>Author | G Nurse Research Hub Nigeria</p>
+      </div>
+
+    </div>
+
+    <div class="article-actions">
+
+      <button type="button"
+              onclick="printArticle(this)">
+        🖨 Print Article
+      </button>
+
+      <button type="button"
+              onclick="shareCurrentArticle(this)">
+        ↗ Share Article
+      </button>
+
+    </div>
+
+    <div class="article-content">
+
+      <h3>INTRODUCTION</h3>
+
+      <p>
+        Nursing has developed from traditional home-based
+        care into an organized profession supported by
+        education, research, professional standards and
+        nursing organizations. Its development has been
+        influenced by women's roles, religion, wars,
+        societal attitudes and important nursing leaders.
+      </p>
+
+      <h3>1. HISTORICAL DEVELOPMENT OF NURSING</h3>
+
+      <h4>Women's Roles</h4>
+
+      <p>
+        Nursing has its roots in the home, where women
+        traditionally cared for infants, children, sick
+        family members and other people within their
+        communities. These early responsibilities involved
+        nurturing, comforting and supporting others.
+      </p>
+
+      <h4>Religion</h4>
+
+      <p>
+        Religion played an important role in nursing
+        development. Christian teachings encouraged care
+        for the sick, poor and vulnerable. Religious
+        groups established places of care and provided
+        nursing services to people in need.
+      </p>
+
+      <h4>War</h4>
+
+      <p>
+        Wars increased the demand for organized nursing
+        services. During the Crimean War, Florence
+        Nightingale and other nurses improved sanitation
+        in military hospitals. Their work contributed
+        to improved conditions and reduced mortality
+        among injured soldiers.
+      </p>
+
+      <h4>Societal Attitudes</h4>
+
+      <p>
+        Before the mid-1800s, nursing had limited formal
+        education, organization and social status.
+        Florence Nightingale helped improve the image
+        of nursing by promoting education, discipline
+        and better standards of care.
+      </p>
+
+      <h3>2. IMPORTANT NURSING LEADERS</h3>
+
+      <ul>
+
+        <li>
+          <strong>Florence Nightingale (1820–1910):</strong>
+          Founder of modern nursing. She improved hospital
+          sanitation and promoted organized nursing education.
+        </li>
+
+        <li>
+          <strong>Clara Barton (1821–1912):</strong>
+          Organized nursing services during the American
+          Civil War and helped establish the American Red Cross.
+        </li>
+
+        <li>
+          <strong>Linda Richards (1841–1930):</strong>
+          Recognized as America's first trained nurse.
+        </li>
+
+        <li>
+          <strong>Mary Mahoney (1845–1926):</strong>
+          Recognized as the first African American
+          professional nurse.
+        </li>
+
+        <li>
+          <strong>Lillian Wald (1867–1940):</strong>
+          Considered the founder of public health nursing.
+        </li>
+
+        <li>
+          <strong>Mary Breckinridge (1881–1965):</strong>
+          Established the Frontier Nursing Service
+          in Kentucky in 1925.
+        </li>
+
+      </ul>
+
+      <h3>3. NURSING EDUCATION</h3>
+
+      <p>
+        Nursing education developed from informal care
+        and hospital-based training into organized
+        educational programmes. Florence Nightingale's
+        training school, established in 1860, became
+        an important model for nursing education.
+      </p>
+
+      <p>
+        Nursing education expanded into colleges and
+        universities. The educational pathways discussed
+        in the textbook include diploma, associate degree,
+        baccalaureate, master's and doctoral programmes.
+      </p>
+
+      <h3>4. CONTEMPORARY NURSING PRACTICE</h3>
+
+      <p>
+        Contemporary nursing involves the protection,
+        promotion and optimization of health and abilities;
+        prevention of illness and injury; alleviation of
+        suffering; and advocacy in the care of individuals,
+        families, communities and populations.
+      </p>
+
+      <h4>Major Areas of Nursing Practice</h4>
+
+      <ol>
+
+        <li>
+          <strong>Promoting health and wellness:</strong>
+          Encouraging healthy lifestyles and improving
+          well-being.
+        </li>
+
+        <li>
+          <strong>Preventing illness:</strong>
+          Activities such as immunization and infection
+          prevention.
+        </li>
+
+        <li>
+          <strong>Restoring health:</strong>
+          Providing care, treatment, rehabilitation
+          and support during recovery.
+        </li>
+
+        <li>
+          <strong>Caring for the dying:</strong>
+          Providing comfort and supporting dying clients
+          and their families.
+        </li>
+
+      </ol>
+
+      <h3>5. ROLES AND FUNCTIONS OF THE NURSE</h3>
+
+      <ul>
+
+        <li><strong>Caregiver:</strong> Provides physical and psychological care.</li>
+
+        <li><strong>Communicator:</strong> Shares information with clients and health professionals.</li>
+
+        <li><strong>Teacher:</strong> Educates clients about health and illness.</li>
+
+        <li><strong>Advocate:</strong> Protects clients' rights and interests.</li>
+
+        <li><strong>Counselor:</strong> Provides emotional and psychological support.</li>
+
+        <li><strong>Leader:</strong> Influences others towards specific goals.</li>
+
+        <li><strong>Manager:</strong> Organizes and supervises nursing care.</li>
+
+        <li><strong>Research consumer:</strong> Uses research findings to improve practice.</li>
+
+      </ul>
+
+      <h3>6. NURSING AS A PROFESSION</h3>
+
+      <p>
+        Nursing is a profession characterized by specialized
+        education, a body of knowledge, service orientation,
+        ongoing research, a code of ethics, autonomy and
+        professional organizations.
+      </p>
+
+      <h4>Benner's Five Stages of Nursing Expertise</h4>
+
+      <ol>
+
+        <li><strong>Novice:</strong> Has no previous experience in the situation.</li>
+
+        <li><strong>Advanced Beginner:</strong> Begins to recognize meaningful aspects of real situations.</li>
+
+        <li><strong>Competent:</strong> Develops planning and organizational abilities.</li>
+
+        <li><strong>Proficient:</strong> Understands situations more holistically.</li>
+
+        <li><strong>Expert:</strong> Demonstrates highly developed and flexible performance.</li>
+
+      </ol>
+
+      <h3>7. FACTORS INFLUENCING CONTEMPORARY NURSING</h3>
+
+      <ul>
+
+        <li>Health care reform</li>
+        <li>Quality and safety in health care</li>
+        <li>Consumer demands</li>
+        <li>Changes in family structure</li>
+        <li>Science and technology</li>
+        <li>Information technology and telehealth</li>
+        <li>Legislation</li>
+        <li>Demographic changes</li>
+        <li>Nursing workforce shortages</li>
+        <li>Collective bargaining</li>
+        <li>Professional nursing associations</li>
+
+      </ul>
+
+      <h3>CONCLUSION</h3>
+
+      <p>
+        Nursing has developed from traditional care into
+        a recognized profession. Historical leaders,
+        educational development, research and changing
+        health care needs have contributed to contemporary
+        nursing practice. Nurses perform important roles
+        in promoting health, preventing illness, restoring
+        health and caring for dying clients.
+      </p>
+
+      <h3>TEXTBOOK REFERENCE</h3>
+
+      <p>
+        Berman, A., Snyder, S. J., & Frandsen, G.
+        <em>Kozier & Erb's Fundamentals of Nursing:
+        Concepts, Process, and Practice.</em>
+        10th Edition. Chapter 1: Historical and
+        Contemporary Nursing Practice.
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <p>
+    © <span id="year"></span>
+    G Nurse Research Hub Nigeria.
+  </p>
+
+  <p>
+    Promoting Nursing Knowledge and Professional Development.
+  </p>
+
+</footer>
+
+<script>
+
+/* =========================
+   ALL 52 FUNDAMENTALS TOPICS
+========================= */
+
+const units = [
+
+{
+  name: "UNIT 1: THE NATURE OF NURSING",
+  topics: [
+    "Historical and Contemporary Nursing Practice",
+    "Evidence-Based Practice and Research in Nursing",
+    "Nursing Theories and Conceptual Frameworks",
+    "Legal Aspects of Nursing",
+    "Values, Ethics, and Advocacy"
+  ]
+},
+
+{
+  name: "UNIT 2: CONTEMPORARY HEALTH CARE",
+  topics: [
+    "Health Care Delivery Systems",
+    "Community Nursing and Care Continuity",
+    "Home Care",
+    "Electronic Health Records and Information Technology"
+  ]
+},
+
+{
+  name: "UNIT 3: THE NURSING PROCESS",
+  topics: [
+    "Critical Thinking and Clinical Reasoning",
+    "Assessing",
+    "Diagnosing",
+    "Planning",
+    "Implementing and Evaluating",
+    "Documenting and Reporting"
+  ]
+},
+
+{
+  name: "UNIT 4: HEALTH BELIEFS AND PRACTICES",
+  topics: [
+    "Health Promotion",
+    "Health, Wellness, and Illness",
+    "Culturally Responsive Nursing Care",
+    "Complementary and Alternative Healing Modalities"
+  ]
+},
+
+{
+  name: "UNIT 5: LIFE SPAN DEVELOPMENT",
+  topics: [
+    "Concepts of Growth and Development",
+    "Promoting Health from Conception Through Adolescence",
+    "Promoting Health in Young and Middle-Aged Adults",
+    "Promoting Health in Older Adults",
+    "Promoting Family Health"
+  ]
+},
+
+{
+  name: "UNIT 6: INTEGRAL ASPECTS OF NURSING",
+  topics: [
+    "Caring",
+    "Communicating",
+    "Teaching",
+    "Leading, Managing, and Delegating"
+  ]
+},
+
+{
+  name: "UNIT 7: ASSESSING HEALTH",
+  topics: [
+    "Vital Signs",
+    "Health Assessment"
+  ]
+},
+
+{
+  name: "UNIT 8: INTEGRAL COMPONENTS OF CLIENT CARE",
+  topics: [
+    "Asepsis",
+    "Safety",
+    "Hygiene",
+    "Diagnostic Testing",
+    "Medications",
+    "Skin Integrity and Wound Care",
+    "Perioperative Nursing"
+  ]
+},
+
+{
+  name: "UNIT 9: PROMOTING PSYCHOSOCIAL HEALTH",
+  topics: [
+    "Sensory Perception",
+    "Self-Concept",
+    "Sexuality",
+    "Spirituality",
+    "Stress and Coping",
+    "Loss, Grieving, and Death"
+  ]
+},
+
+{
+  name: "UNIT 10: PROMOTING PHYSIOLOGICAL HEALTH",
+  topics: [
+    "Activity and Exercise",
+    "Sleep",
+    "Pain Management",
+    "Nutrition",
+    "Urinary Elimination",
+    "Fecal Elimination",
+    "Oxygenation",
+    "Circulation",
+    "Fluid, Electrolyte, and Acid–Base Balance"
+  ]
+}
+
+];
+
+
+/* =========================
+   CREATE PUBLICATION CARDS
+========================= */
+
+const publicationList =
+document.getElementById("publicationList");
+
+const unitFilter =
+document.getElementById("unitFilter");
+
+let topicNumber = 0;
+
+units.forEach((unit, unitIndex) => {
+
+  const option = document.createElement("option");
+
+  option.value = String(unitIndex);
+
+  option.textContent = unit.name;
+
+  unitFilter.appendChild(option);
+
+  const section = document.createElement("section");
+
+  section.className = "unit-section";
+
+  section.dataset.unit = String(unitIndex);
+
+  const heading = document.createElement("h2");
+
+  heading.className = "unit-heading";
+
+  heading.textContent = unit.name;
+
+  section.appendChild(heading);
+
+  const grid = document.createElement("div");
+
+  grid.className = "publication-grid";
+
+  unit.topics.forEach(topic => {
+
+    topicNumber++;
+
+    const card = document.createElement("article");
+
+    card.className = "publication-card";
+
+    card.dataset.search =
+      topic.toLowerCase();
+
+    const category = document.createElement("span");
+
+    category.className = "category";
+
+    category.textContent =
+      "Topic " + topicNumber;
+
+    const title = document.createElement("h3");
+
+    title.textContent = topic.toUpperCase();
+
+    const description = document.createElement("p");
+
+    description.textContent =
+      topicNumber === 1
+      ? "Read the publication on the historical development and contemporary practice of nursing."
+      : "Publication coming soon. This topic will be added to the Fundamentals of Nursing series.";
+
+        const button = document.createElement("button");
+    button.type = "button";
+    button.className = "read-btn";
+
+    button.textContent =
+      topicNumber === 1
+      ? "Read Publication"
+      : "Coming Soon";
+
+    if (topicNumber === 1) {
+      button.addEventListener("click", () => {
+        openArticle("historicalNursingArticle");
+      });
+    } else {
+      button.disabled = true;
+    }
+
+    card.appendChild(title);
+    card.appendChild(description);
+    card.appendChild(button);
+
+    topicGrid.appendChild(card);
+  });
+});
+
+</script>
+
+</body>
+</html>
