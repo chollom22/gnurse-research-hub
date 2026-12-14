@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Physiology publications and learning resources at G Nurse Research Hub Nigeria.">
+
+<title>Physiology | G Nurse Research Hub Nigeria</title>
+
+<style>
+:root {
+    --primary: #087f8c;
+    --secondary: #07562f;
+    --light: #eaf7f7;
+    --dark: #16343a;
+    --white: #ffffff;
+    --background: #f4f8f9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: #26383c;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #07562f, #087f8c);
+    color: white;
+    padding: 38px 18px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+.breadcrumb {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* INTRODUCTION */
+.intro {
+    background: white;
+    padding: 23px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border-left: 5px solid var(--primary);
+}
+
+.intro h2 {
+    color: var(--secondary);
+    margin-bottom: 10px;
+}
+
+/* SEARCH */
+.search-box {
+    margin: 22px 0;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccdada;
+    border-radius: 8px;
+    font-size: 15px;
+    outline-color: var(--primary);
+}
+
+/* UNIT SECTION */
+.section-heading {
+    color: var(--secondary);
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+.unit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* UNIT CARDS */
+.unit-card {
+    background: white;
+    border-radius: 10px;
+    padding: 22px;
+    border: 1px solid #e0ebeb;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    transition: 0.25s;
+}
+
+.unit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(0,0,0,0.09);
+}
+
+.unit-number {
+    display: inline-block;
+    background: var(--light);
+    color: var(--secondary);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    width: fit-content;
+}
+
+.unit-card h3 {
+    color: var(--dark);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+/* AUTHOR PROFILE */
+.author-mini {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0 15px;
+    font-size: 12px;
+    color: #526568;
+}
+
+.author-photo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary);
+}
+
+.author-mini strong {
+    color: var(--secondary);
+}
+
+.unit-card p {
+    color: #617174;
+    font-size: 14px;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+/* READ BUTTON */
+.read-btn {
+    display: block;
+    background: var(--primary);
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.read-btn:hover {
+    background: var(--secondary);
+}
+
+/* EMPTY SEARCH */
+.empty-message {
+    display: none;
+    text-align: center;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 45px;
+    padding: 28px 15px;
+    text-align: center;
+    background: #123d38;
+    color: white;
+    font-size: 13px;
+}
+
+footer a {
+    color: #b5e8e5;
+    text-decoration: none;
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .unit-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>PHYSIOLOGY</h1>
+    <p>G Nurse Research Hub Nigeria</p>
+    <p>Comprehensive Learning Publications in Human Physiology</p>
+</header>
+
+<main class="container">
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / Physiology
+    </div>
+
+    <!-- INTRODUCTION -->
+    <section class="intro">
+        <h2>About This Section</h2>
+
+        <p>
+            Welcome to the Physiology section of G Nurse Research Hub Nigeria.
+            This academic library contains organized learning publications
+            covering the functions of the human body, from cellular activities
+            to the integrated functions of different organ systems.
+        </p>
+
+        <p style="margin-top:10px;">
+            Each unit provides simplified explanations, important
+            physiological concepts, comparison tables and essential
+            information to support learning, understanding and revision.
+        </p>
+    </section>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search physiology units..."
+            oninput="searchUnits()"
+        >
+    </div>
+
+    <h2 class="section-heading">Available Publications</h2>
+
+    <!-- PUBLICATION GRID -->
+    <div class="unit-grid" id="unitGrid">
+
+        <!-- UNIT 1 -->
+        <article class="unit-card"
+        data-search="unit 1 introduction physiology cell general physiology">
+
+            <span class="unit-number">UNIT 1</span>
+
+            <h3>Introduction to Physiology, Cell and General Physiology</h3>
+
+            <div class="author-mini">
+                <img src="author.jpg"
+                alt="Chollom Godfrey Choji"
+                class="author-photo">
+
+                <span>By <strong>Chollom Godfrey Choji</strong></span>
+            </div>
+
+            <p>
+                Introduction to physiology, cellular organization,
+                functions of the cell and fundamental principles
+                governing normal body activities.
+            </p>
+
+            <a class="read-btn"
+            href="unit-1-introduction-to-physiology-cell-general-physiology.html">
+                Read Unit
+            </a>
+        </article>
+
+
+        <!-- UNIT 2 -->
+        <article class="unit-card"
+        data-search="unit 2 membrane physiology nerve muscle">
+
+            <span class="unit-number">UNIT 2</span>
+
+            <h3>Membrane Physiology, Nerve and Muscle</h3>
+
+            <div class="author-mini">
+                <img src="author.jpg"
+                alt="Chollom Godfrey Choji"
+                class="author-photo">
+
+                <span>By <strong>Chollom Godfrey Choji</strong></span>
+            </div>
+
+            <p>
+                Study of cell membrane functions, membrane transport,
+                electrical properties, nerve impulses and muscle physiology.
+            </p>
+
+            <a class="read-btn"
+            href="unit-2-membrane-physiology-nerve-and-muscle-audited.html">
+                Read Unit
+            </a>
+        </article>
+
+
+        <!-- UNIT 3 -->
+        <article class="unit-card"
+        data-search="unit 3 heart cardiovascular physiology circulation">
+
+            <span class="unit-number">UNIT 3</span>
+
+            <h3>The Heart</h3>
+
+            <div class="author-mini">
+                <img src="author.jpg"
+                alt="Chollom Godfrey Choji"
+                class="author-photo">
+
+                <span>By <strong>Chollom Godfrey Choji</strong></span>
+            </div>
+
+            <p>
+                Explore cardiac structure and function, cardiac muscle,
+                electrical activity, cardiac cycle and regulation
+                of heart function.
+            </p>
+
+            <a class="read-btn"
+            href="unit-3-heart.html">
+                Read Unit
+            </a>
+        </article>
+
+    </div>
+
+    <!-- NO SEARCH RESULTS -->
+    <div class="empty-message" id="emptyMessage">
+        No matching physiology publication found.
+    </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p><strong>G Nurse Research Hub Nigeria</strong></p>
+
+    <p>
+        Promoting Nursing Education, Research and Professional Learning.
+    </p>
+
+    <p style="margin-top:10px;">
+        <a href="index.html">Home</a> |
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <p style="margin-top:12px;">
+        &copy; 2026 G Nurse Research Hub Nigeria. All rights reserved.
+    </p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function searchUnits() {
+
+    const input = document.getElementById("searchInput")
+        .value.toLowerCase().trim();
+
+    const cards = document.querySelectorAll(".unit-card");
+
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+
+        const searchableText =
+            (card.innerText + " " + card.dataset.search).toLowerCase();
+
+        const matches = searchableText.includes(input);
+
+        card.style.display = matches ? "flex" : "none";
+
+        if (matches) {
+            visibleCount++;
+        }
+    });
+
+    document.getElementById("emptyMessage").style.display =
+        visibleCount === 0 ? "block" : "none";
+}
+</script>
+
+</body>
+      </html>
+      
