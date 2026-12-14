@@ -1,0 +1,551 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Scene Joiner</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 18px;
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+header h1 {
+    color: #55c7ff;
+    font-size: 27px;
+}
+
+header p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+.panel {
+    background: #1e293b;
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 18px;
+}
+
+.upload {
+    display: block;
+    width: 100%;
+    padding: 25px 12px;
+    text-align: center;
+    border: 2px dashed #38bdf8;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #7dd3fc;
+    line-height: 1.7;
+}
+
+input[type=file] {
+    display: none;
+}
+
+button {
+    border: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 4px;
+}
+
+.primary {
+    background: #0284c7;
+    color: white;
+}
+
+.secondary {
+    background: #475569;
+    color: white;
+}
+
+.danger {
+    background: #dc2626;
+    color: white;
+}
+
+button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+.scene {
+    background: #334155;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 12px 0;
+}
+
+.scene video {
+    width: 100%;
+    max-height: 220px;
+    background: black;
+    border-radius: 8px;
+}
+
+.scene-name {
+    overflow-wrap: anywhere;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+#status {
+    color: #7dd3fc;
+    margin: 12px 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.progress {
+    height: 12px;
+    background: #475569;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: #22c55e;
+    transition: width .2s;
+}
+
+#resultVideo {
+    width: 100%;
+    margin-top: 15px;
+    display: none;
+    border-radius: 10px;
+    background: black;
+}
+
+.download {
+    display: none;
+    text-align: center;
+    background: #16a34a;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.note {
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>🎬 VIDEO SCENE JOINER</h1>
+    <p>Combine your recorded scenes into one complete video.</p>
+</header>
+
+<div class="panel">
+
+    <h3>1. Upload your video scenes</h3>
+
+    <label class="upload" for="videoFiles">
+        📁 Tap here to select your videos<br>
+        Select multiple MP4 scenes
+    </label>
+
+    <input
+        type="file"
+        id="videoFiles"
+        accept="video/*"
+        multiple
+    >
+
+    <p class="note">
+        Select scenes in their intended order. You can also rearrange
+        them after uploading.
+    </p>
+
+</div>
+
+<div class="panel">
+
+    <h3>2. Arrange your scenes</h3>
+
+    <p id="sceneCount">No scenes uploaded yet.</p>
+
+    <div id="sceneList"></div>
+
+    <button class="secondary" onclick="clearScenes()">
+        Clear All Scenes
+    </button>
+
+</div>
+
+<div class="panel">
+
+    <h3>3. Join your videos</h3>
+
+    <button class="primary" id="joinButton" onclick="joinVideos()">
+        🎬 JOIN ALL SCENES
+    </button>
+
+    <div id="status">Ready to begin.</div>
+
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+
+</div>
+
+<div class="panel">
+
+    <h3>4. Completed video</h3>
+
+    <video id="resultVideo" controls playsinline></video>
+
+    <a id="downloadLink"
+       class="download"
+       download="complete-video.mp4">
+       ⬇ DOWNLOAD COMPLETE VIDEO
+    </a>
+
+</div>
+
+<div class="panel">
+    <h3>Important information</h3>
+    <p class="note">
+        • Internet is required to load the video processing engine.<br>
+        • Video processing happens in your browser.<br>
+        • Use scenes with the same video format, resolution,
+        frame rate and audio layout for best results.<br>
+        • Large videos may require considerable phone memory.<br>
+        • Keep Chrome open while joining videos.<br>
+        • This tool joins scenes without adding transitions.
+    </p>
+</div>
+
+</div>
+
+<script type="module">
+
+import { FFmpeg } from
+"https://unpkg.com/@ffmpeg/ffmpeg@0.12.10/dist/esm/index.js";
+
+import { fetchFile, toBlobURL } from
+"https://unpkg.com/@ffmpeg/util@0.12.2/dist/esm/index.js";
+
+const ffmpeg = new FFmpeg();
+
+let engineLoaded = false;
+let scenes = [];
+let outputURL = null;
+
+const fileInput = document.getElementById("videoFiles");
+const sceneList = document.getElementById("sceneList");
+const statusBox = document.getElementById("status");
+const progressBar = document.getElementById("progressBar");
+const joinButton = document.getElementById("joinButton");
+
+function status(message) {
+    statusBox.textContent = message;
+}
+
+function progress(value) {
+    progressBar.style.width =
+        Math.max(0, Math.min(100, value)) + "%";
+}
+
+fileInput.addEventListener("change", function() {
+
+    const files = Array.from(fileInput.files);
+
+    files.forEach(file => {
+        if (!file.type.startsWith("video/")) return;
+
+        scenes.push({
+            file: file,
+            preview: URL.createObjectURL(file)
+        });
+    });
+
+    fileInput.value = "";
+    renderScenes();
+
+});
+
+function renderScenes() {
+
+    sceneList.innerHTML = "";
+
+    document.getElementById("sceneCount").textContent =
+        scenes.length + " scene(s) uploaded.";
+
+    scenes.forEach((scene, index) => {
+
+        const card = document.createElement("div");
+        card.className = "scene";
+
+        const name = document.createElement("div");
+        name.className = "scene-name";
+        name.textContent =
+            "SCENE " + (index + 1) + ": " + scene.file.name;
+
+        const video = document.createElement("video");
+        video.src = scene.preview;
+        video.controls = true;
+        video.playsInline = true;
+        video.preload = "metadata";
+
+        const controls = document.createElement("div");
+        controls.className = "controls";
+
+        const up = document.createElement("button");
+        up.className = "secondary";
+        up.textContent = "↑ Move Up";
+        up.disabled = index === 0;
+        up.onclick = () => moveScene(index, -1);
+
+        const down = document.createElement("button");
+        down.className = "secondary";
+        down.textContent = "↓ Move Down";
+        down.disabled = index === scenes.length - 1;
+        down.onclick = () => moveScene(index, 1);
+
+        const remove = document.createElement("button");
+        remove.className = "danger";
+        remove.textContent = "Remove";
+        remove.onclick = () => removeScene(index);
+
+        controls.append(up, down, remove);
+
+        card.append(name, video, controls);
+        sceneList.appendChild(card);
+
+    });
+
+    joinButton.disabled = scenes.length < 2;
+
+}
+
+function moveScene(index, direction) {
+
+    const target = index + direction;
+
+    if (target < 0 || target >= scenes.length) return;
+
+    [scenes[index], scenes[target]] =
+        [scenes[target], scenes[index]];
+
+    renderScenes();
+
+}
+
+function removeScene(index) {
+
+    URL.revokeObjectURL(scenes[index].preview);
+    scenes.splice(index, 1);
+    renderScenes();
+
+}
+
+window.clearScenes = function() {
+
+    if (!confirm("Remove all uploaded scenes?")) return;
+
+    scenes.forEach(scene => URL.revokeObjectURL(scene.preview));
+
+    scenes = [];
+    renderScenes();
+    progress(0);
+    status("All scenes cleared.");
+
+};
+
+ffmpeg.on("progress", ({ progress: value }) => {
+    if (Number.isFinite(value)) {
+        progress(value * 100);
+    }
+});
+
+async function loadEngine() {
+
+    if (engineLoaded) return;
+
+    status("Loading video processing engine...");
+
+    const base =
+        "https://unpkg.com/@ffmpeg/core@0.12.6/dist/umd";
+
+    await ffmpeg.load({
+        coreURL: await toBlobURL(
+            base + "/ffmpeg-core.js",
+            "text/javascript"
+        ),
+        wasmURL: await toBlobURL(
+            base + "/ffmpeg-core.wasm",
+            "application/wasm"
+        )
+    });
+
+    engineLoaded = true;
+
+}
+
+async function joinVideos() {
+
+    if (scenes.length < 2) {
+        status("Please upload at least two scenes.");
+        return;
+    }
+
+    joinButton.disabled = true;
+    progress(0);
+
+    let generatedFiles = [];
+
+    try {
+
+        await loadEngine();
+
+        status("Preparing your scenes...");
+
+        const list = [];
+
+        for (let i = 0; i < scenes.length; i++) {
+
+            const filename =
+                "scene_" + String(i + 1).padStart(3, "0") + ".mp4";
+
+            await ffmpeg.writeFile(
+                filename,
+                await fetchFile(scenes[i].file)
+            );
+
+            generatedFiles.push(filename);
+
+            list.push("file '" + filename + "'");
+
+            status(
+                "Preparing scene " + (i + 1) +
+                " of " + scenes.length
+            );
+
+        }
+
+        await ffmpeg.writeFile(
+            "list.txt",
+            new TextEncoder().encode(list.join("\n"))
+        );
+
+        status("Joining and encoding your video...");
+
+        await ffmpeg.exec([
+            "-f", "concat",
+            "-safe", "0",
+            "-i", "list.txt",
+            "-c:v", "libx264",
+            "-preset", "ultrafast",
+            "-crf", "23",
+            "-c:a", "aac",
+            "-b:a", "128k",
+            "-movflags", "+faststart",
+            "complete-video.mp4"
+        ]);
+
+        const data = await ffmpeg.readFile(
+            "complete-video.mp4"
+        );
+
+        if (outputURL) URL.revokeObjectURL(outputURL);
+
+        const blob = new Blob(
+            [data],
+            { type: "video/mp4" }
+        );
+
+        outputURL = URL.createObjectURL(blob);
+
+        const resultVideo =
+            document.getElementById("resultVideo");
+
+        resultVideo.src = outputURL;
+        resultVideo.style.display = "block";
+
+        const downloadLink =
+            document.getElementById("downloadLink");
+
+        downloadLink.href = outputURL;
+        downloadLink.style.display = "block";
+
+        progress(100);
+        status("Success! Your complete video is ready.");
+
+    } catch (error) {
+
+        console.error(error);
+
+        status(
+            "Video joining failed: " +
+            (error.message || "Unknown error") +
+            ". Check the video formats and available phone memory."
+        );
+
+    } finally {
+
+        for (const file of generatedFiles) {
+            try {
+                await ffmpeg.deleteFile(file);
+            } catch {}
+        }
+
+        try {
+            await ffmpeg.deleteFile("list.txt");
+            await ffmpeg.deleteFile("complete-video.mp4");
+        } catch {}
+
+        joinButton.disabled = scenes.length < 2;
+
+    }
+
+}
+
+window.joinVideos = joinVideos;
+
+renderScenes();
+
+</script>
+
+</body>
+  </html>
+  
