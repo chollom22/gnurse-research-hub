@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit III: The Heart | G Nurse Research Hub Nigeria</title>
+<style>
+:root {
+  --teal: #087f8c;
+  --green: #07562f;
+  --light: #eaf6f6;
+  --text: #263238;
+  --border: #d5e2e2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f3f7f7;
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+.article-container {
+  max-width: 1050px;
+  margin: 25px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.07);
+}
+header {
+  text-align: center;
+  border-bottom: 3px solid var(--teal);
+  padding-bottom: 18px;
+}
+header h1 { color: var(--green); margin-bottom: 5px; }
+header p { margin-top: 0; color: #526568; }
+.author {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-align: left;
+  margin: 20px 0;
+  padding: 14px;
+  background: var(--light);
+  border-radius: 8px;
+}
+.author-photo {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--teal);
+}
+.author p { margin: 3px 0; }
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 25px;
+}
+button {
+  border: 0;
+  padding: 11px 18px;
+  border-radius: 5px;
+  background: var(--teal);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background: var(--green); }
+h2 {
+  color: var(--green);
+  border-left: 5px solid var(--teal);
+  padding-left: 10px;
+  margin-top: 32px;
+}
+h3 { color: var(--teal); margin-top: 22px; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 25px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0 22px;
+  font-size: .95rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--teal); color: white; }
+tr:nth-child(even) { background: #f3f9f9; }
+.note {
+  background: #edf7f2;
+  border-left: 4px solid var(--green);
+  padding: 12px 15px;
+  margin: 15px 0;
+}
+.formula {
+  background: #eef5fb;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+footer {
+  margin-top: 35px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: #607477;
+}
+@media(max-width:650px) {
+  .article-container { margin: 0; padding: 16px; border-radius: 0; }
+  table { font-size: .83rem; }
+  th, td { padding: 7px; }
+  .author-photo { width: 68px; height: 68px; }
+}
+@media print {
+  body { background: white; }
+  .article-container { margin: 0; padding: 0; box-shadow: none; }
+  .actions { display: none; }
+  h2, h3 { break-after: avoid; }
+  table { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main class="article-container" id="article">
+
+<header>
+  <h1>UNIT III: THE HEART</h1>
+  <p>Integrated Summary of Cardiac Physiology</p>
+  <p><strong>Primary textbook:</strong> Guyton and Hall, Textbook of Medical Physiology</p>
+  <p><strong>Supplementary textbook:</strong> Essentials of Medical Physiology, 6th Edition</p>
+</header>
+
+<section class="author">
+  <img src="author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
+  <div>
+    <strong>Chollom Godfrey Choji</strong>
+    <p>Author | G Nurse Research Hub Nigeria</p>
+  </div>
+</section>
+
+<div class="actions">
+  <button onclick="printArticle()">Print Article</button>
+  <button onclick="shareArticle()">Share Article</button>
+</div>
+
+<section>
+<h2>1. Overview and Functions of the Heart</h2>
+<p>The heart is a muscular, hollow organ that pumps blood continuously. It functions as two pumps working together:</p>
+<ul>
+  <li><strong>Right heart:</strong> pumps blood to the lungs for gas exchange.</li>
+  <li><strong>Left heart:</strong> pumps blood to the rest of the body.</li>
+</ul>
+<p>Each side has an atrium and a ventricle. The atria receive blood and help fill the ventricles. The ventricles provide the major force needed to pump blood out of the heart.</p>
+
+<h3>Chambers and blood flow</h3>
+<table>
+<tr><th>Chamber</th><th>Receives blood from</th><th>Sends blood to</th></tr>
+<tr><td>Right atrium</td><td>Systemic veins</td><td>Right ventricle</td></tr>
+<tr><td>Right ventricle</td><td>Right atrium</td><td>Lungs through pulmonary artery</td></tr>
+<tr><td>Left atrium</td><td>Lungs through pulmonary veins</td><td>Left ventricle</td></tr>
+<tr><td>Left ventricle</td><td>Left atrium</td><td>Body through the aorta</td></tr>
+</table>
+
+<div class="note">
+<strong>Remember:</strong> The pulmonary artery carries deoxygenated blood, while the pulmonary veins carry oxygenated blood.
+</div>
+
+<h3>Heart valves</h3>
+<p>The valves maintain one-way blood flow by opening and closing in response to pressure differences.</p>
+<table>
+<tr><th>Valve</th><th>Location</th><th>Main function</th></tr>
+<tr><td>Tricuspid</td><td>Right atrium and right ventricle</td><td>Prevents backflow into the right atrium.</td></tr>
+<tr><td>Mitral (bicuspid)</td><td>Left atrium and left ventricle</td><td>Prevents backflow into the left atrium.</td></tr>
+<tr><td>Pulmonary</td><td>Right ventricle and pulmonary artery</td><td>Prevents backflow into the right ventricle.</td></tr>
+<tr><td>Aortic</td><td>Left ventricle and aorta</td><td>Prevents backflow into the left ventricle.</td></tr>
+</table>
+<p>The atrioventricular valves are supported by chordae tendineae and papillary muscles. These structures help prevent the valve cusps from being pushed backwards into the atria during ventricular contraction.</p>
+
+<h2>2. Cardiac Muscle</h2>
+<p>Cardiac muscle is striated and involuntary. Its cells are joined by intercalated discs, which contain communicating junctions that allow electrical activity to spread from one cell to another.</p>
+
+<h3>Types of cardiac muscle fibres</h3>
+<ol>
+  <li><strong>Atrial muscle fibres:</strong> contract to assist ventricular filling.</li>
+  <li><strong>Ventricular muscle fibres:</strong> produce the force that pumps blood out of the heart.</li>
+  <li><strong>Specialized excitatory and conductive fibres:</strong> generate and conduct electrical impulses that control the heartbeat.</li>
+</ol>
+
+<h3>Cardiac muscle as a functional syncytium</h3>
+<p>Gap junctions allow ions to pass between neighbouring cardiac muscle cells. As a result, an electrical impulse can spread rapidly through connected cells, allowing the muscle to act as a functional unit.</p>
+<p>The heart has two functional syncytia:</p>
+<ul>
+  <li><strong>Atrial syncytium:</strong> formed by the muscle of both atria.</li>
+  <li><strong>Ventricular syncytium:</strong> formed by the muscle of both ventricles.</li>
+</ul>
+<p>A fibrous tissue barrier separates the atria from the ventricles. The normal electrical connection between them is through the atrioventricular conducting system. This arrangement allows the atria to contract before the ventricles.</p>
+
+<h3>Cardiac muscle action potential</h3>
+<p>The ventricular muscle action potential has a rapid depolarization, a prolonged plateau, and repolarization.</p>
+<table>
+<tr><th>Stage</th><th>What happens</th></tr>
+<tr><td>Resting state</td><td>The membrane potential is approximately −85 mV.</td></tr>
+<tr><td>Depolarization</td><td>Fast sodium channels open, allowing sodium ions to enter the cell.</td></tr>
+<tr><td>Plateau</td><td>Slow calcium-sodium channels remain open, allowing calcium and sodium to enter. Potassium permeability also decreases during the early part of the action potential.</td></tr>
+<tr><td>Repolarization</td><td>Calcium-sodium channels close and potassium movement out of the cell helps restore the resting membrane potential.</td></tr>
+</table>
+<p>The ventricular action potential rises to approximately +20 mV and has a plateau lasting about 0.2 second. This prolonged electrical activity produces a longer contraction than that of skeletal muscle.</p>
+
+<h3>Why the plateau is important</h3>
+<ul>
+  <li>It prolongs cardiac muscle contraction.</li>
+  <li>It produces a long refractory period.</li>
+  <li>It prevents sustained tetanic contraction of the heart.</li>
+  <li>It allows the heart to relax and refill between beats.</li>
+</ul>
+
+<h3>Refractory period</h3>
+<p>The refractory period is the time during which cardiac muscle cannot be excited normally by another stimulus. The long refractory period prevents repeated rapid contractions from merging into a sustained contraction.</p>
+
+<h3>Calcium and cardiac contraction</h3>
+<p>Calcium entering the cardiac muscle cell during the action potential helps trigger further calcium release from the sarcoplasmic reticulum. Calcium then interacts with the contractile system to produce contraction. Relaxation occurs as calcium is removed from the cytoplasm.</p>
+
+<h3>Cardiac muscle compared with skeletal muscle</h3>
+<table>
+<tr><th>Feature</th><th>Cardiac muscle</th><th>Skeletal muscle</th></tr>
+<tr><td>Control</td><td>Involuntary</td><td>Usually voluntary</td></tr>
+<tr><td>Cell arrangement</td><td>Branched cells joined by intercalated discs</td><td>Long, unbranched fibres</td></tr>
+<tr><td>Electrical activity</td><td>Prolonged action potential with plateau</td><td>Short action potential</td></tr>
+<tr><td>Refractory period</td><td>Long</td><td>Short</td></tr>
+<tr><td>Tetanic contraction</td><td>Normally prevented</td><td>Can occur</td></tr>
+</table>
+</section>
+
+<section>
+<h2>3. The Heart as a Pump</h2>
+<p>The pumping action of the heart depends on coordinated contraction and relaxation of the atria and ventricles. The cardiac cycle refers to all the events that occur during one complete heartbeat.</p>
+
+<h3>Phases of the cardiac cycle</h3>
+<table>
+<tr><th>Phase</th><th>Events</th></tr>
+<tr><td>Atrial systole</td><td>The atria contract and push the remaining blood into the ventricles.</td></tr>
+<tr><td>Isovolumetric ventricular contraction</td><td>The ventricles begin to contract. The atrioventricular valves close, but the semilunar valves have not yet opened. Ventricular pressure rises while volume remains constant.</td></tr>
+<tr><td>Ventricular ejection</td><td>When ventricular pressure exceeds the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected.</td></tr>
+<tr><td>Isovolumetric relaxation</td><td>The ventricles relax. The semilunar valves close, and all valves are temporarily closed. Ventricular pressure falls without a change in volume.</td></tr>
+<tr><td>Ventricular filling</td><td>When ventricular pressure becomes lower than atrial pressure, the atrioventricular valves open and blood flows into the ventricles.</td></tr>
+</table>
+
+<h3>Important cardiac cycle terms</h3>
+<ul>
+  <li><strong>Systole:</strong> contraction phase.</li>
+  <li><strong>Diastole:</strong> relaxation and filling phase.</li>
+  <li><strong>End-diastolic volume (EDV):</strong> amount of blood in a ventricle at the end of filling.</li>
+  <li><strong>End-systolic volume (ESV):</strong> amount of blood remaining in a ventricle after contraction.</li>
+  <li><strong>Stroke volume (SV):</strong> amount of blood ejected by one ventricle during each beat.</li>
+</ul>
+<div class="formula">Stroke volume = End-diastolic volume − End-systolic volume</div>
+
+<h3>Heart sounds</h3>
+<table>
+<tr><th>Sound</th><th>Cause</th><th>Timing</th></tr>
+<tr><td>S1 – first sound</td><td>Closure of the mitral and tricuspid valves.</td><td>Beginning of ventricular systole.</td></tr>
+<tr><td>S2 – second sound</td><td>Closure of the aortic and pulmonary valves.</td><td>Beginning of ventricular diastole.</td></tr>
+</table>
+<p>The first sound is generally described as “lub” and the second as “dub.” Additional heart sounds may occur under particular physiological or pathological conditions.</p>
+
+<h3>Heart murmurs</h3>
+<p>Heart murmurs are abnormal sounds produced by turbulent blood flow, often associated with abnormal valves or altered blood flow.</p>
+<table>
+<tr><th>Valve problem</th><th>Meaning</th></tr>
+<tr><td>Stenosis</td><td>The valve opening becomes narrowed, obstructing forward blood flow.</td></tr>
+<tr><td>Regurgitation (incompetence)</td><td>The valve fails to close properly, allowing blood to flow backwards.</td></tr>
+</table>
+
+<h2>4. Cardiac Output and Its Regulation</h2>
+<p>Cardiac output is the volume of blood pumped by each ventricle per minute.</p>
+<div class="formula">Cardiac output (CO) = Heart rate (HR) × Stroke volume (SV)</div>
+<p>At rest, the average cardiac output in an adult is approximately 5 L/min.</p>
+
+<h3>Factors affecting stroke volume</h3>
+<table>
+<tr><th>Factor</th><th>Meaning and effect</th></tr>
+<tr><td>Preload</td><td>The degree of ventricular filling and stretch before contraction. Increased filling generally increases the force of contraction within physiological limits.</td></tr>
+<tr><td>Contractility</td><td>The strength of contraction at a given degree of filling. Increased contractility increases the amount of blood ejected.</td></tr>
+<tr><td>Afterload</td><td>The pressure or resistance the ventricle must overcome to eject blood. Increased afterload can reduce stroke volume if other factors remain unchanged.</td></tr>
+</table>
+
+<h3>Frank-Starling mechanism</h3>
+<p>The Frank-Starling mechanism states that, within physiological limits, the greater the amount of blood entering and filling the heart, the greater the stretch of cardiac muscle fibres and the stronger the subsequent contraction. This helps the heart pump the blood that returns to it.</p>
+
+<h3>Effect of the autonomic nervous system</h3>
+<table>
+<tr><th>Division</th><th>Main cardiac effect</th></tr>
+<tr><td>Sympathetic stimulation</td><td>Increases heart rate, conduction and force of contraction. It can increase cardiac output.</td></tr>
+<tr><td>Parasympathetic stimulation</td><td>Mainly slows the heart rate and reduces conduction through the atrioventricular node.</td></tr>
+</table>
+
+<h3>Cardiac reserve</h3>
+<p>Cardiac reserve is the difference between the cardiac output a person can achieve during increased activity and the resting cardiac output. It reflects the ability of the heart to increase its pumping performance when the body's needs rise.</p>
+
+<h2>5. Rhythmical Excitation and Conducting System of the Heart</h2>
+<p>The heart has specialized cells that generate electrical impulses and conduct them through the cardiac muscle. This produces coordinated atrial and ventricular contraction.</p>
+
+<h3>Parts of the conducting system</h3>
+<ol>
+  <li><strong>Sinoatrial (SA) node:</strong> normally initiates the heartbeat and acts as the natural pacemaker.</li>
+  <li><strong>Atrial pathways:</strong> carry impulses through the atrial muscle toward the atrioventricular node.</li>
+  <li><strong>Atrioventricular (AV) node:</strong> delays conduction, allowing the atria time to complete ventricular filling.</li>
+  <li><strong>AV bundle (Bundle of His):</strong> carries the impulse from the atria to the ventricles through the fibrous separation.</li>
+  <li><strong>Right and left bundle branches:</strong> conduct impulses down the interventricular septum.</li>
+  <li><strong>Purkinje fibres:</strong> distribute impulses rapidly through ventricular muscle, producing coordinated ventricular contraction.</li>
+</ol>
+
+<h3>Sequence of cardiac excitation</h3>
+<div class="note">
+<strong>SA node → Atrial muscle → AV node → AV bundle → Bundle branches → Purkinje fibres → Ventricular muscle</strong>
+</div>
+
+<h3>Why the AV nodal delay is important</h3>
+<p>The delay allows the atria to contract and complete ventricular filling before the ventricles contract. Without this coordination, the pumping action would be less effective.</p>
+
+<h3>Automaticity and pacemaker activity</h3>
+<p>Automaticity is the ability of specialized cardiac cells to generate impulses without requiring an external nerve stimulus. The SA node normally controls the heart rate because it has the highest spontaneous rate of impulse generation among the normal pacemaker sites.</p>
+
+<h3>Autonomic regulation of heart rhythm</h3>
+<ul>
+  <li><strong>Sympathetic nerves:</strong> increase the rate of SA node discharge and speed conduction, especially through the AV node.</li>
+  <li><strong>Vagus nerves:</strong> reduce SA node activity and slow AV nodal conduction.</li>
+</ul>
+
+<h3>Four actions of the heart</h3>
+<table>
+<tr><th>Action</th><th>Meaning</th></tr>
+<tr><td>Chronotropic</td><td>Effect on heart rate.</td></tr>
+<tr><td>Inotropic</td><td>Effect on force of contraction.</td></tr>
+<tr><td>Dromotropic</td><td>Effect on conduction velocity.</td></tr>
+<tr><td>Bathmotropic</td><td>Effect on excitability of cardiac muscle.</td></tr>
+</table>
+</section>
+
+<section>
+<h2>6. The Normal Electrocardiogram (ECG)</h2>
+<p>An electrocardiogram is a recording of the electrical activity of the heart obtained from electrodes placed on the body surface. It helps assess cardiac rhythm, conduction and electrical changes in the heart.</p>
+
+<h3>Main ECG waves</h3>
+<table>
+<tr><th>Wave</th><th>Electrical event</th></tr>
+<tr><td>P wave</td><td>Atrial depolarization.</td></tr>
+<tr><td>QRS complex</td><td>Ventricular depolarization. Atrial repolarization occurs at about the same time and is usually hidden by this complex.</td></tr>
+<tr><td>T wave</td><td>Ventricular repolarization.</td></tr>
+</table>
+
+<h3>Important ECG intervals and segments</h3>
+<table>
+<tr><th>Part</th><th>What it represents</th></tr>
+<tr><td>PR interval</td><td>Time from the beginning of atrial depolarization to the beginning of ventricular depolarization. It includes conduction through the AV node and conducting system.</td></tr>
+<tr><td>ST segment</td><td>Period when the ventricles are generally depolarized.</td></tr>
+<tr><td>QT interval</td><td>Time from the beginning of ventricular depolarization to the end of ventricular repolarization.</td></tr>
+<tr><td>RR interval</td><td>Time between two successive ventricular beats; used to calculate heart rate.</td></tr>
+</table>
+
+<h3>ECG leads</h3>
+<p>Leads record the electrical potential difference between selected points on the body. The standard bipolar limb leads are:</p>
+<ul>
+  <li><strong>Lead I:</strong> right arm (negative) to left arm (positive).</li>
+  <li><strong>Lead II:</strong> right arm (negative) to left leg (positive).</li>
+  <li><strong>Lead III:</strong> left arm (negative) to left leg (positive).</li>
+</ul>
+<p>These three leads form Einthoven's triangle.</p>
+<div class="formula">Einthoven's law: Lead II = Lead I + Lead III</div>
+<p>Other ECG recordings include augmented limb leads and chest (precordial) leads. Together, the leads view the electrical activity of the heart from different directions.</p>
+
+<h3>Calculating heart rate from the ECG</h3>
+<p>When the ECG paper speed is 25 mm/second, one large square represents 0.20 second and one small square represents 0.04 second.</p>
+<div class="formula">Heart rate = 300 ÷ number of large squares between successive R waves</div>
+<p>For a more precise calculation with a regular rhythm:</p>
+<div class="formula">Heart rate = 1500 ÷ number of small squares between successive R waves</div>
+<p>These methods are used when the rhythm is regular. With an irregular rhythm, the rate should be assessed over a suitable measured time interval.</p>
+
+<h2>7. Vectorial Analysis and ECG Interpretation</h2>
+<p>A cardiac electrical vector represents the direction and magnitude of electrical activity at a particular time. The ECG records the projection of this electrical activity onto the direction of each lead.</p>
+
+<h3>Basic principles of ECG vectors</h3>
+<ul>
+  <li>An electrical wave moving toward the positive electrode generally produces an upward deflection.</li>
+  <li>A wave moving away from the positive electrode generally produces a downward deflection.</li>
+  <li>A wave moving approximately at right angles to a lead produces a small or biphasic deflection.</li>
+  <li>The size of the deflection depends on the magnitude and direction of the electrical activity detected by that lead.</li>
+</ul>
+
+<h3>Mean electrical axis</h3>
+<p>The mean electrical axis describes the average direction of ventricular depolarization. It is assessed by comparing the QRS complexes in different limb leads. Changes in the axis can occur when the direction of ventricular electrical activity changes.</p>
+
+<h3>ECG changes in cardiac muscle and coronary blood-flow abnormalities</h3>
+<p>Changes in coronary blood flow can affect the electrical activity of cardiac muscle. The ECG may show changes in the ST segment, T wave and other parts of the tracing depending on the nature and extent of the abnormality.</p>
+<table>
+<tr><th>ECG feature</th><th>Possible significance</th></tr>
+<tr><td>ST-segment changes</td><td>May indicate altered ventricular muscle electrical activity associated with injury or inadequate blood supply.</td></tr>
+<tr><td>T-wave changes</td><td>May reflect altered ventricular repolarization.</td></tr>
+<tr><td>Abnormal Q waves</td><td>May occur with loss of electrically active myocardial tissue.</td></tr>
+<tr><td>Changes in QRS complexes</td><td>May occur when ventricular activation or conduction is abnormal.</td></tr>
+</table>
+<p>ECG findings must be interpreted in relation to the clinical condition and the pattern across the leads; a single ECG feature should not be interpreted in isolation.</p>
+
+<h2>8. Cardiac Arrhythmias</h2>
+<p>Cardiac arrhythmias are abnormalities in the rate, rhythm or conduction of the heartbeat. They may result from abnormal impulse formation, abnormal impulse conduction, or a combination of both.</p>
+
+<h3>Common types of arrhythmias</h3>
+<table>
+<tr><th>Arrhythmia</th><th>Meaning</th></tr>
+<tr><td>Sinus bradycardia</td><td>Heart rhythm originates from the SA node but the rate is slower than normal.</td></tr>
+<tr><td>Sinus tachycardia</td><td>Heart rhythm originates from the SA node but the rate is faster than normal.</td></tr>
+<tr><td>Sinus arrhythmia</td><td>The rhythm varies, commonly with changes in breathing.</td></tr>
+<tr><td>Premature beats</td><td>Beats occur earlier than expected because of an impulse arising outside the normal pacemaker sequence.</td></tr>
+<tr><td>Paroxysmal tachycardia</td><td>Episodes of rapid heart rate that begin and end suddenly.</td></tr>
+<tr><td>Atrial flutter</td><td>Rapid, organized atrial electrical activity.</td></tr>
+<tr><td>Atrial fibrillation</td><td>Rapid, disorganized atrial electrical activity, resulting in ineffective coordinated atrial contraction.</td></tr>
+<tr><td>Ventricular fibrillation</td><td>Disorganized ventricular electrical activity that prevents effective ventricular pumping.</td></tr>
+<tr><td>AV block</td><td>Impaired conduction of impulses from the atria to the ventricles.</td></tr>
+</table>
+
+<h3>Heart block</h3>
+<p>Heart block occurs when conduction through the AV conducting pathway is delayed or interrupted.</p>
+<ul>
+  <li><strong>First-degree AV block:</strong> conduction is delayed, but every atrial impulse is conducted to the ventricles.</li>
+  <li><strong>Second-degree AV block:</strong> some atrial impulses fail to reach the ventricles.</li>
+  <li><strong>Third-degree AV block:</strong> no normal impulses pass from the atria to the ventricles; atria and ventricles beat independently.</li>
+</ul>
+
+<h3>Why ventricular fibrillation is dangerous</h3>
+<p>During ventricular fibrillation, the ventricular muscle fibres contract in an uncoordinated manner. The ventricles cannot produce an effective pumping action, so circulation becomes severely impaired.</p>
+
+<h2>9. Integrated Summary of One Heartbeat</h2>
+<ol>
+  <li>The SA node generates an electrical impulse.</li>
+  <li>The impulse spreads through the atria, causing atrial depolarization and contraction.</li>
+  <li>The impulse reaches the AV node, where conduction is delayed.</li>
+  <li>The impulse passes through the AV bundle, bundle branches and Purkinje fibres.</li>
+  <li>The ventricles depolarize and contract, closing the atrioventricular valves.</li>
+  <li>When ventricular pressure becomes greater than the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected.</li>
+  <li>The ventricles repolarize and relax; the semilunar valves close.</li>
+  <li>When ventricular pressure falls below atrial pressure, the atrioventricular valves open and ventricular filling begins again.</li>
+</ol>
+
+<h2>10. Important Terms for Revision</h2>
+<table>
+<tr><th>Term</th><th>Simple meaning</th></tr>
+<tr><td>Depolarization</td><td>Change in membrane potential that makes the inside of the cell less negative.</td></tr>
+<tr><td>Repolarization</td><td>Return of the membrane potential toward its resting state.</td></tr>
+<tr><td>Automaticity</td><td>Ability of specialized cardiac cells to generate impulses spontaneously.</td></tr>
+<tr><td>Conductivity</td><td>Ability to transmit electrical impulses.</td></tr>
+<tr><td>Excitability</td><td>Ability to respond to a stimulus.</td></tr>
+<tr><td>Contractility</td><td>Ability of cardiac muscle to develop force and contract.</td></tr>
+<tr><td>Stroke volume</td><td>Blood ejected by one ventricle per beat.</td></tr>
+<tr><td>Cardiac output</td><td>Blood pumped by one ventricle per minute.</td></tr>
+<tr><td>Arrhythmia</td><td>Abnormality of heart rate, rhythm or conduction.</td></tr>
+</table>
+
+<h2>11. Quick Revision Questions</h2>
+<ol>
+  <li>What are the two functional pumps of the heart?</li>
+  <li>What is the function of the four heart valves?</li>
+  <li>What is the importance of intercalated discs and gap junctions?</li>
+  <li>Why does cardiac muscle have a prolonged action potential?</li>
+  <li>What is the cardiac cycle?</li>
+  <li>Differentiate systole from diastole.</li>
+  <li>State the formula for cardiac output.</li>
+  <li>Explain the Frank-Starling mechanism.</li>
+  <li>List the components of the cardiac conducting system in order.</li>
+  <li>What do the P wave, QRS complex and T wave represent?</li>
+  <li>State Einthoven's law.</li>
+  <li>Differentiate atrial fibrillation from ventricular fibrillation.</li>
+  <li>What is AV block?</li>
+</ol>
+
+<div class="note">
+<strong>Study reminder:</strong> Learn the sequence of blood flow, the phases of the cardiac cycle, the conducting pathway and the meaning of ECG waves. These concepts connect the structure, electrical activity and pumping function of the heart.
+</div>
+</section>
+
+<footer>
+  <p><strong>G Nurse Research Hub Nigeria</strong></p>
+  <p>Educational summary prepared from the specified physiology textbooks.</p>
+</footer>
+
+</main>
+
+<script>
+function printArticle() {
+  window.print();
+}
+
+async function shareArticle() {
+  const shareData = {
+    title: document.title,
+    text: "Unit III: The Heart - G Nurse Research Hub Nigeria",
+    url: window.location.href
+  };
+
+  if (navigator.share) {
+    try {
+      await navigator.share(shareData);
+    } catch (error) {
+      // Sharing cancelled or unavailable.
+    }
+  } else if (navigator.clipboard) {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      alert("Article link copied. You can now share it.");
+    } catch (error) {
+      prompt("Copy this article link:", window.location.href);
+    }
+  } else {
+    prompt("Copy this article link:", window.location.href);
+  }
+}
+</script>
+
+</body>
+</html>
