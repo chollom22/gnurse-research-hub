@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A comprehensive, concise study publication covering Unit 1: The Nature of Nursing from Kozier & Erb's Fundamentals of Nursing, 10th Edition.">
+  <meta name="author" content="Chollom Godfrey Choji">
+  <title>Unit 1: The Nature of Nursing | G Nurse Research Hub Nigeria</title>
+  <style>
+    :root {
+      --teal: #087f8c;
+      --green: #07562f;
+      --ink: #243238;
+      --muted: #617078;
+      --paper: #ffffff;
+      --soft: #eef7f7;
+      --line: #d8e4e5;
+      --accent: #e8f3ed;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #f2f6f6;
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    .publication {
+      width: min(100% - 28px, 1000px);
+      margin: 28px auto;
+      background: var(--paper);
+      padding: clamp(18px, 4vw, 48px);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: 0 5px 22px rgba(20, 55, 60, .06);
+    }
+    .author-area {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 24px;
+    }
+    .author-photo {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--soft);
+      flex: 0 0 auto;
+    }
+    .author-details h2 { margin: 0 0 3px; font-size: 1.08rem; color: var(--green); }
+    .author-details p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .publication-label {
+      color: var(--teal);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin: 0 0 7px;
+    }
+    h1 {
+      color: var(--green);
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      margin: 0 0 10px;
+    }
+    .subtitle { color: var(--muted); margin: 0 0 20px; }
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 22px 0 28px;
+    }
+    .action-bar button {
+      border: 0;
+      border-radius: 7px;
+      padding: 11px 18px;
+      font-weight: 700;
+      font-size: .94rem;
+      cursor: pointer;
+      background: var(--teal);
+      color: white;
+    }
+    .action-bar button.secondary { background: var(--green); }
+    .action-bar button:hover { filter: brightness(.92); }
+    .contents {
+      background: var(--soft);
+      border-left: 4px solid var(--teal);
+      padding: 16px 20px;
+      margin: 24px 0 30px;
+      border-radius: 6px;
+    }
+    .contents h2 { margin: 0 0 8px; font-size: 1.1rem; }
+    .contents ol { margin: 0; padding-left: 22px; columns: 2; }
+    .contents a { color: var(--green); text-decoration: none; }
+    .contents a:hover { text-decoration: underline; }
+    h2.chapter-title {
+      color: var(--green);
+      font-size: 1.55rem;
+      line-height: 1.3;
+      margin: 42px 0 16px;
+      padding: 0 0 9px;
+      border-bottom: 2px solid var(--teal);
+    }
+    h3 { color: #12616a; margin: 25px 0 8px; font-size: 1.15rem; }
+    p { margin: 8px 0 13px; }
+    ul, ol { padding-left: 25px; }
+    li { margin: 4px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0 22px;
+      font-size: .94rem;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--soft); color: var(--green); }
+    tr { break-inside: avoid; }
+    .note {
+      background: var(--accent);
+      border-left: 4px solid var(--green);
+      padding: 12px 16px;
+      margin: 18px 0;
+    }
+    .unit-summary {
+      background: var(--soft);
+      border-radius: 8px;
+      padding: 18px;
+      margin-top: 30px;
+    }
+    .source-note {
+      color: var(--muted);
+      font-size: .9rem;
+      border-top: 1px solid var(--line);
+      padding-top: 16px;
+      margin-top: 35px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: .85rem;
+      margin: 24px auto;
+      max-width: 1000px;
+      padding: 0 16px;
+    }
+    @media (max-width: 620px) {
+      .publication { width: 100%; margin: 0; border-radius: 0; padding: 20px 16px; }
+      .contents ol { columns: 1; }
+      table { font-size: .86rem; }
+      th, td { padding: 8px; }
+      .author-photo { width: 72px; height: 72px; }
+    }
+    @media print {
+      body { background: white; font-size: 11pt; }
+      .publication { width: 100%; margin: 0; padding: 0; border: 0; box-shadow: none; }
+      .action-bar, .contents { display: none !important; }
+      a { color: inherit; text-decoration: none; }
+      h2.chapter-title { break-after: avoid; }
+      h3 { break-after: avoid; }
+      table { page-break-inside: auto; }
+      tr { page-break-inside: avoid; page-break-after: auto; }
+      .author-photo { print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+<main class="publication" id="publication">
+  <header>
+    <div class="author-area">
+      <img src="author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
+      <div class="author-details">
+        <h2>Chollom Godfrey Choji</h2>
+        <p>Author | G Nurse Research Hub Nigeria</p>
+      </div>
+    </div>
+
+    <p class="publication-label">G Nurse Research Hub Nigeria · Medical Education</p>
+    <h1>UNIT 1: THE NATURE OF NURSING</h1>
+    <p class="subtitle">A comprehensive, simplified summary of the five chapters in Unit 1 of <em>Kozier &amp; Erb’s Fundamentals of Nursing, 10th Edition</em>.</p>
+
+    <div class="action-bar">
+      <button type="button" onclick="printArticle(this)">Print Article</button>
+      <button type="button" class="secondary" onclick="shareCurrentArticle(this)">Share Article</button>
+    </div>
+  </header>
+
+  <nav class="contents" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#chapter1">Historical and Contemporary Nursing Practice</a></li>
+      <li><a href="#chapter2">Evidence-Based Practice and Research in Nursing</a></li>
+      <li><a href="#chapter3">Nursing Theories and Conceptual Frameworks</a></li>
+      <li><a href="#chapter4">Legal Aspects of Nursing</a></li>
+      <li><a href="#chapter5">Values, Ethics, and Advocacy</a></li>
+      <li><a href="#unit-review">Unit 1 Overall Review</a></li>
+    </ol>
+  </nav>
+
+  <article id="article-content">
+    <section id="chapter1">
+      <h2 class="chapter-title">CHAPTER 1: HISTORICAL AND CONTEMPORARY NURSING PRACTICE</h2>
+
+      <h3>1. Meaning and development of nursing</h3>
+      <p>Nursing has changed over time in response to the needs of society. Its history helps explain present nursing practice and future development.</p>
+      <table>
+        <thead><tr><th>Influence</th><th>Contribution to nursing</th></tr></thead>
+        <tbody>
+          <tr><td>Women’s roles</td><td>Caring for children, family members and sick people formed an early foundation of nursing.</td></tr>
+          <tr><td>Religion</td><td>Encouraged compassion, service, devotion and care for the sick.</td></tr>
+          <tr><td>War</td><td>Increased the need for nurses and encouraged improvements in hospital care and specialities.</td></tr>
+          <tr><td>Societal attitudes</td><td>Influenced the public image and status of nurses.</td></tr>
+          <tr><td>Nursing leaders</td><td>Improved nursing education, organisation and professional recognition.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>2. Important nursing leaders</h3>
+      <table>
+        <thead><tr><th>Leader</th><th>Major contribution</th></tr></thead>
+        <tbody>
+          <tr><td>Florence Nightingale</td><td>Improved sanitation and hospital conditions during the Crimean War; established the Nightingale Training School; used statistics to improve nursing care.</td></tr>
+          <tr><td>Clara Barton</td><td>Organised nursing services during the American Civil War and helped establish the American Red Cross.</td></tr>
+          <tr><td>Linda Richards</td><td>Recognised as America's first trained nurse; introduced nurses’ notes and uniforms; contributed to psychiatric and industrial nursing.</td></tr>
+          <tr><td>Dorothea Dix</td><td>Recruited and supervised female nurses during the American Civil War.</td></tr>
+          <tr><td>Harriet Tubman</td><td>Helped enslaved people escape and provided nursing care during the Civil War.</td></tr>
+          <tr><td>Sojourner Truth</td><td>Provided nursing care during the Civil War and worked for the rights of women and formerly enslaved people.</td></tr>
+          <tr><td>Mary Mahoney</td><td>Recognised as the first professionally trained African-American nurse.</td></tr>
+          <tr><td>Lillian Wald</td><td>Developed public health nursing and community nursing services.</td></tr>
+          <tr><td>Lavinia Dock</td><td>Contributed to nursing education, professional organisation and women's rights.</td></tr>
+          <tr><td>Mary Breckinridge</td><td>Developed frontier nursing services and improved maternal and child health care.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>3. Influence of war on nursing</h3>
+      <ul>
+        <li><strong>Crimean War:</strong> Florence Nightingale and other nurses improved sanitation, cleanliness and hospital care.</li>
+        <li><strong>American Civil War:</strong> Nurses cared for injured soldiers. Clara Barton, Dorothea Dix, Harriet Tubman and Sojourner Truth made important contributions.</li>
+        <li><strong>World War I:</strong> Nurses treated serious injuries, while developments occurred in surgery, anaesthesia, infection control, blood typing and prosthetics.</li>
+        <li><strong>World War II:</strong> The shortage of nurses led to the Cadet Nurse Corps. Practical nurses, aides and technicians also became important.</li>
+        <li><strong>Vietnam War:</strong> Many American military nurses volunteered to provide care to wounded soldiers.</li>
+      </ul>
+
+      <h3>4. Societal images of nursing</h3>
+      <ul>
+        <li><strong>Negative image:</strong> Nurses were sometimes portrayed as poorly educated, careless and unsuitable for professional work.</li>
+        <li><strong>Angel of mercy:</strong> Nurses were seen as compassionate, religious, dedicated and self-sacrificing.</li>
+        <li><strong>Doctor’s handmaiden:</strong> Nurses were viewed as assistants who followed doctors’ instructions.</li>
+        <li><strong>Heroine:</strong> Nurses were recognised for courage and service during wars and health crises.</li>
+        <li>Other portrayals included the nurse as a sex object, surrogate mother and tyrannical mother.</li>
+      </ul>
+      <p>Nursing organisations and public campaigns have worked to improve the professional image of nursing.</p>
+
+      <h3>5. Nursing education</h3>
+      <p>Nursing education developed from informal care and hospital-based training into organised educational programmes.</p>
+      <ul>
+        <li>Hospital diploma programmes.</li>
+        <li>Associate degree programmes.</li>
+        <li>Bachelor’s degree programmes.</li>
+        <li>Master’s degree programmes.</li>
+        <li>Doctoral programmes.</li>
+      </ul>
+      <p><strong>Continuing education (CE)</strong> is ongoing learning after initial nursing education. It helps nurses maintain knowledge and skills as science, technology and nursing practice change.</p>
+
+      <h3>6. Contemporary nursing practice</h3>
+      <table>
+        <thead><tr><th>Area</th><th>Main purpose</th><th>Examples</th></tr></thead>
+        <tbody>
+          <tr><td>Health promotion</td><td>Improve health and encourage healthy lifestyles.</td><td>Nutrition, physical fitness and accident prevention.</td></tr>
+          <tr><td>Illness prevention</td><td>Prevent disease and maintain health.</td><td>Immunisation, prenatal care and prevention of sexually transmitted infections.</td></tr>
+          <tr><td>Restoration of health</td><td>Help sick people recover and regain function.</td><td>Medication administration, assessment, treatment and rehabilitation.</td></tr>
+          <tr><td>Care of the dying</td><td>Provide comfort and support to dying clients and their families.</td><td>Palliative care and hospice care.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>7. Definitions and recipients of nursing</h3>
+      <p>Nursing involves caring for individuals, families, groups and communities, whether healthy or ill.</p>
+      <ul>
+        <li><strong>Client:</strong> An individual or group receiving health care.</li>
+        <li><strong>Patient:</strong> A person receiving medical or nursing care.</li>
+        <li><strong>Consumer:</strong> A person who uses health care services.</li>
+      </ul>
+
+      <h3>8. Scope and settings of nursing</h3>
+      <p>Nurses work in hospitals, clients’ homes, community health centres, ambulatory clinics, long-term care facilities, nursing practice centres and health maintenance organisations.</p>
+      <p><strong>Nurse Practice Acts</strong> are laws that regulate nursing practice and protect the public. <strong>Standards of Nursing Practice</strong> describe the responsibilities and expected professional behaviours of nurses. They provide criteria for evaluating nursing care and professional performance.</p>
+
+      <h3>9. Roles and functions of nurses</h3>
+      <table>
+        <thead><tr><th>Role</th><th>Main responsibility</th></tr></thead>
+        <tbody>
+          <tr><td>Caregiver</td><td>Provides physical and psychological care while maintaining the client’s dignity.</td></tr>
+          <tr><td>Communicator</td><td>Shares accurate information with clients, families and health professionals.</td></tr>
+          <tr><td>Teacher</td><td>Assesses learning needs, teaches and evaluates learning.</td></tr>
+          <tr><td>Client advocate</td><td>Protects clients’ rights and supports their choices.</td></tr>
+          <tr><td>Counselor</td><td>Helps clients cope with psychological and social problems.</td></tr>
+          <tr><td>Change agent</td><td>Helps individuals and health care systems make necessary changes.</td></tr>
+          <tr><td>Leader</td><td>Influences others to work towards common goals.</td></tr>
+          <tr><td>Manager</td><td>Organises, delegates, supervises and evaluates nursing care.</td></tr>
+          <tr><td>Case manager</td><td>Coordinates care and monitors outcomes while considering costs.</td></tr>
+          <tr><td>Research consumer</td><td>Understands and evaluates research for use in nursing care.</td></tr>
+        </tbody>
+      </table>
+      <p>These roles can occur together during the same nursing activity.</p>
+
+      <h3>10. Expanded career roles</h3>
+      <table>
+        <thead><tr><th>Career</th><th>Function</th></tr></thead>
+        <tbody>
+          <tr><td>Nurse practitioner</td><td>Provides advanced nursing care in a selected population or speciality.</td></tr>
+          <tr><td>Clinical nurse specialist</td><td>Provides expert care, consultation, education and research in a specialised area.</td></tr>
+          <tr><td>Nurse anesthetist</td><td>Provides anaesthesia-related care and assessment.</td></tr>
+          <tr><td>Nurse midwife</td><td>Provides pregnancy, childbirth and postnatal care.</td></tr>
+          <tr><td>Nurse researcher</td><td>Conducts research to improve nursing knowledge and care.</td></tr>
+          <tr><td>Nurse administrator</td><td>Manages nursing services, staffing, budgets and programmes.</td></tr>
+          <tr><td>Nurse educator</td><td>Teaches nursing students and practising nurses.</td></tr>
+          <tr><td>Nurse entrepreneur</td><td>Operates a health-related business.</td></tr>
+          <tr><td>Forensic nurse</td><td>Provides specialised care involving injury assessment, evidence collection and legal processes.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>11. Nursing as a profession</h3>
+      <p>A profession requires specialised knowledge, education, skills and responsibility.</p>
+      <p><strong>Major criteria of a profession:</strong></p>
+      <ol>
+        <li>Specialised education.</li><li>A distinct body of knowledge.</li><li>Service orientation.</li>
+        <li>Ongoing research.</li><li>A code of ethics.</li><li>Autonomy.</li><li>A professional organisation.</li>
+      </ol>
+      <ul>
+        <li><strong>Professionalism:</strong> The attitudes, behaviour, responsibility and commitment expected of a professional.</li>
+        <li><strong>Professionalization:</strong> The process of acquiring the characteristics of a profession.</li>
+      </ul>
+
+      <h3>12. Socialisation into nursing</h3>
+      <p>Socialisation is the process of learning the values, rules, skills and behaviours expected of a group. Socialisation into nursing helps nurses develop professional knowledge, skills, attitudes and identity.</p>
+      <table>
+        <thead><tr><th>Benner’s level</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td>Novice</td><td>Has little or no experience in the situation.</td></tr>
+          <tr><td>Advanced beginner</td><td>Has some experience and recognises recurring situations.</td></tr>
+          <tr><td>Competent</td><td>Can organise and manage care effectively.</td></tr>
+          <tr><td>Proficient</td><td>Understands situations as a whole and responds with experience-based judgement.</td></tr>
+          <tr><td>Expert</td><td>Has extensive experience and responds intuitively to complex situations.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>13. Factors influencing contemporary nursing</h3>
+      <ul>
+        <li>Health care reform.</li><li>Quality and safety in health care.</li><li>Consumer demands.</li>
+        <li>Changes in family structure.</li><li>Science and technology.</li><li>Health information systems.</li>
+        <li>Telehealth and telenursing.</li><li>Legislation.</li><li>Population and demographic changes.</li>
+        <li>Nursing shortage.</li><li>Collective bargaining.</li><li>Nursing associations.</li>
+      </ul>
+
+      <h3>14. Nursing organisations</h3>
+      <table>
+        <thead><tr><th>Organisation</th><th>Main purpose</th></tr></thead>
+        <tbody>
+          <tr><td>American Nurses Association (ANA)</td><td>Promotes high standards of nursing practice and professional development.</td></tr>
+          <tr><td>National League for Nursing (NLN)</td><td>Supports the development of nursing services and nursing education.</td></tr>
+          <tr><td>International Council of Nurses (ICN)</td><td>Represents nursing worldwide and influences health policy.</td></tr>
+          <tr><td>National Student Nurses Association (NSNA)</td><td>Represents and supports nursing students.</td></tr>
+          <tr><td>Sigma Theta Tau</td><td>International nursing honour society that promotes scholarship and professional achievement.</td></tr>
+        </tbody>
+      </table>
+      <p>Professional nursing organisations support education, research, professional growth and improvements in nursing practice.</p>
+    </section>
+
+    <section id="chapter2">
+      <h2 class="chapter-title">CHAPTER 2: EVIDENCE-BASED PRACTICE AND RESEARCH IN NURSING</h2>
+
+      <h3>1. Evidence-based practice (EBP)</h3>
+      <p>Evidence-based practice is the use of different sources of evidence to make clinical decisions, adapted to the individual client and the setting. It combines the best available research evidence, clinical experience and judgement, client values and preferences, and the conditions of the practice setting. Its purpose is to improve the quality and effectiveness of nursing care.</p>
+
+      <h3>2. Steps in changing practice using evidence</h3>
+      <ol>
+        <li>Assess the need for change.</li><li>Ask a clinical question.</li><li>Locate the best available evidence.</li>
+        <li>Analyse and evaluate the evidence.</li><li>Plan the practice change.</li><li>Implement the change.</li>
+        <li>Evaluate the results.</li><li>Integrate and maintain the change where appropriate.</li>
+      </ol>
+
+      <h3>3. Concerns about relying only on research</h3>
+      <ul>
+        <li>Research findings may not reflect every real-life clinical situation.</li>
+        <li>Research may not fully consider the meaning of an experience to a client.</li>
+        <li>It may limit creativity in practice.</li>
+        <li>Cost-effectiveness may not have been established.</li>
+      </ul>
+
+      <h3>4. Nursing research</h3>
+      <p>Nursing research is the systematic investigation of nursing problems to develop knowledge and improve nursing care. Its development included early research in North America in the 1900s, the introduction of research into nursing education, the development of nursing research journals and the establishment of the National Institute for Nursing Research.</p>
+
+      <h3>5. Approaches to nursing research</h3>
+      <table>
+        <thead><tr><th>Quantitative research</th><th>Qualitative research</th></tr></thead>
+        <tbody>
+          <tr><td>Uses numerical data.</td><td>Uses descriptions and words.</td></tr>
+          <tr><td>Measures variables and relationships.</td><td>Explores experiences, meanings and feelings.</td></tr>
+          <tr><td>Uses descriptive and analytical statistics.</td><td>Reports findings mainly in narrative form.</td></tr>
+          <tr><td>Suitable for measuring changes and outcomes.</td><td>Suitable for understanding human experiences.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>6. Research process</h3>
+      <ol>
+        <li>Identify a research problem.</li><li>State the purpose of the study.</li><li>Review relevant literature.</li>
+        <li>Develop a framework or research questions.</li><li>Select the research approach and design.</li>
+        <li>Select the sample.</li><li>Collect data.</li><li>Analyse data.</li><li>Interpret findings.</li><li>Report the results.</li>
+      </ol>
+
+      <h3>7. Literature review</h3>
+      <p>A literature review examines existing studies and publications related to a research problem.</p>
+      <ul>
+        <li>Identify suitable keywords.</li><li>Search relevant databases and publications.</li>
+        <li>Review reference lists of useful articles.</li><li>Keep records of sources.</li>
+        <li>Be organised and flexible.</li><li>Seek assistance when necessary.</li>
+      </ul>
+
+      <h3>8. Characteristics of a good research study</h3>
+      <ul>
+        <li>An important and researchable problem.</li><li>A clearly stated purpose.</li><li>Logical research questions.</li>
+        <li>Relevant and current literature.</li><li>An appropriate framework.</li>
+        <li>A suitable research design and sample.</li><li>Reliable data collection.</li>
+        <li>Proper ethical protection.</li><li>Appropriate data analysis.</li><li>Findings supported by the results.</li>
+      </ul>
+
+      <h3>9. Roles of nurses in research</h3>
+      <ul>
+        <li>Understand research terms and processes.</li><li>Use research findings carefully.</li>
+        <li>Identify problems that need investigation.</li><li>Participate in research activities.</li>
+        <li>Protect the rights of research participants.</li><li>Evaluate whether findings apply to their clients.</li>
+        <li>Help implement appropriate research findings.</li>
+      </ul>
+
+      <h3>10. Rights of research participants</h3>
+      <table>
+        <thead><tr><th>Right</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Right not to be harmed</td><td>Participants must be protected from unnecessary physical, psychological, social, legal or financial harm.</td></tr>
+          <tr><td>Right to full disclosure</td><td>Participants must receive honest and complete information about the study.</td></tr>
+          <tr><td>Right to self-determination</td><td>Participation must be voluntary, without coercion or pressure.</td></tr>
+          <tr><td>Right to privacy</td><td>Personal information must be protected.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>11. Informed consent in research</h3>
+      <p>Research consent should explain the invitation to participate, purpose and sponsor of the study, reason for selection, procedures and data collection, time commitment, possible risks, costs and benefits, privacy protection, voluntary participation, alternatives where relevant, the right to refuse or withdraw without punishment, and how to ask questions or report concerns.</p>
+      <p>The <strong>Institutional Review Board (IRB)</strong> reviews research involving human participants to help protect their rights and welfare.</p>
+    </section>
+
+    <section id="chapter3">
+      <h2 class="chapter-title">CHAPTER 3: NURSING THEORIES AND CONCEPTUAL FRAMEWORKS</h2>
+
+      <h3>1. Meaning of theory and related terms</h3>
+      <table>
+        <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Concept</td><td>An idea or mental image of something.</td></tr>
+          <tr><td>Conceptual framework</td><td>A group of related ideas or statements.</td></tr>
+          <tr><td>Theory</td><td>A system of ideas proposed to explain a phenomenon.</td></tr>
+          <tr><td>Paradigm</td><td>Shared assumptions and understandings about reality and the world.</td></tr>
+          <tr><td>Philosophy</td><td>A system of beliefs or principles.</td></tr>
+          <tr><td>Metaparadigm</td><td>The broad concepts that define a discipline.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>2. The nursing metaparadigm</h3>
+      <table>
+        <thead><tr><th>Concept</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Person</td><td>The individual, family, group or community receiving care.</td></tr>
+          <tr><td>Environment</td><td>Internal and external conditions affecting the person.</td></tr>
+          <tr><td>Health</td><td>The person's state of health and well-being.</td></tr>
+          <tr><td>Nursing</td><td>The actions and responsibilities involved in providing nursing care.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>3. Importance of nursing theories</h3>
+      <ul>
+        <li><strong>Education:</strong> Organise nursing knowledge and guide learning.</li>
+        <li><strong>Research:</strong> Provide frameworks for investigating nursing problems.</li>
+        <li><strong>Clinical practice:</strong> Guide nursing care and decision-making.</li>
+      </ul>
+
+      <h3>4. Selected nursing theories</h3>
+      <table>
+        <thead><tr><th>Theorist</th><th>Theory or model</th><th>Main idea</th></tr></thead>
+        <tbody>
+          <tr><td>Florence Nightingale</td><td>Environmental Theory</td><td>A clean, suitable environment supports recovery.</td></tr>
+          <tr><td>Hildegard Peplau</td><td>Interpersonal Relations Model</td><td>Nursing care develops through a therapeutic nurse–client relationship.</td></tr>
+          <tr><td>Virginia Henderson</td><td>Definition of Nursing</td><td>Nurses assist individuals to meet 14 basic needs and achieve independence.</td></tr>
+          <tr><td>Martha Rogers</td><td>Science of Unitary Human Beings</td><td>The person is a whole being continuously interacting with the environment.</td></tr>
+          <tr><td>Dorothea Orem</td><td>General Theory of Nursing</td><td>Nursing is needed when people cannot meet their self-care needs.</td></tr>
+          <tr><td>Imogene King</td><td>Goal Attainment Theory</td><td>Nurses and clients interact and agree on goals to achieve desired outcomes.</td></tr>
+          <tr><td>Betty Neuman</td><td>Systems Model</td><td>Nursing helps people respond to stressors and maintain system stability.</td></tr>
+          <tr><td>Sister Callista Roy</td><td>Adaptation Model</td><td>Nursing helps individuals adapt to changes in their environment.</td></tr>
+          <tr><td>Madeleine Leininger</td><td>Cultural Care Diversity and Universality Theory</td><td>Nursing care should respect cultural values and differences.</td></tr>
+          <tr><td>Jean Watson</td><td>Human Caring Theory</td><td>Caring is central to nursing practice.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>5. Important features of selected theories</h3>
+      <p><strong>Nightingale’s Environmental Theory:</strong> Five important environmental factors are fresh air, pure water, efficient drainage, cleanliness and light, especially sunlight. She also stressed warmth, quietness and proper attention to diet.</p>
+
+      <p><strong>Peplau’s Interpersonal Relations Model:</strong> The nurse–client relationship has four phases.</p>
+      <table>
+        <thead><tr><th>Phase</th><th>Main activity</th></tr></thead>
+        <tbody>
+          <tr><td>Orientation</td><td>The client seeks help and identifies the problem with the nurse.</td></tr>
+          <tr><td>Identification</td><td>The client begins to relate to the nurse and recognise available help.</td></tr>
+          <tr><td>Exploitation</td><td>The client makes use of available nursing services.</td></tr>
+          <tr><td>Resolution</td><td>The client's earlier needs are resolved and new goals are developed.</td></tr>
+        </tbody>
+      </table>
+      <p>Peplau identified nursing roles such as stranger, teacher, resource person, surrogate, leader and counselor.</p>
+
+      <p><strong>Henderson’s Definition of Nursing:</strong> The nurse helps sick or healthy people gain independence in meeting 14 fundamental needs:</p>
+      <ol>
+        <li>Breathe normally.</li><li>Eat and drink adequately.</li><li>Eliminate body wastes.</li>
+        <li>Move and maintain a desirable position.</li><li>Sleep and rest.</li><li>Select suitable clothing.</li>
+        <li>Maintain normal body temperature.</li><li>Keep the body clean and well groomed.</li>
+        <li>Avoid dangers and prevent injury to others.</li><li>Communicate emotions, needs, fears and opinions.</li>
+        <li>Worship according to one's faith.</li><li>Work and achieve a sense of accomplishment.</li>
+        <li>Participate in recreation.</li><li>Learn, discover and satisfy curiosity for normal development and health.</li>
+      </ol>
+
+      <p><strong>Orem’s General Theory of Nursing:</strong> Orem's theory has three related concepts: self-care, self-care deficit and nursing systems.</p>
+      <table>
+        <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Self-care</td><td>Activities performed independently to maintain well-being.</td></tr>
+          <tr><td>Self-care agency</td><td>The ability to perform self-care.</td></tr>
+          <tr><td>Self-care requisites</td><td>The needs or actions required for self-care.</td></tr>
+          <tr><td>Therapeutic self-care demand</td><td>All self-care activities required to meet a person's needs.</td></tr>
+          <tr><td>Self-care deficit</td><td>Occurs when a person cannot meet self-care demands independently.</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Three types of self-care requisites:</strong></p>
+      <ol>
+        <li><strong>Universal:</strong> Basic needs common to all people, such as air, water, food, rest and prevention of hazards.</li>
+        <li><strong>Developmental:</strong> Needs related to growth, maturation or life changes.</li>
+        <li><strong>Health-deviation:</strong> Needs arising from illness, injury or treatment.</li>
+      </ol>
+      <p>Orem's five methods of helping are acting for the person, guiding, teaching, supporting and providing an environment that promotes ability.</p>
+      <table>
+        <thead><tr><th>Nursing system</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Wholly compensatory</td><td>The nurse provides care when the client cannot perform self-care.</td></tr>
+          <tr><td>Partly compensatory</td><td>The nurse and client share self-care activities.</td></tr>
+          <tr><td>Supportive-educative</td><td>The client can perform self-care but needs teaching or support.</td></tr>
+        </tbody>
+      </table>
+
+      <p><strong>King’s Goal Attainment Theory:</strong> Nursing involves interaction between the nurse and client. They communicate, set goals together, agree on actions and work towards desired outcomes. Her framework includes personal systems (individuals), interpersonal systems (groups and relationships) and social systems (organisations and society).</p>
+
+      <p><strong>Neuman’s Systems Model:</strong> Neuman views the client as an open system affected by stressors.</p>
+      <table>
+        <thead><tr><th>Stressor</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Intrapersonal</td><td>Occurs within the individual.</td></tr>
+          <tr><td>Interpersonal</td><td>Occurs between individuals.</td></tr>
+          <tr><td>Extrapersonal</td><td>Occurs outside the individual.</td></tr>
+        </tbody>
+      </table>
+      <p>The model describes lines of defence and resistance that help protect the client. Nursing interventions occur at three prevention levels:</p>
+      <ul>
+        <li><strong>Primary prevention:</strong> Protects the normal line of defence and strengthens the flexible line of defence.</li>
+        <li><strong>Secondary prevention:</strong> Reduces reactions to stressors and strengthens resistance.</li>
+        <li><strong>Tertiary prevention:</strong> Supports readaptation and stability after treatment.</li>
+      </ul>
+      <p><strong>Roy’s Adaptation Model:</strong> Focuses on how people adapt to changes in themselves and their environment.</p>
+      <p><strong>Leininger’s Cultural Care Theory:</strong> Considers care the essence of nursing and stresses the importance of understanding cultural differences in providing appropriate care.</p>
+      <p><strong>Watson’s Human Caring Theory:</strong> Places human caring at the centre of nursing and emphasises the caring relationship between nurse and client.</p>
+    </section>
+
+    <section id="chapter4">
+      <h2 class="chapter-title">CHAPTER 4: LEGAL ASPECTS OF NURSING</h2>
+
+      <h3>1. Meaning and importance of law in nursing</h3>
+      <p>Law establishes rules that regulate behaviour and protect individuals and society. In nursing, legal knowledge helps nurses protect clients' rights, understand professional responsibilities, practise within their legal scope, avoid negligent or unlawful actions and provide safe care.</p>
+
+      <h3>2. Sources of law</h3>
+      <table>
+        <thead><tr><th>Source</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Constitutional law</td><td>Law based on the constitution.</td></tr>
+          <tr><td>Statutory law</td><td>Law enacted by legislative bodies.</td></tr>
+          <tr><td>Administrative law</td><td>Rules and regulations made by authorised government agencies.</td></tr>
+          <tr><td>Common law</td><td>Law developed through court decisions and legal precedents.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>3. Types of law</h3>
+      <table>
+        <thead><tr><th>Type</th><th>Main purpose</th></tr></thead>
+        <tbody>
+          <tr><td>Criminal law</td><td>Deals with offences against society or the state.</td></tr>
+          <tr><td>Civil law</td><td>Deals with disputes between individuals or organisations.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>4. Torts</h3>
+      <p>A tort is a civil wrong that causes harm or injury to another person.</p>
+      <table>
+        <thead><tr><th>Tort</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Negligence</td><td>Failure to act with reasonable care, resulting in harm.</td></tr>
+          <tr><td>Malpractice</td><td>Professional negligence by a person providing professional services.</td></tr>
+          <tr><td>Assault</td><td>Threat or attempt to cause unwanted contact that creates fear.</td></tr>
+          <tr><td>Battery</td><td>Unauthorised physical contact or treatment.</td></tr>
+          <tr><td>False imprisonment</td><td>Unlawfully restricting a person's freedom of movement.</td></tr>
+          <tr><td>Invasion of privacy</td><td>Improper interference with a person's privacy.</td></tr>
+          <tr><td>Defamation</td><td>Making a false statement that damages another person's reputation.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>5. Negligence and malpractice</h3>
+      <p>Four elements are considered when establishing negligence or malpractice:</p>
+      <ol>
+        <li><strong>Duty:</strong> The nurse had a responsibility to provide care.</li>
+        <li><strong>Breach of duty:</strong> The nurse failed to meet the required standard.</li>
+        <li><strong>Causation:</strong> The failure was connected to the harm.</li>
+        <li><strong>Injury:</strong> The client suffered actual harm or damage.</li>
+      </ol>
+
+      <h3>6. Legal protections and responsibilities in nursing practice</h3>
+      <ul>
+        <li><strong>Good Samaritan laws:</strong> Provide legal protection in certain circumstances when people voluntarily assist during emergencies.</li>
+        <li><strong>Professional liability insurance:</strong> Provides financial protection against certain professional liability claims.</li>
+        <li><strong>Medical orders:</strong> Nurses must question unclear, unsafe or inappropriate orders rather than blindly follow them.</li>
+        <li><strong>Competent nursing care:</strong> Nurses must possess and maintain the knowledge and skills required for their duties.</li>
+        <li><strong>Documentation:</strong> Accurate records provide evidence of the care given and the client's response.</li>
+        <li><strong>Incident reports:</strong> Document unusual events, accidents or incidents according to institutional policy. They do not replace documentation of client care in the clinical record.</li>
+      </ul>
+
+      <h3>7. Informed consent</h3>
+      <p>Informed consent means that a client receives sufficient information and voluntarily agrees to a treatment or procedure.</p>
+      <p>Information should include the diagnosis or condition, purpose of treatment, what the client should expect, expected benefits, possible risks and available alternatives, including no treatment.</p>
+      <p><strong>Three essential elements:</strong></p>
+      <ol>
+        <li>Consent must be voluntary.</li>
+        <li>The client must have the capacity and competence to understand.</li>
+        <li>The client must receive enough information to make the decision.</li>
+      </ol>
+      <table>
+        <thead><tr><th>Type</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Express consent</td><td>Clearly given verbally or in writing.</td></tr>
+          <tr><td>Implied consent</td><td>Shown through the client's actions or behaviour.</td></tr>
+        </tbody>
+      </table>
+      <p><strong>The nurse’s responsibility:</strong></p>
+      <ul>
+        <li>Witness the client's signature when required.</li>
+        <li>Confirm that consent is voluntary.</li>
+        <li>Confirm that the signature is authentic.</li>
+        <li>Assess whether the client appears competent.</li>
+        <li>Check the client's understanding.</li>
+        <li>Refer unanswered questions or misunderstandings to the person performing the procedure.</li>
+        <li>Document relevant discussions and actions.</li>
+      </ul>
+      <p>The person performing the procedure is responsible for explaining it and obtaining informed consent. The client has the right to refuse or withdraw consent.</p>
+
+      <h3>8. Exceptions to consent</h3>
+      <p>The chapter identifies people who may be unable to provide consent themselves:</p>
+      <ul>
+        <li>Minors, in situations where parental or guardian consent is required.</li>
+        <li>Unconscious or seriously injured individuals who cannot communicate consent.</li>
+        <li>Individuals legally judged incompetent.</li>
+      </ul>
+      <p>In certain emergencies, necessary treatment may proceed under implied consent when consent cannot be obtained.</p>
+
+      <h3>9. Delegation</h3>
+      <p>Delegation is the process by which a nurse directs another person to perform nursing tasks or activities. Before delegating, the nurse must understand their own scope of practice, the abilities and permitted duties of the person receiving the task, the nurse practice act, and institutional policies and procedures. The nurse remains responsible for appropriate delegation, supervision and evaluation.</p>
+
+      <h3>10. Legal responsibilities of nursing students</h3>
+      <p>Nursing students are accountable for their own actions during clinical practice and may be held to the same standard of skill and competence as registered nurses when performing nursing duties.</p>
+      <ul>
+        <li>Perform only duties for which they are prepared.</li>
+        <li>Ask for help when uncertain or inadequately prepared.</li>
+        <li>Follow institutional policies.</li>
+        <li>Follow the nursing school's rules.</li>
+        <li>Work within assigned responsibilities.</li>
+        <li>Accept appropriate supervision.</li>
+      </ul>
+    </section>
+
+    <section id="chapter5">
+      <h2 class="chapter-title">CHAPTER 5: VALUES, ETHICS, AND ADVOCACY</h2>
+
+      <h3>1. Values</h3>
+      <p>Values are lasting beliefs that give meaning and direction to life and guide behaviour. <strong>Values clarification</strong> is the process of identifying, examining and developing personal values. Values influence how people make decisions and respond to situations.</p>
+
+      <h3>2. Values transmission</h3>
+      <p>Values are learned and developed through interactions with family, society, culture, education and life experiences.</p>
+
+      <h3>3. Ethics and morality</h3>
+      <table>
+        <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Ethics</td><td>Principles used to determine right and wrong behaviour.</td></tr>
+          <tr><td>Morality</td><td>Personal standards of right and wrong in conduct, character and attitude.</td></tr>
+          <tr><td>Nursing ethics</td><td>Ethical problems and decisions that arise in nursing practice.</td></tr>
+          <tr><td>Moral issue</td><td>A situation that raises questions about right and wrong and important social values.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>4. Moral development</h3>
+      <p>Moral development is the process through which people develop their understanding of right and wrong and learn to make moral decisions.</p>
+
+      <h3>5. Moral frameworks</h3>
+      <table>
+        <thead><tr><th>Framework</th><th>Main focus</th></tr></thead>
+        <tbody>
+          <tr><td>Consequence-based (teleological)</td><td>Judges an action by its results or consequences.</td></tr>
+          <tr><td>Principles-based (deontological)</td><td>Focuses on duties, rules and moral principles.</td></tr>
+          <tr><td>Relationships-based (caring-based)</td><td>Focuses on relationships, caring and responsibilities towards others.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>6. Moral principles in nursing</h3>
+      <table>
+        <thead><tr><th>Principle</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Autonomy</td><td>Respecting the client's right to make decisions.</td></tr>
+          <tr><td>Nonmaleficence</td><td>Avoiding harm.</td></tr>
+          <tr><td>Beneficence</td><td>Doing good and promoting the client's welfare.</td></tr>
+          <tr><td>Justice</td><td>Treating people fairly.</td></tr>
+          <tr><td>Fidelity</td><td>Keeping promises and fulfilling commitments.</td></tr>
+          <tr><td>Veracity</td><td>Telling the truth.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>7. Nursing codes of ethics</h3>
+      <p>A code of ethics is a formal statement of a profession's values and ideals. It guides professional behaviour and informs the public about the profession's commitments. Nurses are expected to maintain integrity, respect human dignity and act according to professional ethical standards.</p>
+
+      <h3>8. Causes of ethical problems in nursing</h3>
+      <ul>
+        <li>Changes in society.</li><li>Advances in technology.</li><li>Conflicts within nursing.</li>
+        <li>Conflicting responsibilities to clients, families, employers, health care providers and colleagues.</li>
+        <li>Disagreements about treatment and client choices.</li><li>Limited health care resources.</li>
+      </ul>
+
+      <h3>9. Ethical decision-making</h3>
+      <p>Ethical decision-making involves examining a problem, considering the values and rights involved, and selecting an appropriate action. The goal is to reach an agreement that protects the client's best interests. This may require discussion and compromise.</p>
+      <p>Nurses can improve ethical practice by clarifying their own values, understanding the values of others, knowing nursing codes of ethics, and participating in ethics committees and ethics rounds.</p>
+
+      <h3>10. Specific ethical issues</h3>
+      <p>The chapter discusses ethical questions involving:</p>
+      <ul>
+        <li>Acquired immunodeficiency syndrome (AIDS).</li><li>Abortion.</li>
+        <li>Organ and tissue transplantation.</li><li>End-of-life decisions.</li>
+        <li>Withholding or withdrawing food and fluids.</li><li>Allocation of scarce health resources.</li>
+        <li>Management of personal health information.</li>
+      </ul>
+      <p><strong>Important considerations:</strong></p>
+      <ul>
+        <li>A competent client’s informed choices should be respected.</li>
+        <li>Decisions about life-sustaining treatment require careful communication and consideration of the client's wishes.</li>
+        <li>Food and fluids may raise ethical questions when provided through medical means to dying or unconscious clients.</li>
+        <li>Limited resources create questions about fair distribution of health care.</li>
+        <li>Client information must be kept private and confidential.</li>
+      </ul>
+
+      <h3>11. Privacy and confidentiality</h3>
+      <p>Nurses must protect clients' personal and health information. The chapter discusses the Health Insurance Portability and Accountability Act (HIPAA), which establishes standards for protecting health information and controlling appropriate disclosure.</p>
+      <p>Nurses should share information only when appropriate for care, protect confidential records, follow security policies and prevent unauthorised access to client information.</p>
+
+      <h3>12. Client advocacy</h3>
+      <p>Advocacy means taking action on behalf of another person or organisation to protect rights and bring about change. The main goal of client advocacy is to protect the client's rights and support informed decision-making.</p>
+      <p><strong>Values basic to client advocacy:</strong></p>
+      <ul>
+        <li>Clients are individuals with dignity and the right to make choices.</li>
+        <li>The nurse–client relationship should be based on respect, trust and collaboration.</li>
+        <li>Clients should have access to health services that meet their needs.</li>
+      </ul>
+
+      <h3>13. Functions of the nurse advocate</h3>
+      <table>
+        <thead><tr><th>Function</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Inform</td><td>Give clients information about their rights and available choices.</td></tr>
+          <tr><td>Support</td><td>Help clients make and express their own decisions.</td></tr>
+          <tr><td>Mediate</td><td>Intervene or communicate on behalf of clients when necessary.</td></tr>
+        </tbody>
+      </table>
+      <p>The nurse should respect the client's decisions, even when the nurse personally disagrees.</p>
+
+      <h3>14. Advocacy in home care</h3>
+      <p>In home care, nurses must respect the client's values and decisions while recognising that family practices, available services and financial limitations may affect care. The nurse should not automatically label a client as noncompliant simply because the client makes choices different from the nurse's preferences.</p>
+
+      <h3>15. Professional and public advocacy</h3>
+      <p>Nurses also advocate for improvements in the nursing profession and the health care system. This may involve working with community organisations, communicating health needs to decision-makers, negotiating with health care providers and administrators, supporting policies that improve public health and nursing practice, and taking part in appropriate political action.</p>
+    </section>
+
+    <section id="unit-review" class="unit-summary">
+      <h2 class="chapter-title">UNIT 1: OVERALL REVIEW</h2>
+      <p>The five chapters connect to form the foundation of professional nursing:</p>
+      <table>
+        <thead><tr><th>Chapter</th><th>Main focus</th><th>What a nurse must understand</th></tr></thead>
+        <tbody>
+          <tr><td>1. Historical and Contemporary Nursing Practice</td><td>Development and practice of nursing</td><td>Nursing history, education, professional roles and responsibilities.</td></tr>
+          <tr><td>2. Evidence-Based Practice and Research</td><td>Scientific basis of nursing care</td><td>How to find, assess and apply research evidence while protecting research participants.</td></tr>
+          <tr><td>3. Nursing Theories and Conceptual Frameworks</td><td>Foundation of nursing knowledge</td><td>How theories explain nursing and guide education, research and clinical practice.</td></tr>
+          <tr><td>4. Legal Aspects of Nursing</td><td>Legal responsibilities</td><td>How to practise safely, protect clients' rights and remain within legal responsibilities.</td></tr>
+          <tr><td>5. Values, Ethics, and Advocacy</td><td>Moral and professional conduct</td><td>How to make ethical decisions, respect clients and protect their interests.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Important points to remember</h3>
+      <ol>
+        <li>Nursing developed from traditional caring into an organised profession.</li>
+        <li>Nursing practice involves health promotion, illness prevention, restoration of health and care of the dying.</li>
+        <li>Nurses perform different roles depending on the needs of clients.</li>
+        <li>Evidence-based practice combines research evidence, clinical judgement and client preferences.</li>
+        <li>Nursing theories provide direction for nursing practice, education and research.</li>
+        <li>The four nursing metaparadigm concepts are person, environment, health and nursing.</li>
+        <li>Nurses are legally and professionally accountable for their actions.</li>
+        <li>Informed consent must be voluntary and based on adequate information.</li>
+        <li>Ethical nursing practice requires respect for autonomy, nonmaleficence, beneficence, justice, fidelity and veracity.</li>
+        <li>Advocacy means informing, supporting and protecting clients' rights and choices.</li>
+      </ol>
+      <div class="note"><strong>Study conclusion:</strong> Unit 1 establishes that nursing is a profession built on knowledge, research, theories, legal responsibility, ethical conduct and commitment to client care.</div>
+    </section>
+  </article>
+
+  <p class="source-note"><strong>Source:</strong> Kozier &amp; Erb’s <em>Fundamentals of Nursing</em>, 10th Edition, Unit 1, Chapters 1–5. This publication is a study summary based on the specified textbook unit.</p>
+</main>
+
+<footer>G Nurse Research Hub Nigeria · Medical Education</footer>
+
+<script>
+  function printArticle(button) {
+    window.print();
+  }
+
+  async function shareCurrentArticle(button) {
+    const shareData = {
+      title: document.title,
+      text: "Read Unit 1: The Nature of Nursing — a five-chapter study summary from G Nurse Research Hub Nigeria.",
+      url: window.location.href
+    };
+
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+      } else if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(shareData.url);
+        const original = button.textContent;
+        button.textContent = "Link Copied";
+        setTimeout(() => button.textContent = original, 1800);
+      } else {
+        window.prompt("Copy this publication link:", shareData.url);
+      }
+    } catch (error) {
+      if (error.name !== "AbortError") {
+        window.prompt("Copy this publication link:", shareData.url);
+      }
+    }
+  }
+</script>
+</body>
+</html>
