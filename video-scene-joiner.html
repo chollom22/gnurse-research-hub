@@ -398,33 +398,38 @@ ffmpeg.on("progress", ({ progress: value }) => {
     }
 });
 
+
 async function loadEngine() {
 
     if (engineLoaded) return;
 
-    status("Loading video processing engine...");
+    status("Loading FFmpeg from G Nurse server...");
 
     const base =
         "https://unpkg.com/@ffmpeg/core@0.12.6/dist/umd";
 
+    const localWorker =
+        "https://gnurseresearchhub.name.ng/ffmpeg/worker.js";
+
     await ffmpeg.load({
-    coreURL: await toBlobURL(
-        base + "/ffmpeg-core.js",
-        "text/javascript"
-    ),
 
-    wasmURL: await toBlobURL(
-        base + "/ffmpeg-core.wasm",
-        "application/wasm"
-    ),
+        coreURL: await toBlobURL(
+            base + "/ffmpeg-core.js",
+            "text/javascript"
+        ),
 
-    classWorkerURL:
-        window.location.origin + "/ffmpeg/worker.js"
-});
+        wasmURL: await toBlobURL(
+            base + "/ffmpeg-core.wasm",
+            "application/wasm"
+        ),
+
+        classWorkerURL: localWorker
+
+    });
 
     engineLoaded = true;
-
 }
+    
 
 async function joinVideos() {
 
