@@ -401,7 +401,10 @@ footer a {
     <p id="progressText"></p>
 
     <h3>Examiner's Checklist</h3>
-    <p>Tick each action performed correctly.</p>
+    <p>
+Award 0, 1 or 2 marks for each action based on the
+candidate's performance.
+    </p>
 
     <div id="checklist"></div>
 
@@ -674,65 +677,103 @@ function renderChecklist() {
     const checklist = document.getElementById("checklist");
 
     checklist.innerHTML = selectedStation.items.map((item, index) => `
-        <label class="check-item">
-            <input type="checkbox" class="scoreCheck"
-                data-index="${index}"
-                onchange="updateProgress()">
+        <div class="check-item">
+            <div style="flex:1;">
+                <strong>${index + 1}. ${escapeHTML(item[0])}</strong>
 
-            <span>
-                ${item[0]}
-                ${item[1] ? '<span class="critical">CRITICAL SAFETY ITEM</span>' : ''}
-            </span>
-        </label>
+                ${item[1]
+                    ? '<span class="critical">CRITICAL SAFETY ITEM</span>'
+                    : ''}
+                
+                <select class="scoreSelect"
+                    data-index="${index}"
+                    onchange="updateProgress()"
+                    style="margin-top:8px;">
+
+                    <option value="0">0 - Not performed / Incorrect</option>
+                    <option value="1">1 - Partially correct / Prompted</option>
+                    <option value="2">2 - Correct and independent</option>
+                </select>
+            </div>
+        </div>
     `).join("");
 
     updateProgress();
-}
+    }
+    
+
 
 function updateProgress() {
-    const checks = document.querySelectorAll(".scoreCheck");
-    const completed = [...checks].filter(check => check.checked).length;
-    const total = checks.length;
+    const selects = [
+        ...document.querySelectorAll(".scoreSelect")
+    ];
 
-    const percentage = total ? (completed / total) * 100 : 0;
+    const total = selects.length;
+    const marks = selects.reduce(
+        (sum, select) => sum + Number(select.value),
+        0
+    );
+
+    const maximum = total * 2;
+
+    const percentage = maximum
+        ? Math.round((marks / maximum) * 100)
+        : 0;
 
     document.getElementById("progressBar").style.width =
         percentage + "%";
 
     document.getElementById("progressText").textContent =
-        completed + " of " + total + " actions completed.";
-}
+        marks + " / " + maximum + " marks awarded (" +
+        percentage + "%).";
+    }
+
 
 function submitStation() {
     if (assessmentSubmitted) return;
 
-assessmentSubmitted = true;
-stopOsceTimer();
-    const checks = [...document.querySelectorAll(".scoreCheck")];
+    assessmentSubmitted = true;
+    stopOsceTimer();
 
-    const total = checks.length;
-    const completed = checks.filter(check => check.checked).length;
+    const selects = [
+        ...document.querySelectorAll(".scoreSelect")
+    ];
+
+    const total = selects.length;
+    const maximum = total * 2;
+
+    let marks = 0;
+
+    selects.forEach(select => {
+        marks += Number(select.value);
+    });
 
     const criticalIndexes = selectedStation.items
         .map((item, index) => item[1] ? index : -1)
         .filter(index => index !== -1);
 
     const missedCritical = criticalIndexes.filter(index =>
-        !checks[index].checked
+        Number(selects[index].value) === 0
     );
 
-    const percentage = Math.round((completed / total) * 100);
+    const percentage = maximum
+        ? Math.round((marks / maximum) * 100)
+        : 0;
 
-    // Educational practice threshold, not a universal OSCE standard.
-    const passed = percentage >= 50 && missedCritical.length === 0;
+    // Educational practice pass threshold.
+    const passed =
+        percentage >= 50 && missedCritical.length === 0;
 
-    const comment = document.getElementById("examinerComment").value.trim();
+    const comment = document
+        .getElementById("examinerComment")
+        .value.trim();
 
     const result = {
         candidate,
         station: selectedStation.title,
         date: new Date().toLocaleString(),
-        completed,
+        marks,
+        maximum,
         total,
         percentage,
         passed,
@@ -743,49 +784,63 @@ stopOsceTimer();
     saveResult(result);
     displayResult(result);
 }
+    
 
 function displayResult(result) {
     hideAll();
 
-    document.getElementById("resultPanel").classList.remove("hidden");
-
-    const missed = result.missedCritical > 0;
+    document.getElementById("resultPanel")
+        .classList.remove("hidden");
 
     document.getElementById("resultContent").innerHTML = `
-        <p><strong>Candidate:</strong> ${escapeHTML(result.candidate)}</p>
-        <p><strong>Station:</strong> ${escapeHTML(result.station)}</p>
-        <p><strong>Date:</strong> ${escapeHTML(result.date)}</p>
+        <p><strong>Candidate:</strong>
+        ${escapeHTML(result.candidate)}</p>
+
+        <p><strong>Station:</strong>
+        ${escapeHTML(result.station)}</p>
+
+        <p><strong>Date:</strong>
+        ${escapeHTML(result.date)}</p>
 
         <div class="score-box">
-            <div class="score-number">${result.percentage}%</div>
-            <p>${result.completed} out of ${result.total} checklist actions completed</p>
-            <h3>${result.passed ? "PRACTICE PASS" : "FURTHER PRACTICE REQUIRED"}</h3>
+            <div class="score-number">
+                ${result.percentage}%
+            </div>
+
+            <h3>${result.marks} / ${result.maximum} Marks</h3>
+
+            <p>
+                ${result.passed
+                    ? "PRACTICE PASS"
+                    : "FURTHER PRACTICE REQUIRED"}
+            </p>
         </div>
 
         <div class="feedback ${result.passed ? "good" : "bad"}">
             ${result.passed
-                ? "You met the practice threshold and completed all designated critical safety actions."
-                : "Review the missed checklist actions. A missed critical safety action prevents a practice pass, regardless of the numerical score."}
+                ? "The candidate achieved the practice pass threshold and did not miss any designated critical safety action."
+                : "The candidate did not meet all practice pass requirements. Review the missed actions and critical safety failures."}
         </div>
 
-        <p><strong>Missed critical safety actions:</strong> ${result.missedCritical}</p>
+        <p><strong>Critical safety failures:</strong>
+        ${result.missedCritical}</p>
 
-        <p><strong>Comments:</strong> ${escapeHTML(result.comment || "No comments entered.")}</p>
+        <p><strong>Examiner comments:</strong>
+        ${escapeHTML(result.comment || "No comments entered.")}</p>
 
-        <p><strong>Assessment note:</strong> The 50% threshold is a configurable educational practice rule. It is not a universal institutional OSCE pass standard.</p>
+        <p><strong>Marking scale:</strong>
+        0 = Not performed/incorrect;
+        1 = Partially correct/prompted;
+        2 = Correct and independent.</p>
+
+        <p><strong>Assessment note:</strong>
+        This is an educational practice scoring system.
+        Actual institutional OSCE standards may differ.</p>
     `;
 
-    
-) {
-    return String(value).replace(/[&<>"']/g, char => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
-    })[char]);
+    window.scrollTo(0, 0);
 }
-
+    
 function saveResult(result) {
     let history = JSON.parse(
         localStorage.getItem("gnurse_osce_history") || "[]"
