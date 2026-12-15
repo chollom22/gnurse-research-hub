@@ -706,6 +706,191 @@ function hideAll() {
 document.getElementById("scenarioDetail")
     .classList.add("hidden");
 }
+    
+function renderScenarios() {
+
+    const grid = document.getElementById("scenarioGrid");
+
+    const scenarios = window.GNURSE_OSCE_SCENARIOS || [];
+
+    if (!scenarios.length) {
+        grid.innerHTML = "<p>No clinical scenarios available.</p>";
+        return;
+    }
+
+    grid.innerHTML = scenarios.map((scenario, index) => `
+        <article class="station-card">
+
+            <h3>${escapeHTML(scenario.title)}</h3>
+
+            <p><strong>Category:</strong>
+                ${escapeHTML(scenario.category)}</p>
+
+            <p><strong>Difficulty:</strong>
+                ${escapeHTML(scenario.difficulty)}</p>
+
+            <p><strong>Duration:</strong>
+                ${escapeHTML(String(scenario.time))}</p>
+
+            <button type="button"
+                    class="primary-btn"
+                    onclick="openScenario(${index})">
+                Open Scenario
+            </button>
+
+        </article>
+    `).join("");
+}
+
+
+function showScenarioSelection() {
+
+    hideAll();
+
+    document.getElementById("scenarioSelection")
+        .classList.remove("hidden");
+
+    renderScenarios();
+
+    window.scrollTo(0, 0);
+}
+
+
+function backToScenarios() {
+
+    hideAll();
+
+    document.getElementById("scenarioSelection")
+        .classList.remove("hidden");
+
+    window.scrollTo(0, 0);
+}
+
+
+function openScenario(index) {
+
+    const scenarios = window.GNURSE_OSCE_SCENARIOS || [];
+    const scenario = scenarios[index];
+
+    if (!scenario) return;
+
+    hideAll();
+
+    document.getElementById("scenarioDetail")
+        .classList.remove("hidden");
+
+    const observations = Object.entries(
+        scenario.observations || {}
+    );
+
+    const tasks = (scenario.tasks || []).map(task =>
+        `<li>${escapeHTML(task)}</li>`
+    ).join("");
+
+    const questions = (scenario.questions || []).map((item, i) => `
+        <div class="panel">
+
+            <h4>Question ${i + 1}</h4>
+
+            <p>${escapeHTML(item.question)}</p>
+
+            <button type="button"
+                    class="secondary-btn"
+                    onclick="toggleScenarioAnswer(${i})">
+                Reveal Model Answer
+            </button>
+
+            <div id="scenarioAnswer${i}" class="hidden">
+                <h4>Model Answer</h4>
+                <p>${escapeHTML(item.answer)}</p>
+            </div>
+
+        </div>
+    `).join("");
+
+    const focus = (scenario.examinerFocus || []).map(point =>
+        `<li>${escapeHTML(point)}</li>`
+    ).join("");
+
+    document.getElementById("scenarioContent").innerHTML = `
+
+        <h2>${escapeHTML(scenario.title)}</h2>
+
+        <p><strong>Category:</strong>
+            ${escapeHTML(scenario.category)}</p>
+
+        <p><strong>Difficulty:</strong>
+            ${escapeHTML(scenario.difficulty)}</p>
+
+        <h3>Patient Information</h3>
+
+        <p><strong>Name:</strong>
+            ${escapeHTML(scenario.patient.name)}</p>
+
+        <p><strong>Age:</strong>
+            ${escapeHTML(String(scenario.patient.age))}</p>
+
+        <p><strong>Sex:</strong>
+            ${escapeHTML(scenario.patient.sex)}</p>
+
+        <p><strong>Location:</strong>
+            ${escapeHTML(scenario.patient.location)}</p>
+
+        <h3>Presenting Complaint</h3>
+        <p>${escapeHTML(scenario.presentingComplaint)}</p>
+
+        <h3>Patient History</h3>
+        <p>${escapeHTML(scenario.history)}</p>
+
+        <h3>Clinical Observations</h3>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Observation</th>
+                        <th>Finding</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    ${observations.map(([key, value]) => `
+                        <tr>
+                            <td>${escapeHTML(key)}</td>
+                            <td>${escapeHTML(String(value))}</td>
+                        </tr>
+                    `).join("")}
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Candidate Tasks</h3>
+        <ol>${tasks}</ol>
+
+        <h3>Clinical Questions</h3>
+        ${questions}
+
+        <h3>Examiner's Focus</h3>
+        <ul>${focus}</ul>
+
+    `;
+
+    window.scrollTo(0, 0);
+}
+
+
+function toggleScenarioAnswer(index) {
+
+    const answer = document.getElementById(
+        "scenarioAnswer" + index
+    );
+
+    if (answer) {
+        answer.classList.toggle("hidden");
+    }
+
+        }
+            
 
 function selectStation(index) {
     selectedStation = stations[index];
