@@ -1,0 +1,800 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OSCE Examination Centre | G Nurse Research Hub</title>
+
+<style>
+:root {
+    --primary: #087f8c;
+    --dark: #07562f;
+    --light: #eaf7f7;
+    --white: #ffffff;
+    --text: #243238;
+    --muted: #64748b;
+    --danger: #c62828;
+    --border: #dce5e8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f7f8;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(120deg, var(--dark), var(--primary));
+    color: white;
+    padding: 22px 16px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 25px;
+}
+
+header p {
+    margin: 7px 0 0;
+}
+
+nav {
+    background: white;
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px 10px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    width: min(1050px, 94%);
+    margin: 25px auto;
+}
+
+.panel {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.05);
+}
+
+h2, h3 {
+    color: var(--dark);
+}
+
+.intro {
+    border-left: 5px solid var(--primary);
+    background: var(--light);
+    padding: 15px;
+    border-radius: 7px;
+}
+
+.station-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.station-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 17px;
+    background: white;
+}
+
+.station-card h3 {
+    margin-top: 0;
+}
+
+.station-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+button, select, input {
+    font: inherit;
+}
+
+button {
+    border: none;
+    border-radius: 7px;
+    padding: 11px 17px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.primary-btn {
+    background: var(--primary);
+    color: white;
+}
+
+.secondary-btn {
+    background: #e8eeee;
+    color: var(--dark);
+}
+
+.danger-btn {
+    background: var(--danger);
+    color: white;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+select, input[type="text"] {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    margin: 6px 0 15px;
+    background: white;
+}
+
+label {
+    font-weight: bold;
+}
+
+.station-heading {
+    background: var(--light);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.check-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 13px 5px;
+    border-bottom: 1px solid var(--border);
+}
+
+.check-item input {
+    width: 19px;
+    height: 19px;
+    margin-top: 4px;
+    accent-color: var(--primary);
+}
+
+.check-item span {
+    flex: 1;
+}
+
+.critical {
+    color: var(--danger);
+    font-size: 12px;
+    font-weight: bold;
+    display: block;
+}
+
+.score-box {
+    background: var(--light);
+    padding: 18px;
+    border-radius: 9px;
+    text-align: center;
+    margin: 18px 0;
+}
+
+.score-number {
+    font-size: 34px;
+    font-weight: bold;
+    color: var(--dark);
+}
+
+.feedback {
+    padding: 14px;
+    border-radius: 8px;
+    margin: 12px 0;
+}
+
+.feedback.good {
+    background: #e8f5e9;
+    color: #1b5e20;
+}
+
+.feedback.bad {
+    background: #ffebee;
+    color: #b71c1c;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.progress {
+    height: 9px;
+    background: #e5eeee;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.progress-bar {
+    height: 100%;
+    background: var(--primary);
+    width: 0;
+}
+
+.result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+footer {
+    background: #073e27;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+footer a {
+    color: white;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 21px;
+    }
+
+    .panel {
+        padding: 16px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .result-actions button {
+        width: auto;
+        flex: 1;
+    }
+}
+
+@media print {
+    header, nav, footer, .no-print, #stationSelection {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    .panel {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>G Nurse Research Hub Nigeria</h1>
+    <p>Objective Structured Clinical Examination (OSCE)</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="../articles.html">Publications</a>
+    <a href="../tests.html">Test Centre</a>
+    <a href="cbt.html">CBT Examination</a>
+</nav>
+
+<main class="container">
+
+<section class="panel">
+    <h2>OSCE Examination Centre</h2>
+
+    <div class="intro">
+        Practise essential nursing procedures using structured clinical
+        checklists. Assess your performance, identify areas for improvement,
+        and review your results.
+    </div>
+
+    <p><strong>Assessment format:</strong> Practical nursing skills and
+    clinical procedure checklists.</p>
+
+    <p><strong>Important:</strong> This is an educational practice tool.
+    It does not replace supervised clinical training, institutional
+    assessment, or professional competency verification.</p>
+</section>
+
+<section class="panel" id="stationSelection">
+    <h2>Available OSCE Stations</h2>
+    <p>Select a station to begin your assessment.</p>
+
+    <div class="station-grid" id="stationGrid"></div>
+</section>
+
+<section class="panel hidden" id="candidatePanel">
+    <h2>Candidate Information</h2>
+
+    <label for="candidateName">Candidate's name</label>
+    <input type="text" id="candidateName" placeholder="Enter your name">
+
+    <label for="assessmentMode">Assessment mode</label>
+    <select id="assessmentMode">
+        <option value="self">Student self-assessment</option>
+        <option value="examiner">Examiner-led practice</option>
+    </select>
+
+    <button class="primary-btn" onclick="beginStation()">
+        Start OSCE Station
+    </button>
+
+    <button class="secondary-btn" onclick="backToStations()">
+        Back to Stations
+    </button>
+</section>
+
+<section class="panel hidden" id="assessmentPanel">
+
+    <div class="station-heading">
+        <h2 id="stationTitle"></h2>
+        <p id="stationDescription"></p>
+        <p><strong>Candidate:</strong> <span id="displayCandidate"></span></p>
+        <p><strong>Mode:</strong> <span id="displayMode"></span></p>
+    </div>
+
+    <h3>Assessment Instructions</h3>
+    <p id="stationInstruction"></p>
+
+    <div class="progress">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <p id="progressText"></p>
+
+    <h3>Examiner's Checklist</h3>
+    <p>Tick each action performed correctly.</p>
+
+    <div id="checklist"></div>
+
+    <div class="panel">
+        <label for="examinerComment">Examiner's comments / learning notes</label>
+        <input type="text" id="examinerComment"
+        placeholder="Enter comments or areas requiring improvement">
+    </div>
+
+    <button class="primary-btn" onclick="submitStation()">
+        Submit Assessment
+    </button>
+
+    <button class="secondary-btn" onclick="backToStations()">
+        Cancel Station
+    </button>
+</section>
+
+<section class="panel hidden" id="resultPanel">
+    <h2>OSCE Assessment Result</h2>
+
+    <div id="resultContent"></div>
+
+    <div class="result-actions no-print">
+        <button class="primary-btn" onclick="window.print()">
+            Print Result
+        </button>
+
+        <button class="secondary-btn" onclick="backToStations()">
+            Other Stations
+        </button>
+    </div>
+</section>
+
+<section class="panel">
+    <h2>OSCE Assessment Guidelines</h2>
+
+    <ul>
+        <li>Read the station instructions before beginning.</li>
+        <li>Perform procedures in a logical and safe sequence.</li>
+        <li>Observe infection prevention and patient safety principles.</li>
+        <li>Communicate respectfully with the patient.</li>
+        <li>Complete all relevant documentation.</li>
+        <li>Review missed checklist items after each assessment.</li>
+    </ul>
+</section>
+
+<section class="panel">
+    <h2>Assessment History</h2>
+    <p>Previous results saved on this device.</p>
+    <div id="historyList"></div>
+
+    <button class="secondary-btn no-print" onclick="clearHistory()">
+        Clear Local History
+    </button>
+</section>
+
+</main>
+
+<footer>
+    <p><strong>G Nurse Research Hub Nigeria</strong></p>
+    <p>Professional Nursing Education and Clinical Skills Development</p>
+    <p>© <span id="year"></span> G Nurse Research Hub Nigeria</p>
+</footer>
+
+<script>
+const stations = [
+{
+    id: "vital-signs",
+    title: "Station 1: Measurement of Vital Signs",
+    description: "Assessment of temperature, pulse, respiration and blood pressure.",
+    instruction: "Demonstrate the correct procedure for measuring and recording a patient's vital signs.",
+    items: [
+        ["Introduces self and identifies the patient.", false],
+        ["Explains the procedure and obtains consent.", false],
+        ["Performs hand hygiene.", true],
+        ["Prepares the required equipment.", false],
+        ["Measures body temperature correctly.", false],
+        ["Assesses pulse rate and rhythm.", false],
+        ["Counts respiratory rate appropriately.", false],
+        ["Measures blood pressure using appropriate technique.", false],
+        ["Records the findings accurately.", false],
+        ["Explains abnormal findings and reports when necessary.", true],
+        ["Ensures patient comfort and performs hand hygiene.", false]
+    ]
+},
+{
+    id: "handwashing",
+    title: "Station 2: Hand Hygiene",
+    description: "Demonstration of effective hand hygiene.",
+    instruction: "Demonstrate appropriate handwashing using soap and water.",
+    items: [
+        ["Explains the importance of hand hygiene.", false],
+        ["Removes hand and wrist jewellery where appropriate.", false],
+        ["Wets hands with clean running water.", false],
+        ["Applies adequate soap.", false],
+        ["Rubs palms together.", false],
+        ["Cleans the back of both hands.", false],
+        ["Cleans between fingers.", false],
+        ["Cleans thumbs and fingertips.", false],
+        ["Rinses hands thoroughly.", false],
+        ["Dries hands using a clean disposable towel.", false],
+        ["Uses the towel to turn off the tap where appropriate.", false]
+    ]
+},
+{
+    id: "injection",
+    title: "Station 3: Safe Injection Practice",
+    description: "Preparation and safe administration of an injection.",
+    instruction: "Demonstrate safe preparation and administration using an appropriate training model. Do not practise injections on another person without supervision and authorization.",
+    items: [
+        ["Verifies the prescription and patient's identity.", true],
+        ["Checks medication name, dose, route and expiry date.", true],
+        ["Checks allergies and relevant contraindications.", true],
+        ["Performs hand hygiene.", true],
+        ["Prepares equipment using aseptic technique.", true],
+        ["Explains the procedure and obtains consent.", false],
+        ["Selects an appropriate injection site and route.", true],
+        ["Uses the correct technique for the prescribed route.", true],
+        ["Disposes of the needle immediately in a sharps container without recapping.", true],
+        ["Documents the medication administration.", false],
+        ["Monitors the patient for adverse reactions.", true]
+    ]
+},
+{
+    id: "wound-dressing",
+    title: "Station 4: Wound Dressing",
+    description: "Aseptic wound care and dressing technique.",
+    instruction: "Demonstrate wound assessment and dressing using an appropriate simulation model.",
+    items: [
+        ["Introduces self and confirms patient identity.", false],
+        ["Explains the procedure and obtains consent.", false],
+        ["Performs hand hygiene.", true],
+        ["Prepares equipment and maintains privacy.", false],
+        ["Uses appropriate personal protective equipment.", false],
+        ["Removes the old dressing safely.", false],
+        ["Assesses the wound for relevant changes.", false],
+        ["Maintains aseptic technique during wound care.", true],
+        ["Applies an appropriate clean dressing.", false],
+        ["Disposes of clinical waste safely.", true],
+        ["Documents wound findings and care provided.", false]
+    ]
+},
+{
+    id: "urinary-catheter",
+    title: "Station 5: Urinary Catheter Care",
+    description: "Principles of urinary catheter care and infection prevention.",
+    instruction: "Demonstrate the principles of safe catheter care using a simulation model.",
+    items: [
+        ["Confirms patient identity and explains the procedure.", false],
+        ["Obtains consent and maintains privacy.", false],
+        ["Performs hand hygiene.", true],
+        ["Uses appropriate personal protective equipment.", false],
+        ["Maintains aseptic technique where required.", true],
+        ["Maintains a closed drainage system.", true],
+        ["Keeps the drainage bag below bladder level.", true],
+        ["Ensures tubing is not kinked or obstructed.", false],
+        ["Performs appropriate catheter and perineal care.", false],
+        ["Measures and records urine output when indicated.", false],
+        ["Reports signs of infection or obstruction.", true]
+    ]
+},
+{
+    id: "oxygen",
+    title: "Station 6: Oxygen Therapy",
+    description: "Basic preparation and monitoring of oxygen therapy.",
+    instruction: "Demonstrate safe preparation and monitoring of prescribed oxygen therapy using training equipment.",
+    items: [
+        ["Checks prescription and confirms patient identity.", true],
+        ["Explains the procedure to the patient.", false],
+        ["Performs hand hygiene.", false],
+        ["Assesses respiratory status and oxygen saturation.", false],
+        ["Selects the prescribed oxygen delivery device.", true],
+        ["Checks equipment and oxygen supply.", false],
+        ["Sets the prescribed flow or concentration.", true],
+        ["Applies the device correctly.", false],
+        ["Monitors the patient's response.", true],
+        ["Observes oxygen safety precautions.", true],
+        ["Documents the procedure and observations.", false]
+    ]
+}
+];
+
+let selectedStation = null;
+let candidate = "";
+let mode = "self";
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+function renderStations() {
+    const grid = document.getElementById("stationGrid");
+
+    grid.innerHTML = stations.map((station, index) => `
+        <div class="station-card">
+            <h3>${station.title}</h3>
+            <p>${station.description}</p>
+            <p><strong>${station.items.length} checklist items</strong></p>
+            <button class="primary-btn"
+                onclick="selectStation(${index})">
+                Select Station
+            </button>
+        </div>
+    `).join("");
+}
+
+function hideAll() {
+    document.getElementById("stationSelection").classList.add("hidden");
+    document.getElementById("candidatePanel").classList.add("hidden");
+    document.getElementById("assessmentPanel").classList.add("hidden");
+    document.getElementById("resultPanel").classList.add("hidden");
+}
+
+function selectStation(index) {
+    selectedStation = stations[index];
+    hideAll();
+    document.getElementById("candidatePanel").classList.remove("hidden");
+    window.scrollTo(0, 0);
+}
+
+function beginStation() {
+    candidate = document.getElementById("candidateName").value.trim();
+    mode = document.getElementById("assessmentMode").value;
+
+    if (!candidate) {
+        alert("Please enter the candidate's name.");
+        return;
+    }
+
+    hideAll();
+
+    document.getElementById("assessmentPanel").classList.remove("hidden");
+
+    document.getElementById("stationTitle").textContent =
+        selectedStation.title;
+
+    document.getElementById("stationDescription").textContent =
+        selectedStation.description;
+
+    document.getElementById("stationInstruction").textContent =
+        selectedStation.instruction;
+
+    document.getElementById("displayCandidate").textContent = candidate;
+
+    document.getElementById("displayMode").textContent =
+        mode === "examiner" ? "Examiner-led practice" : "Student self-assessment";
+
+    document.getElementById("examinerComment").value = "";
+
+    renderChecklist();
+    window.scrollTo(0, 0);
+}
+
+function renderChecklist() {
+    const checklist = document.getElementById("checklist");
+
+    checklist.innerHTML = selectedStation.items.map((item, index) => `
+        <label class="check-item">
+            <input type="checkbox" class="scoreCheck"
+                data-index="${index}"
+                onchange="updateProgress()">
+
+            <span>
+                ${item[0]}
+                ${item[1] ? '<span class="critical">CRITICAL SAFETY ITEM</span>' : ''}
+            </span>
+        </label>
+    `).join("");
+
+    updateProgress();
+}
+
+function updateProgress() {
+    const checks = document.querySelectorAll(".scoreCheck");
+    const completed = [...checks].filter(check => check.checked).length;
+    const total = checks.length;
+
+    const percentage = total ? (completed / total) * 100 : 0;
+
+    document.getElementById("progressBar").style.width =
+        percentage + "%";
+
+    document.getElementById("progressText").textContent =
+        completed + " of " + total + " actions completed.";
+}
+
+function submitStation() {
+    const checks = [...document.querySelectorAll(".scoreCheck")];
+
+    const total = checks.length;
+    const completed = checks.filter(check => check.checked).length;
+
+    const criticalIndexes = selectedStation.items
+        .map((item, index) => item[1] ? index : -1)
+        .filter(index => index !== -1);
+
+    const missedCritical = criticalIndexes.filter(index =>
+        !checks[index].checked
+    );
+
+    const percentage = Math.round((completed / total) * 100);
+
+    // Educational practice threshold, not a universal OSCE standard.
+    const passed = percentage >= 50 && missedCritical.length === 0;
+
+    const comment = document.getElementById("examinerComment").value.trim();
+
+    const result = {
+        candidate,
+        station: selectedStation.title,
+        date: new Date().toLocaleString(),
+        completed,
+        total,
+        percentage,
+        passed,
+        missedCritical: missedCritical.length,
+        comment
+    };
+
+    saveResult(result);
+    displayResult(result);
+}
+
+function displayResult(result) {
+    hideAll();
+
+    document.getElementById("resultPanel").classList.remove("hidden");
+
+    const missed = result.missedCritical > 0;
+
+    document.getElementById("resultContent").innerHTML = `
+        <p><strong>Candidate:</strong> ${escapeHTML(result.candidate)}</p>
+        <p><strong>Station:</strong> ${escapeHTML(result.station)}</p>
+        <p><strong>Date:</strong> ${escapeHTML(result.date)}</p>
+
+        <div class="score-box">
+            <div class="score-number">${result.percentage}%</div>
+            <p>${result.completed} out of ${result.total} checklist actions completed</p>
+            <h3>${result.passed ? "PRACTICE PASS" : "FURTHER PRACTICE REQUIRED"}</h3>
+        </div>
+
+        <div class="feedback ${result.passed ? "good" : "bad"}">
+            ${result.passed
+                ? "You met the practice threshold and completed all designated critical safety actions."
+                : "Review the missed checklist actions. A missed critical safety action prevents a practice pass, regardless of the numerical score."}
+        </div>
+
+        <p><strong>Missed critical safety actions:</strong> ${result.missedCritical}</p>
+
+        <p><strong>Comments:</strong> ${escapeHTML(result.comment || "No comments entered.")}</p>
+
+        <p><strong>Assessment note:</strong> The 50% threshold is a configurable educational practice rule. It is not a universal institutional OSCE pass standard.</p>
+    `;
+
+    
+) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
+
+function saveResult(result) {
+    let history = JSON.parse(
+        localStorage.getItem("gnurse_osce_history") || "[]"
+    );
+
+    history.unshift(result);
+    history = history.slice(0, 100);
+
+    localStorage.setItem(
+        "gnurse_osce_history",
+        JSON.stringify(history)
+    );
+
+    renderHistory();
+}
+
+function renderHistory() {
+    const history = JSON.parse(
+        localStorage.getItem("gnurse_osce_history") || "[]"
+    );
+
+    const area = document.getElementById("historyList");
+
+    if (!history.length) {
+        area.innerHTML =
+            "<p>No assessment history saved on this device.</p>";
+        return;
+    }
+
+    area.innerHTML = history.map(item => `
+        <div class="station-card">
+            <strong>${escapeHTML(item.station)}</strong>
+            <p>Candidate: ${escapeHTML(item.candidate)}</p>
+            <p>Score: ${item.percentage}%</p>
+            <p>${item.passed ? "Practice pass" : "Further practice required"}</p>
+            <small>${escapeHTML(item.date)}</small>
+        </div>
+    `).join("");
+}
+
+function clearHistory() {
+    if (!confirm("Delete all OSCE results saved on this device?")) {
+        return;
+    }
+
+    localStorage.removeItem("gnurse_osce_history");
+    renderHistory();
+}
+
+function backToStations() {
+    hideAll();
+    document.getElementById("stationSelection").classList.remove("hidden");
+    renderHistory();
+    window.scrollTo(0, 0);
+}
+
+renderStations();
+renderHistory();
+</script>
+
+</body>
+</html>
+```
+
+**Important:** The continuation completes the JavaScript and closes the HTML document. Do not add another `</script>` or `</body>` if those closing tags are already present in your file.
