@@ -461,6 +461,40 @@ candidate's performance.
         Clear Local History
     </button>
 </section>
+    
+<!-- CLINICAL SCENARIO SELECTION -->
+<section id="scenarioSelection" class="panel hidden">
+
+    <h2>Clinical Scenario Practice</h2>
+
+    <p>
+        Study realistic nursing cases, assess patient information,
+        identify clinical priorities and review model answers.
+    </p>
+
+    <div id="scenarioGrid" class="station-grid"></div>
+
+    <button type="button"
+            class="secondary-btn"
+            onclick="backToStations()">
+        Back to OSCE Stations
+    </button>
+
+</section>
+
+<!-- CLINICAL SCENARIO DETAILS -->
+<section id="scenarioDetail" class="panel hidden">
+
+    <div id="scenarioContent"></div>
+
+    <button type="button"
+            class="secondary-btn"
+            onclick="backToScenarios()">
+        Back to Scenarios
+    </button>
+
+</section>
+    
 
 </main>
 
@@ -471,8 +505,9 @@ candidate's performance.
 </footer>
 
 <script src="osce-stations.js"></script>
-
+<script src="osce-scenarios.js"></script>
 <script>
+    
 const stations = [
 {
     id: "vital-signs",
