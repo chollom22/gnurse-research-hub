@@ -205,4 +205,202 @@ window.GNURSE_OSCE_STATIONS = [
 }
 
 ];
+
+window.GNURSE_OSCE_GUIDANCE = {
+
+    "vital-signs": {
+        standard: "The candidate should demonstrate correct measurement techniques, appropriate patient preparation, accurate recording and recognition of abnormal findings.",
+        points: [
+            "Confirm patient identity, explain the procedure and obtain consent.",
+            "Use appropriate equipment and measurement techniques.",
+            "Allow the patient to rest when required before measurement.",
+            "Measure and record temperature, pulse, respiration and blood pressure accurately.",
+            "Recognize readings outside the expected range and report concerning findings."
+        ]
+    },
+
+    "handwashing": {
+        standard: "The candidate should demonstrate all relevant hand hygiene steps using an appropriate technique and duration.",
+        points: [
+            "Wet hands and apply sufficient soap.",
+            "Rub palms together and clean the backs of both hands.",
+            "Clean between fingers and around thumbs.",
+            "Clean fingertips, nails and wrists as appropriate.",
+            "Rinse thoroughly and dry with a clean disposable towel.",
+            "Avoid recontaminating clean hands."
+        ]
+    },
+
+    "injection": {
+        standard: "The candidate should demonstrate safe medication checks, aseptic preparation, correct route-specific technique and safe sharps disposal.",
+        points: [
+            "Verify the prescription and patient identity.",
+            "Check medication, dose, route, expiry date and allergies.",
+            "Prepare equipment using aseptic technique.",
+            "Select an appropriate site according to the prescribed route.",
+            "Use the correct route-specific administration technique.",
+            "Dispose of sharps immediately in an approved sharps container.",
+            "Document administration and monitor the patient."
+        ]
+    },
+
+    "wound-dressing": {
+        standard: "The candidate should demonstrate safe wound assessment, infection prevention and appropriate dressing application.",
+        points: [
+            "Explain the procedure and maintain privacy.",
+            "Perform hand hygiene and use appropriate protective equipment.",
+            "Remove the old dressing safely.",
+            "Assess the wound and observe relevant changes.",
+            "Maintain aseptic technique where indicated.",
+            "Apply an appropriate dressing.",
+            "Dispose of waste safely and document findings."
+        ]
+    },
+
+    "urinary-catheter": {
+        standard: "The candidate should demonstrate catheter care that reduces infection risk and maintains unobstructed urine drainage.",
+        points: [
+            "Explain care and maintain patient privacy.",
+            "Perform hand hygiene and use appropriate protective equipment.",
+            "Maintain the closed drainage system.",
+            "Keep the drainage bag below bladder level and off the floor.",
+            "Prevent kinking or obstruction of the tubing.",
+            "Provide appropriate catheter and perineal care.",
+            "Monitor urine output and report concerning findings."
+        ]
+    },
+
+    "oxygen": {
+        standard: "The candidate should demonstrate safe use of prescribed oxygen equipment and appropriate monitoring.",
+        points: [
+            "Check the prescription and identify the patient.",
+            "Assess respiratory condition and oxygen saturation.",
+            "Select the prescribed delivery device.",
+            "Check equipment and oxygen supply.",
+            "Set the prescribed flow or concentration.",
+            "Apply the device correctly.",
+            "Monitor response and observe oxygen safety precautions.",
+            "Document findings and care."
+        ]
+    },
+
+    "patient-identification": {
+        standard: "The candidate should correctly verify patient identity using approved identifiers before providing care.",
+        points: [
+            "Ask the patient to state their identifying details.",
+            "Check the identification band.",
+            "Use the required approved identifiers.",
+            "Compare identifiers with the care documentation.",
+            "Never use bed or room number as an identifier.",
+            "Stop and resolve any discrepancy before proceeding."
+        ]
+    },
+
+    "bed-making": {
+        standard: "The candidate should change linen while protecting patient comfort, dignity and safety.",
+        points: [
+            "Explain the procedure and prepare clean linen.",
+            "Perform hand hygiene.",
+            "Provide privacy and maintain safe positioning.",
+            "Remove soiled linen without shaking it.",
+            "Avoid placing linen on the floor.",
+            "Apply clean linen smoothly.",
+            "Reposition the patient and leave the bed safe and comfortable."
+        ]
+    },
+
+    "oral-medication": {
+        standard: "The candidate should demonstrate safe medication preparation, administration and documentation.",
+        points: [
+            "Check the prescription and patient identity.",
+            "Verify allergies, medication, dose, route and time.",
+            "Check expiry date and medication integrity.",
+            "Assess the patient's ability to swallow safely.",
+            "Explain the medication and administer correctly.",
+            "Document administration accurately.",
+            "Monitor and report adverse reactions."
+        ]
+    },
+
+    "blood-glucose": {
+        standard: "The candidate should demonstrate safe capillary blood glucose monitoring and appropriate documentation.",
+        points: [
+            "Confirm identity and explain the procedure.",
+            "Prepare the meter and compatible testing strip.",
+            "Perform hand hygiene and use appropriate protective equipment.",
+            "Use a single-use safety lancet.",
+            "Collect the sample correctly.",
+            "Read and interpret the displayed result.",
+            "Dispose of sharps safely.",
+            "Document and report abnormal results."
+        ]
+    },
+
+    "patient-transfer": {
+        standard: "The candidate should assess mobility, prepare equipment and transfer the patient while preventing falls and injury.",
+        points: [
+            "Assess mobility and the level of assistance required.",
+            "Explain the procedure and obtain consent.",
+            "Position the wheelchair correctly.",
+            "Apply wheelchair brakes and move footrests.",
+            "Use appropriate body mechanics and transfer aids.",
+            "Provide suitable assistance throughout the transfer.",
+            "Ensure the patient is comfortable and safely positioned."
+        ]
+    },
+
+    "cardiopulmonary-resuscitation": {
+        standard: "The candidate should demonstrate a safe and prompt basic life support response on a training manikin, following current recognized training guidance.",
+        points: [
+            "Check the scene for danger.",
+            "Assess responsiveness.",
+            "Activate emergency assistance and request an AED.",
+            "Assess breathing and pulse according to current training guidance.",
+            "Recognize cardiac arrest and begin CPR when indicated.",
+            "Maintain high-quality compressions and minimize interruptions.",
+            "Use the AED safely and follow its prompts.",
+            "Resume CPR promptly when indicated."
+        ]
+    },
+
+    "intake-output": {
+        standard: "The candidate should accurately measure, calculate and document fluid intake and output.",
+        points: [
+            "Identify the correct patient and monitoring period.",
+            "Record oral and relevant intravenous fluid intake.",
+            "Measure urine output and other relevant losses.",
+            "Use consistent measurement units.",
+            "Calculate total intake accurately.",
+            "Calculate total output accurately.",
+            "Determine fluid balance and report concerning findings."
+        ]
+    },
+
+    "patient-communication": {
+        standard: "The candidate should use therapeutic communication, active listening, empathy and respect for patient dignity.",
+        points: [
+            "Introduce self and establish rapport.",
+            "Provide privacy and an appropriate environment.",
+            "Use open-ended questions and active listening.",
+            "Allow the patient to express concerns.",
+            "Acknowledge feelings without judgment.",
+            "Give clear and understandable information.",
+            "Check understanding and respect confidentiality."
+        ]
+    },
+
+    "specimen-collection": {
+        standard: "The candidate should collect, label and handle a urine specimen without contamination or identification errors.",
+        points: [
+            "Confirm patient identity and explain the collection method.",
+            "Provide the correct specimen container.",
+            "Perform hand hygiene and use protective equipment.",
+            "Explain the appropriate collection technique.",
+            "Avoid contamination of the specimen.",
+            "Label the specimen correctly at the point of collection.",
+            "Complete documentation and arrange appropriate transport."
+        ]
+    }
+};
+
       
