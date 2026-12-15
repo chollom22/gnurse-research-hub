@@ -284,6 +284,29 @@ footer a {
         border: 1px solid #ddd;
     }
 }
+    
+#osceTimer {
+    font-size: 38px;
+    font-weight: bold;
+    color: #07562f;
+    font-variant-numeric: tabular-nums;
+}
+
+#osceTimer.warning {
+    color: #c62828;
+}
+
+#timerStatus {
+    font-size: 14px;
+    color: #64748b;
+}
+
+@media print {
+    #pauseTimerBtn {
+        display: none !important;
+    }
+    }
+        
 </style>
 </head>
 
@@ -356,6 +379,17 @@ footer a {
         <p><strong>Candidate:</strong> <span id="displayCandidate"></span></p>
         <p><strong>Mode:</strong> <span id="displayMode"></span></p>
     </div>
+    
+<div class="score-box">
+    <p><strong>TIME REMAINING</strong></p>
+    <div class="score-number" id="osceTimer">05:00</div>
+    <p id="timerStatus">Assessment in progress</p>
+    <button type="button" class="secondary-btn no-print"
+        onclick="pauseOsceTimer()" id="pauseTimerBtn">
+        Pause Timer
+    </button>
+</div>
+    
 
     <h3>Assessment Instructions</h3>
     <p id="stationInstruction"></p>
@@ -558,9 +592,16 @@ const stations = [
 // Add the additional OSCE stations
 stations.push(...(window.GNURSE_OSCE_STATIONS || []));
 
+
 let selectedStation = null;
 let candidate = "";
 let mode = "self";
+
+let timerInterval = null;
+let secondsRemaining = 300;
+let timerPaused = false;
+let assessmentSubmitted = false;
+    
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
@@ -625,7 +666,8 @@ function beginStation() {
     document.getElementById("examinerComment").value = "";
 
     renderChecklist();
-    window.scrollTo(0, 0);
+startOsceTimer();
+window.scrollTo(0, 0);
 }
 
 function renderChecklist() {
@@ -662,6 +704,10 @@ function updateProgress() {
 }
 
 function submitStation() {
+    if (assessmentSubmitted) return;
+
+assessmentSubmitted = true;
+stopOsceTimer();
     const checks = [...document.querySelectorAll(".scoreCheck")];
 
     const total = checks.length;
@@ -790,12 +836,84 @@ function clearHistory() {
 }
 
 function backToStations() {
+    stopOsceTimer();
+    assessmentSubmitted = true;
+
     hideAll();
-    document.getElementById("stationSelection").classList.remove("hidden");
+
+    document.getElementById("stationSelection")
+        .classList.remove("hidden");
+
     renderHistory();
     window.scrollTo(0, 0);
 }
+    
+function startOsceTimer() {
+    clearInterval(timerInterval);
 
+    secondsRemaining = 300;
+    timerPaused = false;
+    assessmentSubmitted = false;
+
+    document.getElementById("pauseTimerBtn").textContent =
+        "Pause Timer";
+
+    document.getElementById("timerStatus").textContent =
+        "Assessment in progress";
+
+    updateOsceTimer();
+
+    timerInterval = setInterval(() => {
+        if (timerPaused || assessmentSubmitted) return;
+
+        secondsRemaining--;
+
+        updateOsceTimer();
+
+        if (secondsRemaining <= 0) {
+            clearInterval(timerInterval);
+
+            document.getElementById("timerStatus").textContent =
+                "Time expired. Submitting assessment.";
+
+            submitStation();
+        }
+    }, 1000);
+}
+
+function updateOsceTimer() {
+    const minutes = Math.floor(secondsRemaining / 60);
+    const seconds = secondsRemaining % 60;
+
+    const display = document.getElementById("osceTimer");
+
+    display.textContent =
+        String(minutes).padStart(2, "0") + ":" +
+        String(seconds).padStart(2, "0");
+
+    display.classList.toggle(
+        "warning",
+        secondsRemaining <= 60
+    );
+}
+
+function pauseOsceTimer() {
+    if (assessmentSubmitted) return;
+
+    timerPaused = !timerPaused;
+
+    document.getElementById("pauseTimerBtn").textContent =
+        timerPaused ? "Resume Timer" : "Pause Timer";
+
+    document.getElementById("timerStatus").textContent =
+        timerPaused ? "Timer paused" : "Assessment in progress";
+}
+
+function stopOsceTimer() {
+    clearInterval(timerInterval);
+    timerInterval = null;
+}
+    
 renderStations();
 renderHistory();
 </script>
