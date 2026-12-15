@@ -349,6 +349,41 @@ footer a {
 
     <div class="station-grid" id="stationGrid"></div>
 </section>
+    
+<!-- CLINICAL SCENARIO SELECTION -->
+<section id="scenarioSelection" class="panel hidden">
+
+    <h2>Clinical Scenario Practice</h2>
+
+    <p>
+        Select a clinical case to practise patient assessment,
+        clinical reasoning and nursing decision-making.
+    </p>
+
+    <div class="station-grid" id="scenarioGrid"></div>
+
+    <button type="button"
+            class="secondary-btn"
+            onclick="backToStations()">
+        Back to OSCE Stations
+    </button>
+
+</section>
+
+
+<!-- CLINICAL SCENARIO DETAILS -->
+<section id="scenarioDetail" class="panel hidden">
+
+    <div id="scenarioContent"></div>
+
+    <button type="button"
+            class="secondary-btn"
+            onclick="backToScenarios()">
+        Back to Clinical Scenarios
+    </button>
+
+</section>
+    
 
 <section class="panel hidden" id="candidatePanel">
     <h2>Candidate Information</h2>
