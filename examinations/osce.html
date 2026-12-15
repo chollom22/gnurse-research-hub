@@ -433,6 +433,8 @@ footer a {
     <p>© <span id="year"></span> G Nurse Research Hub Nigeria</p>
 </footer>
 
+<script src="osce-stations.js"></script>
+
 <script>
 const stations = [
 {
@@ -550,6 +552,11 @@ const stations = [
     ]
 }
 ];
+
+];
+
+// Add the additional OSCE stations
+stations.push(...(window.GNURSE_OSCE_STATIONS || []));
 
 let selectedStation = null;
 let candidate = "";
