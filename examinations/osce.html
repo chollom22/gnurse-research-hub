@@ -838,6 +838,32 @@ function displayResult(result) {
         Actual institutional OSCE standards may differ.</p>
     `;
 
+    
+const guidance = window.GNURSE_OSCE_GUIDANCE
+    ? window.GNURSE_OSCE_GUIDANCE[selectedStation.id]
+    : null;
+
+if (guidance) {
+    const guidanceHTML = `
+        <div class="panel">
+            <h3>Examiner's Model Performance Standard</h3>
+
+            <p>${escapeHTML(guidance.standard)}</p>
+
+            <h3>Expected Performance</h3>
+
+            <ul>
+                ${guidance.points.map(point =>
+                    `<li>${escapeHTML(point)}</li>`
+                ).join("")}
+            </ul>
+        </div>
+    `;
+
+    document.getElementById("resultContent").innerHTML +=
+        guidanceHTML;
+}
+    
     window.scrollTo(0, 0);
 }
     
