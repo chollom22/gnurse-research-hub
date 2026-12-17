@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nursing CBT</title><link rel="stylesheet" href="../css/examination.css"></head><body>
+<header><h1>Computer-Based Test</h1><p>Timed nursing knowledge assessment · 30 minutes · 50% pass mark</p><nav><a href="../tests.html">Home</a><a href="osce.html">OSCE</a><a href="results.html">Results</a></nav></header>
+<main><section class="panel" id="setup"><h2>Set up your test</h2><p class="muted">Choose a year and subject. You may also select all subjects in a year.</p>
+<label for="yearSelect">Study year</label><select id="yearSelect"><option value="all">All years</option><option value="year-1">Year 1</option><option value="year-2">Year 2</option><option value="year-3">Year 3</option><option value="year-4">Year 4</option><option value="year-5">Year 5</option></select>
+<label for="subjectSelect">Subject</label><select id="subjectSelect"><option value="all">All subjects in selected year</option></select>
+<div class="actions"><button id="startBtn">Start Test</button><a class="button secondary" href="../tests.html">Cancel</a></div></section>
+<section class="panel" id="exam" hidden><div class="statrow"><div class="stat"><strong id="timer">30:00</strong><span>Time remaining</span></div><div class="stat"><strong id="counter">1 / 1</strong><span>Question</span></div><div class="stat"><strong id="answered">0</strong><span>Answered</span></div></div><div class="progress" style="margin:14px 0"><span id="progressBar"></span></div>
+<div id="questionArea"></div><div class="actions"><button class="secondary" id="prevBtn">Previous</button><button id="nextBtn">Next</button><button class="danger" id="submitBtn">Submit Test</button></div><h3 style="margin-top:20px">Question navigator</h3><div class="palette" id="palette"></div></section>
+<section class="panel" id="review" hidden><h2>Test Result</h2><div id="resultSummary"></div><div id="answerReview"></div><div class="actions"><a class="button" href="cbt.html">Take Another Test</a><a class="button secondary" href="results.html">View Results</a></div></section></main>
+<footer>Educational practice only · Results are stored locally in this browser</footer>
+<script src="../js/common.js"></script><script src="../js/subjects.js"></script>
+<script src="../questions/foundation-of-nursing.js"></script>
+<script src="../questions/anatomy-physiology.js"></script>
+<script src="../questions/biochemistry.js"></script>
+<script src="../questions/microbiology.js"></script>
+<script src="../questions/nutrition.js"></script>
+<script src="../questions/health-assessment.js"></script>
+<script src="../questions/pharmacology.js"></script>
+<script src="../questions/medical-surgical-nursing-1.js"></script>
+<script src="../questions/pathophysiology.js"></script>
+<script src="../questions/ethics-law.js"></script>
+<script src="../questions/medical-surgical-nursing-2.js"></script>
+<script src="../questions/maternal-newborn.js"></script>
+<script src="../questions/paediatric-nursing.js"></script>
+<script src="../questions/community-health.js"></script>
+<script src="../questions/epidemiology.js"></script>
+<script src="../questions/critical-care.js"></script>
+<script src="../questions/mental-health.js"></script>
+<script src="../questions/research.js"></script>
+<script src="../questions/leadership-management.js"></script>
+<script src="../questions/advanced-medical-surgical.js"></script>
+<script src="../questions/oncology-palliative.js"></script>
+<script src="../questions/professional-practice.js"></script>
+<script src="../questions/perioperative.js"></script>
+<script src="../questions/gerontology-rehabilitation.js"></script>
+<script src="../questions/patient-safety.js"></script>
+<script src="../js/examination.js"></script></body></html>
