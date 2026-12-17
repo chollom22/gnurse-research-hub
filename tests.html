@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Nursing CBT practice and OSCE skills assessment"><title>Nursing Tests | G Nurse Research Hub</title><link rel="stylesheet" href="css/examination.css"></head>
+<body><header><h1>Nursing Assessment Centre</h1><p>Year 1–5 Computer-Based Tests and Objective Structured Clinical Examination practice</p><nav><a href="tests.html">Test Centre</a><a href="examinations/cbt.html">CBT</a><a href="examinations/osce.html">OSCE</a><a href="examinations/results.html">My Results</a></nav></header>
+<main>
+<section class="panel"><h2>Welcome to the Nursing Test Centre</h2><p>Practise nursing knowledge across five study years, test yourself under timed conditions, and assess clinical skills using structured OSCE checklists.</p><div class="statrow"><div class="stat"><strong>5</strong><span>Study years</span></div><div class="stat"><strong>25</strong><span>Subject areas</span></div><div class="stat"><strong>100</strong><span>MCQ items in banks</span></div><div class="stat"><strong>8</strong><span>OSCE stations</span></div></div><div class="notice">This is an educational practice resource. Subject sequencing differs between schools and accrediting curricula. Follow your institution's current curriculum, clinical protocols and instructor guidance.</div></section>
+<section class="panel"><h2>Choose an assessment</h2><div class="grid">
+<article class="card"><span class="tag">MCQ ASSESSMENT</span><h3>Computer-Based Test (CBT)</h3><p>Choose a study year and subject, answer randomized questions, use the question navigator and receive an automatically marked result.</p><a class="button" href="examinations/cbt.html">Start CBT</a></article>
+<article class="card"><span class="tag">CLINICAL SKILLS</span><h3>OSCE Assessment</h3><p>Practise clinical stations with observable checklist steps, critical safety items, examiner comments and a saved assessment record.</p><a class="button" href="examinations/osce.html">Open OSCE</a></article>
+<article class="card"><span class="tag">PERSONAL RECORD</span><h3>Assessment Results</h3><p>Review saved CBT scores and OSCE assessments on this browser or device.</p><a class="button secondary" href="examinations/results.html">View Results</a></article>
+</div></section>
+<section class="panel"><h2>Available subject areas</h2><div id="subjectOverview" class="grid"></div></section>
+</main><footer>G Nurse Research Hub · Nursing Assessment Centre · Practice responsibly</footer>
+<script src="js/common.js"></script><script src="js/subjects.js"></script><script>
+document.getElementById('subjectOverview').innerHTML=window.NURSING_SUBJECTS.map(s=>'<article class="card"><span class="tag">'+s.year.toUpperCase().replace('-',' ')+'</span><h3>'+NursingApp.escape(s.title)+'</h3><p class="muted small">'+s.count+' practice questions</p></article>').join('');
+</script></body></html>
