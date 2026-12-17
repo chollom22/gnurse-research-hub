@@ -1,15 +1,213 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Nursing CBT practice and OSCE skills assessment"><title>Nursing Tests | G Nurse Research Hub</title><link rel="stylesheet" href="css/examination.css"></head>
-<body><header><h1>Nursing Assessment Centre</h1><p>Year 1–5 Computer-Based Tests and Objective Structured Clinical Examination practice</p><nav><a href="tests.html">Test Centre</a><a href="examinations/cbt.html">CBT</a><a href="examinations/osce.html">OSCE</a><a href="examinations/results.html">My Results</a></nav></header>
-<main>
-<section class="panel"><h2>Welcome to the Nursing Test Centre</h2><p>Practise nursing knowledge across five study years, test yourself under timed conditions, and assess clinical skills using structured OSCE checklists.</p><div class="statrow"><div class="stat"><strong>5</strong><span>Study years</span></div><div class="stat"><strong>25</strong><span>Subject areas</span></div><div class="stat"><strong>100</strong><span>MCQ items in banks</span></div><div class="stat"><strong>8</strong><span>OSCE stations</span></div></div><div class="notice">This is an educational practice resource. Subject sequencing differs between schools and accrediting curricula. Follow your institution's current curriculum, clinical protocols and instructor guidance.</div></section>
-<section class="panel"><h2>Choose an assessment</h2><div class="grid">
-<article class="card"><span class="tag">MCQ ASSESSMENT</span><h3>Computer-Based Test (CBT)</h3><p>Choose a study year and subject, answer randomized questions, use the question navigator and receive an automatically marked result.</p><a class="button" href="examinations/cbt.html">Start CBT</a></article>
-<article class="card"><span class="tag">CLINICAL SKILLS</span><h3>OSCE Assessment</h3><p>Practise clinical stations with observable checklist steps, critical safety items, examiner comments and a saved assessment record.</p><a class="button" href="examinations/osce.html">Open OSCE</a></article>
-<article class="card"><span class="tag">PERSONAL RECORD</span><h3>Assessment Results</h3><p>Review saved CBT scores and OSCE assessments on this browser or device.</p><a class="button secondary" href="examinations/results.html">View Results</a></article>
-</div></section>
-<section class="panel"><h2>Available subject areas</h2><div id="subjectOverview" class="grid"></div></section>
-</main><footer>G Nurse Research Hub · Nursing Assessment Centre · Practice responsibly</footer>
-<script src="js/common.js"></script><script src="js/subjects.js"></script><script>
-document.getElementById('subjectOverview').innerHTML=window.NURSING_SUBJECTS.map(s=>'<article class="card"><span class="tag">'+s.year.toUpperCase().replace('-',' ')+'</span><h3>'+NursingApp.escape(s.title)+'</h3><p class="muted small">'+s.count+' practice questions</p></article>').join('');
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071d3b">
+<title>Nursing Tests | G Nurse Research Hub</title>
+<style>
+:root{--navy:#071d3b;--navy2:#102f52;--teal:#087f8c;--teal2:#0aa6a6;--ink:#172536;--muted:#64748b;--line:#dce5ec;--bg:#f3f7fa;--white:#fff;--good:#16834a;--bad:#c0392b;--gold:#d89a19;--shadow:0 12px 35px rgba(7,29,59,.09)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.5}button,input,select{font:inherit}button{cursor:pointer}.topbar{background:var(--navy);color:#fff;padding:16px 20px}.topinner{max-width:1100px;margin:auto;display:flex;align-items:center;gap:13px}.logo{width:44px;height:44px;border-radius:12px;background:#fff;color:var(--teal);display:grid;place-items:center;font-size:23px;font-weight:800}.brand{font-weight:800;letter-spacing:.5px}.brand small{display:block;color:#b9d5e8;font-size:12px;font-weight:400;letter-spacing:0}.wrap{max-width:1100px;margin:28px auto;padding:0 16px}.hero{background:linear-gradient(120deg,#071d3b,#12466b);color:#fff;border-radius:20px;padding:28px;box-shadow:var(--shadow)}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.15;margin:0 0 9px}.hero p{color:#d4e4ef;max-width:650px;margin:0}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.chip{background:#ffffff18;border:1px solid #ffffff35;padding:7px 11px;border-radius:30px;font-size:12px}.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:22px;margin-top:18px;box-shadow:0 5px 18px rgba(7,29,59,.035)}.panel h2{font-size:20px;margin:0 0 5px}.sub{color:var(--muted);font-size:14px;margin:0 0 18px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field label{display:block;font-weight:700;font-size:13px;margin-bottom:7px}.field input,.field select{width:100%;padding:12px 13px;border:1px solid #cbd7e1;border-radius:10px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:var(--teal);box-shadow:0 0 0 3px #087f8c18}.year-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0}.year{border:1px solid var(--line);border-radius:12px;padding:13px 8px;text-align:center;background:#fff;color:var(--ink);font-weight:700}.year span{display:block;color:var(--muted);font-size:11px;font-weight:400}.year.active{background:#e8f7f7;border:2px solid var(--teal);color:#075c65}.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:700}.primary{background:var(--teal);color:#fff}.primary:hover{background:#066b76}.secondary{background:#eaf0f5;color:var(--navy)}.danger{background:#fff0ee;color:var(--bad)}.btn:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.notice{background:#eef8fa;border-left:4px solid var(--teal);padding:12px 14px;border-radius:8px;color:#24515a;font-size:13px;margin-top:15px}.hidden{display:none!important}.exam-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.timer{background:#fff4df;color:#805600;border:1px solid #f0d59d;padding:9px 13px;border-radius:10px;font-weight:800;font-variant-numeric:tabular-nums}.progress{height:8px;background:#e7edf2;border-radius:10px;overflow:hidden;margin:15px 0}.progress>div{height:100%;background:var(--teal);width:0;transition:width .2s}.qmeta{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}.question{font-size:19px;font-weight:700;margin:17px 0}.options{display:grid;gap:10px}.option{border:1px solid var(--line);border-radius:11px;padding:13px;display:flex;gap:11px;align-items:flex-start;cursor:pointer;background:#fff}.option:hover{border-color:var(--teal);background:#f7fcfc}.option.selected{border:2px solid var(--teal);background:#eaf8f8;padding:12px}.letter{width:27px;height:27px;flex:0 0 27px;border-radius:50%;display:grid;place-items:center;background:#edf2f6;font-weight:700;font-size:12px}.option.selected .letter{background:var(--teal);color:#fff}.exam-bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:20px}.palette{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}.qdot{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:12px}.qdot.done{background:#dff3e8;border-color:#9bd5b5}.qdot.current{outline:2px solid var(--teal);outline-offset:1px}.qdot.flag{border-color:var(--gold);background:#fff6df}.result{text-align:center;padding:12px}.score{font-size:54px;font-weight:800;color:var(--teal);line-height:1.1}.resultstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}.stat{background:#f4f8fa;border-radius:12px;padding:14px}.stat b{display:block;font-size:22px}.review-item{border-top:1px solid var(--line);padding:15px 0}.correct{color:var(--good);font-weight:700}.incorrect{color:var(--bad);font-weight:700}.footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 10px}.osce-card{border:1px solid var(--line);border-radius:12px;padding:15px;margin:12px 0}.osce-card h3{margin:0 0 7px;font-size:16px}.osce-card ul{margin:8px 0 0;padding-left:20px;color:#455468;font-size:14px}.small{font-size:12px;color:var(--muted)}@media(max-width:650px){.wrap{margin:16px auto}.hero{padding:22px}.panel{padding:17px}.grid{grid-template-columns:1fr}.year-grid{grid-template-columns:repeat(3,1fr)}.resultstats{grid-template-columns:1fr}.question{font-size:17px}.topbar{padding:13px 15px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topinner"><div class="logo">G</div><div class="brand">G NURSE RESEARCH HUB<small>Nursing Examination Platform</small></div></div></header>
+<main class="wrap">
+<section class="hero">
+<h1>Test your nursing knowledge.</h1>
+<p>Practise, assess your understanding and strengthen your clinical knowledge with nursing examinations from Year 1 to Year 5.</p>
+<div class="chips"><span class="chip">CBT practice</span><span class="chip">OSCE practice</span><span class="chip">Instant results</span><span class="chip">Mobile friendly</span></div>
+</section>
+
+<section class="panel" id="setup">
+<h2>Start an examination</h2><p class="sub">No account or registration is required. Enter a name if you want it printed on your result.</p>
+<div class="grid">
+<div class="field"><label for="candidateName">Candidate name (optional)</label><input id="candidateName" maxlength="80" placeholder="Enter your name"></div>
+<div class="field"><label for="examType">Examination type</label><select id="examType"><option value="CBT">CBT — Multiple-choice test</option><option value="OSCE">OSCE — Clinical skills practice</option></select></div>
+</div>
+<h3 style="font-size:15px;margin:20px 0 8px">Select academic year</h3>
+<div class="year-grid" id="yearGrid">
+<button class="year active" data-year="1">Year 1<span>Foundation</span></button><button class="year" data-year="2">Year 2<span>Intermediate</span></button><button class="year" data-year="3">Year 3<span>Clinical</span></button><button class="year" data-year="4">Year 4<span>Advanced</span></button><button class="year" data-year="5">Year 5<span>Professional</span></button>
+</div>
+<div class="field"><label for="subjectSelect">Select subject</label><select id="subjectSelect"></select></div>
+<div class="grid" style="margin-top:14px" id="cbtSettings">
+<div class="field"><label for="questionCount">Number of questions</label><select id="questionCount"><option value="5">5 questions — quick practice</option><option value="10" selected>10 questions</option><option value="20">20 questions</option><option value="30">30 questions</option><option value="50">50 questions</option></select></div>
+<div class="field"><label for="duration">Time allowed</label><select id="duration"><option value="10">10 minutes</option><option value="20" selected>20 minutes</option><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option></select></div>
+</div>
+<div class="notice" id="subjectNotice">Question availability depends on the question bank supplied for the selected subject. This starter page includes sample questions and a working framework for adding more subjects and question-bank pages.</div>
+<div class="actions"><button class="btn primary" id="startBtn">Start examination</button><button class="btn secondary" id="instructionsBtn">Examination instructions</button></div>
+</section>
+
+<section class="panel hidden" id="instructions">
+<h2>Examination instructions</h2><ul><li>Read each question carefully before choosing an answer.</li><li>Select one answer for each CBT question.</li><li>Use the question number buttons to move between questions.</li><li>You may flag a question to return to it later.</li><li>Your examination submits automatically when the timer reaches zero.</li><li>Results are shown on this device after submission. This GitHub-only version does not securely store results on a central server.</li></ul><button class="btn secondary" id="closeInstructions">Close</button></section>
+
+<section class="panel hidden" id="examPanel">
+<div class="exam-head"><div><div class="small" id="examLabel">YEAR 1 • CBT</div><h2 id="subjectHeading">Examination</h2><div class="small" id="candidateLabel"></div></div><div class="timer" id="timer">20:00</div></div>
+<div class="progress"><div id="progressBar"></div></div>
+<div class="qmeta"><span id="questionCountLabel">Question 1 of 10</span><span id="answeredLabel">0 answered</span></div>
+<div class="question" id="questionText"></div>
+<div class="options" id="options"></div>
+<div class="exam-bottom"><button class="btn secondary" id="prevBtn">← Previous</button><div class="actions" style="margin:0"><button class="btn secondary" id="flagBtn">☆ Flag question</button><button class="btn primary" id="nextBtn">Next →</button></div></div>
+<div class="small" style="margin-top:18px;font-weight:700">QUESTION NAVIGATION</div><div class="palette" id="palette"></div>
+<div class="actions"><button class="btn danger" id="submitBtn">Submit examination</button></div>
+</section>
+
+<section class="panel hidden" id="oscePanel">
+<div class="exam-head"><div><div class="small" id="osceLabel">YEAR 1 • OSCE PRACTICE</div><h2 id="osceHeading">Clinical skills stations</h2></div><button class="btn secondary" id="backToSetup">Back</button></div>
+<p class="sub">Use these station briefs to practise the sequence, communication and safety checks expected in a clinical assessment. They are practice guides, not an official institutional marking scheme.</p>
+<div id="osceStations"></div>
+</section>
+
+<section class="panel hidden" id="resultPanel">
+<div class="result"><div class="small">EXAMINATION COMPLETED</div><h2 style="margin:8px 0">Your result</h2><div class="score" id="scoreValue">0%</div><div id="resultMessage"></div>
+<div class="resultstats"><div class="stat"><b id="correctValue">0</b><span class="small">Correct</span></div><div class="stat"><b id="wrongValue">0</b><span class="small">Incorrect</span></div><div class="stat"><b id="totalValue">0</b><span class="small">Total questions</span></div></div>
+<div class="actions" style="justify-content:center"><button class="btn primary" id="reviewBtn">Review answers</button><button class="btn secondary" id="printBtn">Print result</button><button class="btn secondary" id="newTestBtn">New examination</button></div></div>
+<div id="reviewArea" class="hidden"><h2 style="margin-top:20px">Answer review</h2><div id="reviewList"></div></div>
+</section>
+</main>
+<footer class="footer">G Nurse Research Hub · Nursing education and practice</footer>
+<script>
+"use strict";
+
+/* SUBJECT DIRECTORY — expandable by adding subjects here. */
+const SUBJECTS = {
+  1:["Fundamentals of Nursing","Anatomy","Physiology","Biochemistry","Microbiology","Psychology","Sociology","Nutrition and Dietetics","Introduction to Nursing Practice","Communication in Nursing"],
+  2:["Medical-Surgical Nursing I","Pharmacology","Pathology","Parasitology","Medical Microbiology","Community Health Nursing I","Maternal and Child Health I","Nursing Research"],
+  3:["Medical-Surgical Nursing II","Maternal and Child Health II","Community Health Nursing II","Mental Health and Psychiatric Nursing","Clinical Pharmacology","Epidemiology","Health Assessment"],
+  4:["Advanced Medical-Surgical Nursing","Critical Care Nursing","Emergency and Disaster Nursing","Perioperative Nursing","Leadership and Management in Nursing","Teaching and Learning in Nursing","Research Methods"],
+  5:["Advanced Nursing Practice","Nursing Administration","Community Health Nursing III","Midwifery and Reproductive Health","Nursing Ethics and Law","Public Health Nursing","Professional Practice and Preparation"]
+};
+
+/* SAMPLE QUESTIONS — add more objects to the relevant subject array.
+   Each question requires: question, options (4 choices), answer (zero-based index), explanation. */
+const QUESTION_BANK = {
+  "Fundamentals of Nursing":[
+    {question:"Which action is most important before providing direct care to a patient?",options:["Prepare the bed","Perform hand hygiene","Open the patient's file","Adjust the room lighting"],answer:1,explanation:"Hand hygiene is a fundamental infection-prevention measure before patient contact."},
+    {question:"The primary purpose of the nursing process is to:",options:["Replace clinical judgement","Provide an organized approach to individualized care","Reduce communication with patients","Make all patients receive identical care"],answer:1,explanation:"The nursing process organizes assessment, diagnosis, planning, implementation and evaluation of individualized care."},
+    {question:"Which position is commonly used to facilitate breathing in a conscious patient with difficulty breathing?",options:["Prone","High Fowler's","Trendelenburg","Flat supine"],answer:1,explanation:"High Fowler's positioning can promote chest expansion and ease breathing."},
+    {question:"A patient's identity should be confirmed:",options:["Only at admission","Before medication or a procedure","Only when the patient is unconscious","After care has been completed"],answer:1,explanation:"Use approved identifiers before care, medication administration and procedures."},
+    {question:"Which is an example of objective data?",options:["Patient says, 'I feel dizzy'","Patient reports pain","Temperature of 38.5°C measured by the nurse","Patient says they feel weak"],answer:2,explanation:"Objective data are observable or measurable findings."},
+    {question:"The most appropriate first response to a patient who reports pain is to:",options:["Ignore it if the patient is smiling","Assess the pain and its characteristics","Give any available analgesic","Tell the patient pain is expected"],answer:1,explanation:"Pain should be assessed systematically before planning appropriate interventions."},
+    {question:"Which practice helps prevent the spread of infection?",options:["Recapping used needles routinely","Reusing disposable gloves","Using standard precautions","Sharing personal protective equipment between patients"],answer:2,explanation:"Standard precautions are applied to all patients according to the anticipated exposure risk."},
+    {question:"Which ethical principle supports a patient's right to make informed decisions?",options:["Autonomy","Justice","Fidelity","Non-maleficence"],answer:0,explanation:"Autonomy recognizes the patient's right to make informed choices."},
+    {question:"A pressure injury is most directly associated with:",options:["Prolonged pressure and tissue deformation","Excessive talking","Bright room lighting","Frequent handwashing"],answer:0,explanation:"Sustained pressure and shear can impair tissue perfusion and cause injury."},
+    {question:"Which documentation is most appropriate?",options:["Patient was difficult","Patient seems careless","Patient states, 'I feel nauseated'","Normal as usual"],answer:2,explanation:"Record objective, accurate and relevant information, including the patient's own words when appropriate."}
+  ],
+  "Anatomy":[
+    {question:"Which anatomical plane divides the body into right and left portions?",options:["Frontal","Transverse","Sagittal","Oblique"],answer:2,explanation:"The sagittal plane divides the body into right and left portions."},
+    {question:"Which organ is primarily responsible for pumping blood through the circulation?",options:["Liver","Heart","Lung","Kidney"],answer:1,explanation:"The heart pumps blood through the pulmonary and systemic circulations."},
+    {question:"The functional unit of the kidney is the:",options:["Neuron","Nephron","Alveolus","Osteon"],answer:1,explanation:"The nephron is the structural and functional unit of the kidney."},
+    {question:"Which structure connects muscle to bone?",options:["Ligament","Tendon","Cartilage","Fascia"],answer:1,explanation:"Tendons connect muscles to bones."},
+    {question:"The largest organ of the human body is the:",options:["Liver","Brain","Skin","Lung"],answer:2,explanation:"The skin is the largest organ by surface area and weight."}
+  ],
+  "Physiology":[
+    {question:"The normal resting adult heart rate is commonly:",options:["20–40 beats/min","60–100 beats/min","110–150 beats/min","150–200 beats/min"],answer:1,explanation:"A commonly accepted resting adult range is 60–100 beats per minute."},
+    {question:"Gas exchange in the lungs occurs mainly in the:",options:["Trachea","Bronchi","Alveoli","Larynx"],answer:2,explanation:"Alveoli provide the thin surface for oxygen and carbon dioxide exchange."},
+    {question:"Insulin is secreted by the:",options:["Alpha cells of the pancreas","Beta cells of the pancreas","Thyroid gland","Adrenal cortex"],answer:1,explanation:"Pancreatic beta cells secrete insulin."},
+    {question:"The main function of red blood cells is to:",options:["Produce antibodies","Transport oxygen","Form bile","Digest proteins"],answer:1,explanation:"Haemoglobin in red blood cells transports oxygen."}
+  ],
+  "Pharmacology":[
+    {question:"The term 'contraindication' refers to:",options:["A reason a medicine should not be used","The colour of a medicine","The cost of a medicine","The time a medicine expires"],answer:0,explanation:"A contraindication is a condition or factor that makes a treatment inadvisable or unsafe."},
+    {question:"Which route delivers a medicine directly into a vein?",options:["Oral","Intramuscular","Intravenous","Subcutaneous"],answer:2,explanation:"Intravenous administration delivers medication into a vein."},
+    {question:"Before administering a medication, the nurse should first:",options:["Assume the prescription is correct","Verify the prescription and patient identifiers","Ask another patient","Document it as given"],answer:1,explanation:"Verify the medication order, patient and relevant safety checks before administration."}
+  ],
+  "Medical-Surgical Nursing I":[
+    {question:"Which finding is commonly associated with hypoglycaemia?",options:["Sweating and tremor","Dry skin only","Slow wound healing only","Increased urination only"],answer:0,explanation:"Sweating, tremor, hunger and confusion can occur with low blood glucose."},
+    {question:"A priority assessment for a patient with suspected shock is:",options:["Hair colour","Airway, breathing and circulation","Food preference","Usual bedtime"],answer:1,explanation:"Initial assessment prioritizes airway, breathing and circulation."},
+    {question:"Which observation is important when monitoring a patient receiving oxygen therapy?",options:["Oxygen saturation and respiratory status","Shoe size","Hair texture","Handwriting"],answer:0,explanation:"Monitor oxygenation, respiratory effort and the prescribed oxygen delivery."}
+  ],
+  "Microbiology":[
+    {question:"Which of the following is a bacterial structure that may help some bacteria resist harsh conditions?",options:["Endospore","Alveolus","Neuron","Platelet"],answer:0,explanation:"Some bacteria form endospores that resist adverse environmental conditions."},
+    {question:"Sterilization is the process that:",options:["Removes visible dirt only","Destroys or removes all forms of microbial life, including spores","Reduces odour","Kills only viruses"],answer:1,explanation:"Sterilization aims to eliminate all forms of microbial life, including bacterial spores."}
+  ],
+  "Nutrition and Dietetics":[
+    {question:"Which nutrient is the body's major immediate source of energy?",options:["Carbohydrate","Vitamin C","Water","Mineral salts"],answer:0,explanation:"Carbohydrates are a major energy source."},
+    {question:"Which vitamin is important for normal blood clotting?",options:["Vitamin A","Vitamin K","Vitamin C","Vitamin B1"],answer:1,explanation:"Vitamin K is required for synthesis of several clotting factors."}
+  ],
+  "Community Health Nursing I":[
+    {question:"The primary focus of primary health care is:",options:["Only specialist hospital treatment","Accessible essential health care for individuals and communities","Surgery for all illnesses","Treatment after complications only"],answer:1,explanation:"Primary health care emphasizes accessible, essential, community-oriented care."}
+  ],
+  "Mental Health and Psychiatric Nursing":[
+    {question:"When communicating with a distressed patient, the nurse should:",options:["Use active listening and calm, clear communication","Argue with the patient","Make promises that cannot be kept","Ignore expressed concerns"],answer:0,explanation:"Therapeutic communication includes active listening, empathy and clear boundaries."}
+  ],
+  "Maternal and Child Health I":[
+    {question:"A key purpose of antenatal care is to:",options:["Identify risks and support the health of the pregnant woman and fetus","Replace skilled birth attendance","Guarantee that complications cannot occur","Avoid health education"],answer:0,explanation:"Antenatal care supports health promotion, screening and early identification of complications."}
+  ],
+  "Nursing Research":[
+    {question:"A research question should be:",options:["Clear and focused","Impossible to investigate","Unrelated to the study aim","Changed after every participant"],answer:0,explanation:"A clear, focused question guides the design and conduct of a study."}
+  ]
+};
+
+const OSCE_BANK = {
+  1:[
+    {title:"Hand hygiene and infection prevention",tasks:["Introduce yourself and explain the procedure.","Perform hand hygiene using the appropriate technique.","Identify moments when hand hygiene is required.","Dispose of waste safely and maintain the clean environment."]},
+    {title:"Vital signs assessment",tasks:["Identify the patient and explain the assessment.","Measure temperature, pulse, respirations and blood pressure correctly.","Record findings with units and time.","Recognize and report abnormal findings."]},
+    {title:"Patient communication and bed making",tasks:["Maintain privacy, dignity and patient safety.","Communicate clearly and obtain cooperation.","Demonstrate safe bed-making principles.","Ensure comfort and leave the environment tidy."]}
+  ],
+  2:[
+    {title:"Medication administration safety",tasks:["Check the prescription and patient identity.","Apply medication rights and allergy checks.","Explain the medicine and route to the patient.","Document administration and monitor response."]},
+    {title:"Wound assessment and dressing",tasks:["Explain the procedure and obtain consent.","Use appropriate aseptic technique.","Assess and describe the wound.","Apply dressing and document findings."]}
+  ],
+  3:[
+    {title:"Adult patient assessment",tasks:["Introduce yourself and obtain relevant history.","Assess general appearance and vital signs.","Perform a focused system assessment.","Summarize findings and escalate concerns."]},
+    {title:"Maternal assessment",tasks:["Establish rapport and confirm relevant history.","Explain the assessment and maintain privacy.","Demonstrate appropriate antenatal assessment steps.","Document findings and identify danger signs."]}
+  ],
+  4:[
+    {title:"Emergency initial assessment",tasks:["Assess scene safety and responsiveness.","Prioritize airway, breathing and circulation.","Call for appropriate help and communicate findings.","Reassess and document interventions."]},
+    {title:"Perioperative nursing preparation",tasks:["Verify patient identity, procedure and consent status.","Complete relevant preoperative checks.","Maintain infection prevention and patient safety.","Provide clear handover and documentation."]}
+  ],
+  5:[
+    {title:"Clinical leadership and handover",tasks:["Organize and prioritize patient-care needs.","Deliver a structured, accurate handover.","Identify risks and escalate appropriately.","Demonstrate professional accountability."]},
+    {title:"Complex patient care planning",tasks:["Assess the patient's priority needs.","Develop individualized, evidence-informed goals.","Prioritize safe nursing interventions.","Evaluate outcomes and revise the plan."]}
+  ]
+};
+
+const $ = id => document.getElementById(id);
+let selectedYear=1, questions=[], answers=[], flags=[], current=0, remaining=1200, timerId=null, lastResult=null;
+const sections=["setup","instructions","examPanel","oscePanel","resultPanel"];
+function showOnly(id){sections.forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo({top:0,behavior:"smooth"});}
+function fillSubjects(){const select=$("subjectSelect");select.innerHTML="";(SUBJECTS[selectedYear]||[]).forEach(s=>{const o=document.createElement("option");o.value=s;o.textContent=s;select.appendChild(o);});}
+document.querySelectorAll(".year").forEach(b=>b.addEventListener("click",()=>{selectedYear=Number(b.dataset.year);document.querySelectorAll(".year").forEach(x=>x.classList.toggle("active",x===b));fillSubjects();}));
+fillSubjects();
+$("examType").addEventListener("change",()=>{$("cbtSettings").classList.toggle("hidden",$("examType").value==="OSCE");});
+$("instructionsBtn").onclick=()=>{ $("instructions").classList.remove("hidden"); $("instructions").scrollIntoView({behavior:"smooth"});};
+$("closeInstructions").onclick=()=>{$("instructions").classList.add("hidden");};
+function shuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
+function startExam(){
+ const subject=$("subjectSelect").value, type=$("examType").value, name=$("candidateName").value.trim();
+ if(type==="OSCE"){startOSCE(subject);return;}
+ const source=QUESTION_BANK[subject]||[];
+ if(!source.length){alert("There are no CBT questions loaded for "+subject+" yet. Choose another subject with available questions, or add a question bank for this subject.");return;}
+ const count=Math.min(Number($("questionCount").value),source.length);
+ questions=shuffle(source).slice(0,count);answers=Array(questions.length).fill(null);flags=Array(questions.length).fill(false);current=0;remaining=Number($("duration").value)*60;
+ $("examLabel").textContent=`YEAR ${selectedYear} • CBT`;$("subjectHeading").textContent=subject;$("candidateLabel").textContent=name?`Candidate: ${name}`:"Practice examination";
+ showOnly("examPanel");renderQuestion();updateTimer();clearInterval(timerId);timerId=setInterval(()=>{remaining--;updateTimer();if(remaining<=0){clearInterval(timerId);submitExam(true);}},1000);
+}
+$("startBtn").onclick=startExam;
+function updateTimer(){const m=Math.floor(remaining/60),s=remaining%60;$("timer").textContent=`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;$("timer").style.color=remaining<=60?"#b42318":"";}
+function renderQuestion(){
+ const q=questions[current];$("questionCountLabel").textContent=`Question ${current+1} of ${questions.length}`;$("answeredLabel").textContent=`${answers.filter(x=>x!==null).length} answered`;$("progressBar").style.width=`${((current+1)/questions.length)*100}%`;$("questionText").textContent=q.question;
+ const letters=["A","B","C","D"];$("options").innerHTML="";
+ q.options.forEach((opt,i)=>{const el=document.createElement("div");el.className="option"+(answers[current]===i?" selected":"");const letter=document.createElement("span");letter.className="letter";letter.textContent=letters[i]||String(i+1);const text=document.createElement("span");text.textContent=opt;el.append(letter,text);el.onclick=()=>{answers[current]=i;renderQuestion();};$("options").appendChild(el);});
+ $("prevBtn").disabled=current===0;$("nextBtn").textContent=current===questions.length-1?"Finish review →":"Next →";$("flagBtn").textContent=flags[current]?"★ Flagged":"☆ Flag question";
+ $("palette").innerHTML="";questions.forEach((_,i)=>{const b=document.createElement("button");b.className="qdot"+(answers[i]!==null?" done":"")+(i===current?" current":"")+(flags[i]?" flag":"");b.textContent=i+1;b.title=`Question ${i+1}`;b.onclick=()=>{current=i;renderQuestion();};$("palette").appendChild(b);});
+}
+$("prevBtn").onclick=()=>{if(current>0){current--;renderQuestion();}};
+$("nextBtn").onclick=()=>{if(current<questions.length-1){current++;renderQuestion();}else if(confirm("You have reached the last question. Submit this examination?"))submitExam(false);};
+$("flagBtn").onclick=()=>{flags[current]=!flags[current];renderQuestion();};
+$("submitBtn").onclick=()=>{const unanswered=answers.filter(a=>a===null).length;const msg=unanswered?`You have ${unanswered} unanswered question(s). Submit anyway?`:"Submit your examination now?";if(confirm(msg))submitExam(false);};
+function submitExam(auto){
+ clearInterval(timerId);let correct=0;questions.forEach((q,i)=>{if(answers[i]===q.answer)correct++;});const total=questions.length,pct=Math.round(correct/total*100);
+ lastResult={correct,total,pct,answers:[...answers],questions:[...questions],year:selectedYear,subject:$("subjectSelect").value,name:$("candidateName").value.trim(),auto};
+ $("scoreValue").textContent=pct+"%";$("correctValue").textContent=correct;$("wrongValue").textContent=total-correct;$("totalValue").textContent=total;
+ $("resultMessage").textContent=pct>=70?"Good work. Keep strengthening your knowledge.":pct>=50?"Fair attempt. Review the explanations and practise again.":"Keep practising. Review the topics and try again.";
+ $("reviewArea").classList.add("hidden");$("reviewList").innerHTML="";showOnly("resultPanel");
+}
+$("reviewBtn").onclick=()=>{const area=$("reviewArea");area.classList.toggle("hidden");if(!area.classList.contains("hidden")){const list=$("reviewList");list.innerHTML="";lastResult.questions.forEach((q,i)=>{const item=document.createElement("div");item.className="review-item";const h=document.createElement("b");h.textContent=`${i+1}. ${q.question}`;const your=document.createElement("p");your.textContent="Your answer: "+(lastResult.answers[i]===null?"Not answered":q.options[lastResult.answers[i]]);your.className=lastResult.answers[i]===q.answer?"correct":"incorrect";const right=document.createElement("p");right.textContent="Correct answer: "+q.options[q.answer];right.className="correct";const exp=document.createElement("p");exp.textContent=q.explanation||"";exp.className="small";item.append(h,your,right,exp);list.appendChild(item);});}};
+$("printBtn").onclick=()=>window.print();
+$("newTestBtn").onclick=()=>{clearInterval(timerId);showOnly("setup");};
+function startOSCE(subject){$("osceLabel").textContent=`YEAR ${selectedYear} • OSCE PRACTICE`;$("osceHeading").textContent=subject+" — Clinical skills";const stations=OSCE_BANK[selectedYear]||[];const root=$("osceStations");root.innerHTML="";if(!stations.length){root.textContent="OSCE practice stations have not yet been added for this year."; }stations.forEach((st,i)=>{const card=document.createElement("div");card.className="osce-card";const h=document.createElement("h3");h.textContent=`Station ${i+1}: ${st.title}`;const ul=document.createElement("ul");st.tasks.forEach(t=>{const li=document.createElement("li");li.textContent=t;ul.appendChild(li);});card.append(h,ul);root.appendChild(card);});showOnly("oscePanel");}
+$("backToSetup").onclick=()=>showOnly("setup");
+</script>
+</body>
+</html>
