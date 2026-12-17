@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Savings | Member Portal</title>
+<style>
+:root{--navy:#10243a;--blue:#1769aa;--bg:#f3f6fa;--line:#e2e8f0;--muted:#64748b;--green:#138a52}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#172334;font-family:Arial,Helvetica,sans-serif}
+header{background:var(--navy);color:white;padding:24px 18px}header>div,main{max-width:900px;margin:auto}h1{font-size:23px;margin:0 0 6px}header p{margin:0;color:#cbd5e1;font-size:13px}
+main{padding:20px 16px}.notice{background:#fff8e6;border:1px solid #f2d28b;padding:13px;border-radius:10px;font-size:13px;line-height:1.5;margin-bottom:16px}
+.panel,.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px;box-shadow:0 2px 8px #0f172a08}
+.panel h2{font-size:17px;margin:0 0 13px}.login{max-width:500px;margin:22px auto}.login p{font-size:13px;color:var(--muted);line-height:1.5}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px}input{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;font:inherit}
+button{border:0;border-radius:8px;padding:11px 14px;background:var(--blue);color:#fff;font-weight:700;cursor:pointer}button.secondary{background:#e8eef5;color:#203247}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}
+.stat small{color:var(--muted)}.stat strong{display:block;font-size:22px;margin-top:8px}
+.memberline{font-size:13px;color:var(--muted);line-height:1.7}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line)}th{font-size:11px;color:var(--muted);text-transform:uppercase}
+.empty{text-align:center;color:var(--muted);padding:22px}.hidden{display:none!important}footer{text-align:center;padding:25px;color:var(--muted);font-size:11px}
+@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}.stat strong{font-size:19px}}
+@media print{header,.notice,.login,.actions,footer{display:none!important}body{background:white}main{padding:0}.panel,.stat{box-shadow:none}}
+</style>
+</head>
+<body>
+<header><div><h1>My Savings Portal</h1><p>View your personal savings statement and monthly contributions</p></div></header>
+<main>
+<div class="notice"><strong>How this member page works:</strong> This GitHub-only version does not connect to the administrator's browser or a shared database. The administrator must provide you with your individual statement JSON file. Do not upload or share the administrator's full backup.</div>
+<section class="panel login" id="importPanel">
+<h2>Open your savings statement</h2>
+<p>Choose the individual statement file supplied by your savings administrator. Your statement will be displayed on this device.</p>
+<label for="statementFile">Your statement file (.json)</label>
+<input id="statementFile" type="file" accept=".json,application/json">
+<div class="actions"><button id="loadBtn">View my statement</button></div>
+<p id="error" style="color:#b93832" role="alert"></p>
+</section>
+<section id="dashboard" class="hidden">
+<div class="panel">
+<h2 id="memberName">Member statement</h2>
+<div class="memberline" id="memberMeta"></div>
+<div class="actions"><button id="printBtn">Print statement</button><button class="secondary" id="changeBtn">Open another statement</button></div>
+</div>
+<div class="stats">
+<div class="stat"><small>Total savings</small><strong id="total">₦0.00</strong></div>
+<div class="stat"><small>Payments recorded</small><strong id="count">0</strong></div>
+<div class="stat"><small>Months contributed</small><strong id="months">0</strong></div>
+</div>
+<div class="panel" style="margin-bottom:15px">
+<h2>Monthly breakdown</h2><div class="tablewrap"><table><thead><tr><th>Month</th><th>Payments</th><th>Total saved</th></tr></thead><tbody id="monthlyRows"></tbody></table></div>
+</div>
+<div class="panel">
+<h2>Payment history</h2><div class="tablewrap"><table><thead><tr><th>Payment date</th><th>Savings month</th><th>Reference / note</th><th>Amount</th></tr></thead><tbody id="paymentRows"></tbody></table></div>
+</div>
+</section>
+</main>
+<footer>Member Savings Portal</footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const money=n=>'₦'+Number(n||0).toLocaleString('en-NG',{minimumFractionDigits:2,maximumFractionDigits:2});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let current=null;
+$('loadBtn').addEventListener('click',async()=>{
+ $('error').textContent='';
+ const file=$('statementFile').files[0];
+ if(!file){$('error').textContent='Please choose your individual statement file.';return;}
+ try{
+  const raw=JSON.parse(await file.text());
+  // Expected format: {member:{name,code,phone}, payments:[{amount,date,month,ref,note}]}
+  if(!raw||!raw.member||typeof raw.member.name!=='string'||!Array.isArray(raw.payments))throw new Error('format');
+  const member=raw.member;
+  const payments=raw.payments;
+  if(payments.some(p=>!Number.isFinite(Number(p.amount))||Number(p.amount)<0||typeof p.date!=='string'||typeof p.month!=='string'))throw new Error('records');
+  current={member,payments};
+  render();
+ }catch(e){$('error').textContent='This is not a valid individual member statement file. Please ask the administrator for your personal statement export.';}
+});
+function render(){
+ const m=current.member,ps=current.payments.slice().sort((a,b)=>b.date.localeCompare(a.date));
+ $('memberName').textContent=m.name+' — Savings statement';
+ $('memberMeta').textContent='Member ID: '+(m.code||'Not provided')+' · Phone: '+(m.phone||'Not provided');
+ $('total').textContent=money(ps.reduce((s,p)=>s+Number(p.amount),0));
+ $('count').textContent=ps.length;
+ const groups={};ps.forEach(p=>{const k=p.month;groups[k]??={count:0,total:0};groups[k].count++;groups[k].total+=Number(p.amount);});
+ const keys=Object.keys(groups).sort().reverse();$('months').textContent=keys.length;
+ $('monthlyRows').innerHTML=keys.length?keys.map(k=>`<tr><td>${esc(k)}</td><td>${groups[k].count}</td><td><strong>${money(groups[k].total)}</strong></td></tr>`).join(''):'<tr><td colspan="3" class="empty">No contributions recorded.</td></tr>';
+ $('paymentRows').innerHTML=ps.length?ps.map(p=>`<tr><td>${esc(p.date)}</td><td>${esc(p.month)}</td><td>${esc(p.ref||p.note||'—')}</td><td>${money(p.amount)}</td></tr>`).join(''):'<tr><td colspan="4" class="empty">No payment history.</td></tr>';
+ $('importPanel').classList.add('hidden');$('dashboard').classList.remove('hidden');window.scrollTo(0,0);
+}
+$('printBtn').onclick=()=>window.print();
+$('changeBtn').onclick=()=>{$('dashboard').classList.add('hidden');$('importPanel').classList.remove('hidden');$('statementFile').value='';current=null;};
+</script>
+</body>
+</html>
