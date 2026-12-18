@@ -1,0 +1,769 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pharmacology | G Nurse Research Hub</title>
+
+<meta name="description" content="Pharmacology learning resources, drug classifications, mechanisms of action and nursing pharmacology articles.">
+
+<style>
+:root {
+    --primary: #087f8c;
+    --secondary: #07562f;
+    --light: #f2f8f8;
+    --white: #ffffff;
+    --text: #243b40;
+    --muted: #62777a;
+    --border: #dce9e8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.65;
+}
+
+/* HEADER */
+
+.page-header {
+    background: linear-gradient(130deg, #07562f, #087f8c);
+    color: white;
+    text-align: center;
+    padding: 42px 18px;
+}
+
+.page-header h1 {
+    font-size: clamp(26px, 5vw, 38px);
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    max-width: 720px;
+    margin: auto;
+    font-size: 15px;
+    color: #e4ffff;
+}
+
+.header-label {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 94%;
+    max-width: 1150px;
+    margin: 30px auto;
+}
+
+/* INTRODUCTION */
+
+.intro-box {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    margin-bottom: 25px;
+}
+
+.intro-box h2 {
+    color: var(--secondary);
+    margin-bottom: 7px;
+    font-size: 21px;
+}
+
+.intro-box p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* SEARCH AND FILTER */
+
+.search-area {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.search-area input,
+.search-area select {
+    flex: 1;
+    min-width: 200px;
+    padding: 13px;
+    border: 1px solid #cbdcda;
+    border-radius: 8px;
+    background: white;
+    font-size: 15px;
+    outline-color: var(--primary);
+}
+
+/* SECTION */
+
+.section-title {
+    color: var(--secondary);
+    font-size: 21px;
+    margin: 32px 0 15px;
+    padding-left: 12px;
+    border-left: 5px solid var(--primary);
+}
+
+/* ARTICLE GRID */
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 18px;
+}
+
+/* ARTICLE CARD */
+
+.unit-card {
+    background: white;
+    padding: 21px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.035);
+    display: flex;
+    flex-direction: column;
+    transition: 0.25s ease;
+}
+
+.unit-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+    box-shadow: 0 7px 20px rgba(0,0,0,0.08);
+}
+
+.unit-number {
+    display: inline-block;
+    background: #e2f3f2;
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 11px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    width: fit-content;
+}
+
+.unit-card h3 {
+    color: #075f68;
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+/* AUTHOR */
+
+.author-mini {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 13px;
+}
+
+.author-photo {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #d9eeee;
+}
+
+.author-mini strong {
+    color: var(--secondary);
+}
+
+/* DESCRIPTION */
+
+.unit-card p {
+    font-size: 14px;
+    color: #586d70;
+    margin-bottom: 18px;
+}
+
+/* READ BUTTON */
+
+.read-btn {
+    display: inline-block;
+    margin-top: auto;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 11px 16px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.read-btn:hover {
+    background: var(--secondary);
+}
+
+/* RESULTS */
+
+.results-info {
+    color: var(--muted);
+    font-size: 13px;
+    margin: -17px 0 20px;
+}
+
+.no-results {
+    display: none;
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    color: var(--muted);
+    margin: 20px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #063e2b;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+    font-size: 13px;
+    margin-top: 45px;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    .page-header {
+        padding: 32px 15px;
+    }
+
+    .container {
+        width: 93%;
+        margin-top: 18px;
+    }
+
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .unit-card {
+        padding: 18px;
+    }
+
+    .search-area {
+        flex-direction: column;
+    }
+
+    .search-area input,
+    .search-area select {
+        width: 100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="page-header">
+
+    <div class="header-label">
+        G Nurse Research Hub
+    </div>
+
+    <h1>PHARMACOLOGY</h1>
+
+    <p>
+        Comprehensive pharmacology learning resources covering
+        drug classifications, mechanisms of action, therapeutic
+        uses, adverse effects and nursing responsibilities.
+    </p>
+
+</header>
+
+
+<main class="container">
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro-box">
+
+        <h2>Pharmacology Articles</h2>
+
+        <p>
+            Explore the pharmacological principles and major
+            drug classifications required for nursing education.
+            Select an article to read its complete publication.
+        </p>
+
+    </section>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-area">
+
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search pharmacology articles..."
+            aria-label="Search articles"
+        >
+
+        <select id="categoryFilter" aria-label="Filter articles">
+
+            <option value="all">All Categories</option>
+
+            <option value="general">General Pharmacology</option>
+
+            <option value="autonomic">Autonomic Pharmacology</option>
+
+            <option value="cardiovascular">Cardiovascular and Renal</option>
+
+            <option value="blood">Blood and Inflammation</option>
+
+            <option value="cns">Central Nervous System</option>
+
+            <option value="smooth">Smooth Muscle Pharmacology</option>
+
+        </select>
+
+    </div>
+
+    <div class="results-info" id="resultsInfo">
+        Showing 6 pharmacology articles
+    </div>
+
+
+    <!-- GENERAL PHARMACOLOGY -->
+
+    <section class="article-section" data-category="general">
+
+        <h2 class="section-title">General Pharmacology</h2>
+
+        <div class="article-grid">
+
+            <!-- BASIC PRINCIPLES -->
+
+            <article class="unit-card"
+            data-search="basic principles pharmacology introduction drug absorption distribution metabolism excretion pharmacokinetics pharmacodynamics">
+
+                <span class="unit-number">ARTICLE 01</span>
+
+                <h3>Basic Principles of Pharmacology</h3>
+
+                <div class="author-mini">
+
+                    <img src="author.jpg"
+                    alt="Chollom Godfrey Choji"
+                    class="author-photo">
+
+                    <span>By <strong>Chollom Godfrey Choji</strong></span>
+
+                </div>
+
+                <p>
+                    Comprehensive study of the fundamental principles
+                    of pharmacology, including drug absorption,
+                    distribution, metabolism, excretion, mechanisms
+                    of drug action, drug receptors, dose-response
+                    relationships and factors affecting drug response.
+                </p>
+
+                <a class="read-btn"
+                href="basic-principles-1-pharmacology.html">
+                    Read Article
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- AUTONOMIC PHARMACOLOGY -->
+
+    <section class="article-section" data-category="autonomic">
+
+        <h2 class="section-title">Autonomic Pharmacology</h2>
+
+        <div class="article-grid">
+
+            <article class="unit-card"
+            data-search="autonomic drugs sympathetic parasympathetic cholinergic adrenergic receptors agonists antagonists">
+
+                <span class="unit-number">ARTICLE 02</span>
+
+                <h3>Autonomic Drugs</h3>
+
+                <div class="author-mini">
+
+                    <img src="author.jpg"
+                    alt="Chollom Godfrey Choji"
+                    class="author-photo">
+
+                    <span>By <strong>Chollom Godfrey Choji</strong></span>
+
+                </div>
+
+                <p>
+                    Study of drugs acting on the autonomic nervous
+                    system, including cholinergic and anticholinergic
+                    agents, adrenergic agonists, adrenergic antagonists,
+                    receptor mechanisms, therapeutic applications
+                    and adverse drug reactions.
+                </p>
+
+                <a class="read-btn"
+                href="autonomic-drugs-pharmacology.html">
+                    Read Article
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CARDIOVASCULAR AND RENAL -->
+
+    <section class="article-section" data-category="cardiovascular">
+
+        <h2 class="section-title">Cardiovascular and Renal Pharmacology</h2>
+
+        <div class="article-grid">
+
+            <article class="unit-card"
+            data-search="cardiovascular renal drugs heart antihypertensive diuretics antianginal antiarrhythmic heart failure">
+
+                <span class="unit-number">ARTICLE 03</span>
+
+                <h3>Cardiovascular and Renal Drugs</h3>
+
+                <div class="author-mini">
+
+                    <img src="author.jpg"
+                    alt="Chollom Godfrey Choji"
+                    class="author-photo">
+
+                    <span>By <strong>Chollom Godfrey Choji</strong></span>
+
+                </div>
+
+                <p>
+                    Comprehensive study of drugs affecting the
+                    cardiovascular and renal systems, including
+                    antihypertensives, diuretics, antianginal drugs,
+                    antiarrhythmics, cardiac glycosides and drugs
+                    used in the management of heart failure.
+                </p>
+
+                <a class="read-btn"
+                href="cardiovascular-renal-drugs.html">
+                    Read Article
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- BLOOD AND INFLAMMATION -->
+
+    <section class="article-section" data-category="blood">
+
+        <h2 class="section-title">Blood, Inflammation and Gout</h2>
+
+        <div class="article-grid">
+
+            <article class="unit-card"
+            data-search="drugs blood inflammation gout anticoagulants antiplatelets thrombolytics anaemia anti inflammatory NSAIDs uric acid">
+
+                <span class="unit-number">ARTICLE 04</span>
+
+                <h3>Drugs Affecting Blood, Inflammation and Gout</h3>
+
+                <div class="author-mini">
+
+                    <img src="author.jpg"
+                    alt="Chollom Godfrey Choji"
+                    class="author-photo">
+
+                    <span>By <strong>Chollom Godfrey Choji</strong></span>
+
+                </div>
+
+                <p>
+                    Study of drugs affecting blood and inflammatory
+                    processes, including anticoagulants, antiplatelet
+                    agents, thrombolytics, haematinics, non-steroidal
+                    anti-inflammatory drugs, corticosteroids and
+                    medicines used in gout management.
+                </p>
+
+                <a class="read-btn"
+                href="drugs-blood-inflammation-gout.html">
+                    Read Article
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CNS DRUGS -->
+
+    <section class="article-section" data-category="cns">
+
+        <h2 class="section-title">Central Nervous System Pharmacology</h2>
+
+        <div class="article-grid">
+
+            <article class="unit-card"
+            data-search="central nervous system CNS drugs analgesics opioids anaesthetics sedatives antidepressants antipsychotics anticonvulsants">
+
+                <span class="unit-number">ARTICLE 05</span>
+
+                <h3>Drugs Acting on the Central Nervous System</h3>
+
+                <div class="author-mini">
+
+                    <img src="author.jpg"
+                    alt="Chollom Godfrey Choji"
+                    class="author-photo">
+
+                    <span>By <strong>Chollom Godfrey Choji</strong></span>
+
+                </div>
+
+                <p>
+                    Comprehensive study of drugs acting on the
+                    central nervous system, including analgesics,
+                    opioids, general and local anaesthetics,
+                    sedatives, hypnotics, anticonvulsants,
+                    antidepressants and antipsychotic drugs.
+                </p>
+
+                <a class="read-btn"
+                href="drugs-that-act-in-central-nervous-system.html">
+                    Read Article
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- SMOOTH MUSCLE -->
+
+    <section class="article-section" data-category="smooth">
+
+        <h2 class="section-title">Smooth Muscle Pharmacology</h2>
+
+        <div class="article-grid">
+
+            <article class="unit-card"
+            data-search="smooth muscle drugs bronchodilators vasodilators vasoconstrictors uterine drugs gastrointestinal smooth muscle">
+
+                <span class="unit-number">ARTICLE 06</span>
+
+                <h3>Drugs with Important Actions on Smooth Muscle</h3>
+
+                <div class="author-mini">
+
+                    <img src="author.jpg"
+                    alt="Chollom Godfrey Choji"
+                    class="author-photo">
+
+                    <span>By <strong>Chollom Godfrey Choji</strong></span>
+
+                </div>
+
+                <p>
+                    Study of drugs affecting smooth muscle activity,
+                    including vasodilators, vasoconstrictors,
+                    bronchodilators, uterine stimulants, uterine
+                    relaxants and medicines acting on gastrointestinal
+                    and other smooth muscle tissues.
+                </p>
+
+                <a class="read-btn"
+                href="drugs-with-important-actions-on-smooth-muscle.html">
+                    Read Article
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- NO RESULTS -->
+
+    <div class="no-results" id="noResults">
+
+        <h3>No Article Found</h3>
+
+        <p>
+            Try another search term or select a different category.
+        </p>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p><strong>G Nurse Research Hub</strong></p>
+
+    <p>
+        Pharmacology Learning and Research Resources
+    </p>
+
+    <p>
+        © <span id="currentYear"></span> G Nurse Research Hub.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// GET ELEMENTS
+
+const searchInput = document.getElementById("searchInput");
+
+const categoryFilter = document.getElementById("categoryFilter");
+
+const articleCards = document.querySelectorAll(".unit-card");
+
+const articleSections = document.querySelectorAll(".article-section");
+
+const noResults = document.getElementById("noResults");
+
+const resultsInfo = document.getElementById("resultsInfo");
+
+
+// SEARCH AND FILTER FUNCTION
+
+function filterArticles() {
+
+    const searchValue = searchInput.value.toLowerCase().trim();
+
+    const selectedCategory = categoryFilter.value;
+
+    let visibleCount = 0;
+
+    articleSections.forEach(section => {
+
+        const sectionCategory = section.dataset.category;
+
+        const categoryMatches =
+            selectedCategory === "all" ||
+            selectedCategory === sectionCategory;
+
+        const cards = section.querySelectorAll(".unit-card");
+
+        let sectionVisible = false;
+
+        cards.forEach(card => {
+
+            const searchableText = (
+                card.innerText + " " +
+                card.dataset.search
+            ).toLowerCase();
+
+            const searchMatches =
+                searchableText.includes(searchValue);
+
+            const showCard = categoryMatches && searchMatches;
+
+            card.style.display = showCard ? "flex" : "none";
+
+            if (showCard) {
+
+                visibleCount++;
+
+                sectionVisible = true;
+
+            }
+
+        });
+
+        section.style.display = sectionVisible ? "block" : "none";
+
+    });
+
+
+    // RESULTS MESSAGE
+
+    resultsInfo.textContent =
+        "Showing " + visibleCount +
+        " of " + articleCards.length +
+        " pharmacology articles";
+
+
+    // NO RESULTS
+
+    noResults.style.display =
+        visibleCount === 0 ? "block" : "none";
+
+}
+
+
+// EVENT LISTENERS
+
+searchInput.addEventListener("input", filterArticles);
+
+categoryFilter.addEventListener("change", filterArticles);
+
+
+// AUTOMATIC YEAR
+
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
