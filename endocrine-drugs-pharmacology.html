@@ -1,0 +1,1192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Endocrine pharmacology study notes based on Basic and Clinical Pharmacology and Katzung and Trevor's Pharmacology.">
+<title>Endocrine Drugs | G Nurse Research Hub</title>
+
+<style>
+:root {
+  --teal:#087f8c;
+  --green:#07562f;
+  --ink:#18313b;
+  --line:#d7e3e5;
+  --pale:#eaf5f5;
+}
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  background:#f2f6f7;
+  color:var(--ink);
+  font:16px/1.68 Arial,Helvetica,sans-serif;
+}
+
+header {
+  background:linear-gradient(120deg,#07562f,#087f8c);
+  color:white;
+  padding:30px 18px;
+  text-align:center;
+}
+
+header h1 {
+  margin:14px auto 8px;
+  max-width:950px;
+  font-size:clamp(1.7rem,4vw,2.5rem);
+  line-height:1.2;
+}
+
+header p {
+  margin:6px auto;
+  max-width:850px;
+}
+
+.author-photo {
+  width:82px;
+  height:82px;
+  object-fit:cover;
+  border-radius:50%;
+  border:3px solid white;
+}
+
+.author-name { font-weight:bold; }
+
+main {
+  max-width:1050px;
+  margin:24px auto;
+  padding:0 14px;
+}
+
+.actions {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:18px;
+}
+
+button {
+  border:0;
+  border-radius:7px;
+  background:var(--teal);
+  color:white;
+  padding:11px 17px;
+  font-weight:bold;
+  font-size:15px;
+  cursor:pointer;
+}
+
+button:hover { background:var(--green); }
+
+.toc, article {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:22px;
+  margin-bottom:20px;
+  box-shadow:0 3px 14px #16343b0b;
+}
+
+.toc ol {
+  columns:2;
+  column-gap:35px;
+  padding-left:22px;
+}
+
+.toc li {
+  break-inside:avoid;
+  margin:5px 0;
+}
+
+a { color:#076d78; }
+
+h2 {
+  color:var(--green);
+  border-bottom:2px solid var(--pale);
+  padding-bottom:7px;
+  margin-top:32px;
+}
+
+h3 {
+  color:#08717b;
+  margin-top:23px;
+}
+
+h4 {
+  margin-bottom:4px;
+  color:#234c54;
+}
+
+table {
+  border-collapse:collapse;
+  width:100%;
+  margin:14px 0;
+  font-size:.94rem;
+}
+
+th,td {
+  border:1px solid var(--line);
+  padding:9px;
+  text-align:left;
+  vertical-align:top;
+}
+
+th {
+  background:#e8f3f3;
+  color:#124b51;
+}
+
+.note {
+  background:#eef7f3;
+  border-left:4px solid var(--green);
+  padding:12px 15px;
+  margin:14px 0;
+}
+
+.small {
+  font-size:.9rem;
+  color:#50666b;
+}
+
+footer {
+  text-align:center;
+  padding:20px;
+  color:#52666a;
+}
+
+@media(max-width:650px) {
+  main { padding:0 9px; }
+  .toc,article { padding:15px; }
+  .toc ol { columns:1; }
+  table {
+    display:block;
+    overflow-x:auto;
+  }
+  th,td { min-width:135px; }
+}
+
+@media print {
+  body {
+    background:white;
+    color:black;
+    font-size:11pt;
+  }
+
+  header {
+    background:white !important;
+    color:black;
+    padding:8px;
+    border-bottom:2px solid #333;
+  }
+
+  .author-photo,.actions,.toc {
+    display:none !important;
+  }
+
+  main {
+    max-width:none;
+    margin:0;
+    padding:0;
+  }
+
+  article {
+    border:0;
+    box-shadow:none;
+    padding:0;
+  }
+
+  h2,h3 { break-after:avoid; }
+
+  table,ul,ol { break-inside:avoid; }
+
+  a {
+    color:black;
+    text-decoration:none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="author.jpg" alt="Chollom Godfrey Choji" class="author-photo">
+
+<h1>ENDOCRINE DRUGS</h1>
+
+<p>Integrated Pharmacology Study Notes</p>
+
+<p class="author-name">Chollom Godfrey Choji</p>
+
+<p>
+Primary textbook: <em>Basic and Clinical Pharmacology</em>,
+14th Edition. Supplementary textbook:
+<em>Katzung and Trevor’s Pharmacology: Examination and Board Review</em>.
+</p>
+</header>
+
+<main>
+
+<div class="actions">
+<button type="button" onclick="printArticle()">Print Article</button>
+<button type="button" onclick="shareArticle()">Share Article</button>
+</div>
+
+<nav class="toc">
+<h2>Contents</h2>
+<ol>
+<li><a href="#principles">Principles of Endocrine Pharmacology</a></li>
+<li><a href="#pituitary">Hypothalamic and Pituitary Hormones</a></li>
+<li><a href="#thyroid">Thyroid Drugs</a></li>
+<li><a href="#adrenal">Adrenal Corticosteroids and Antagonists</a></li>
+<li><a href="#diabetes">Insulin and Diabetes Drugs</a></li>
+<li><a href="#reproductive">Reproductive Hormones</a></li>
+<li><a href="#calcium">Calcium, Vitamin D and Bone Drugs</a></li>
+<li><a href="#summary">High-Yield Comparisons</a></li>
+</ol>
+</nav>
+
+<article id="article-content">
+
+<h2 id="principles">1. Principles of Endocrine Pharmacology</h2>
+
+<p>
+The endocrine system coordinates growth, metabolism, reproduction,
+adaptation and internal homeostasis through hormones released into
+the circulation. Endocrine drugs are used mainly to replace deficient
+hormones, suppress excessive hormone action, modify hormone synthesis
+or release, or block hormone receptors.
+</p>
+
+<p>
+Hormone action depends on the hormone reaching its target and binding
+to an appropriate receptor. Peptide and protein hormones generally act
+at cell-surface receptors, while steroid and thyroid hormones act mainly
+through intracellular receptors that alter gene expression.
+</p>
+
+<p>
+Feedback regulation, particularly negative feedback, controls hormone
+secretion. A change in hormone concentration may therefore influence
+the release of hormones from the hypothalamus, pituitary gland or
+peripheral endocrine glands.
+</p>
+
+<div class="note">
+<strong>Important principle:</strong>
+The effect of a drug may depend on how it is administered.
+GnRH given in pulses stimulates gonadotropin release, whereas
+continuous administration of long-acting GnRH agonists down-regulates
+pituitary GnRH receptors and suppresses LH and FSH secretion.
+</div>
+
+
+<h2 id="pituitary">2. Hypothalamic and Pituitary Hormones</h2>
+
+<p>
+The hypothalamus regulates the anterior pituitary through releasing
+and inhibiting hormones. The anterior pituitary produces growth
+hormone (GH), prolactin, thyroid-stimulating hormone (TSH),
+adrenocorticotropic hormone (ACTH), follicle-stimulating hormone
+(FSH) and luteinizing hormone (LH).
+</p>
+
+<p>
+The posterior pituitary releases vasopressin (antidiuretic hormone,
+ADH) and oxytocin. These hormones are synthesized in the hypothalamus
+and transported to the posterior pituitary for storage and release.
+</p>
+
+<h3>Major pituitary hormones and drugs</h3>
+
+<table>
+<tr>
+<th>Hormone</th>
+<th>Main action</th>
+<th>Important drugs and uses</th>
+</tr>
+
+<tr>
+<td>Growth hormone</td>
+<td>Promotes body growth and influences protein, lipid and carbohydrate metabolism.</td>
+<td>Somatropin replaces GH. Mecasermin replaces IGF-1. Pegvisomant blocks GH receptors in acromegaly.</td>
+</tr>
+
+<tr>
+<td>Prolactin</td>
+<td>Promotes milk production.</td>
+<td>Bromocriptine and cabergoline are dopamine agonists used in hyperprolactinaemia.</td>
+</tr>
+
+<tr>
+<td>GnRH</td>
+<td>Regulates pituitary release of LH and FSH.</td>
+<td>Gonadorelin, leuprolide and ganirelix are used in selected reproductive and endocrine conditions.</td>
+</tr>
+
+<tr>
+<td>ADH</td>
+<td>Promotes renal water reabsorption.</td>
+<td>Desmopressin treats central diabetes insipidus. Vasopressin is used in selected shock conditions. Vaptans block vasopressin receptors.</td>
+</tr>
+
+<tr>
+<td>Oxytocin</td>
+<td>Stimulates uterine contraction and milk ejection.</td>
+<td>Oxytocin is used for labour induction and control of postpartum bleeding. Atosiban blocks oxytocin receptors.</td>
+</tr>
+</table>
+
+<h3>Growth hormone drugs</h3>
+
+<ul>
+<li><strong>Somatropin:</strong> recombinant human growth hormone. It is used in documented GH deficiency and selected disorders associated with impaired growth.</li>
+
+<li><strong>Mecasermin:</strong> recombinant insulin-like growth factor-1 (IGF-1). It is used in selected severe primary IGF-1 deficiency conditions.</li>
+
+<li><strong>Pegvisomant:</strong> a GH-receptor antagonist used in acromegaly to reduce the effects of excessive GH.</li>
+
+<li><strong>Octreotide:</strong> a somatostatin analogue that inhibits GH and several gastrointestinal hormones. It is used in acromegaly and selected hormone-secreting tumours.</li>
+</ul>
+
+<p>
+Important adverse effects of growth hormone treatment include fluid
+retention, joint or muscle discomfort, glucose intolerance and
+intracranial hypertension. Mecasermin may cause hypoglycaemia.
+</p>
+
+<h3>Drugs affecting prolactin</h3>
+
+<p>
+Dopamine normally inhibits prolactin secretion through D2 receptors.
+Dopamine agonists therefore reduce prolactin production.
+</p>
+
+<ul>
+<li><strong>Bromocriptine:</strong> a dopamine D2 receptor agonist used in hyperprolactinaemia.</li>
+<li><strong>Cabergoline:</strong> a longer-acting dopamine agonist also used to reduce prolactin secretion.</li>
+</ul>
+
+<h3>GnRH drugs and gonadotropins</h3>
+
+<p>
+GnRH stimulates the release of FSH and LH when secreted in pulses.
+Continuous exposure to GnRH agonists initially stimulates the pituitary
+but subsequently suppresses gonadotropin secretion through receptor
+down-regulation.
+</p>
+
+<ul>
+<li><strong>Gonadorelin:</strong> synthetic GnRH, used in selected diagnostic and infertility applications.</li>
+<li><strong>Leuprolide:</strong> a long-acting GnRH agonist used to suppress gonadal function in selected conditions.</li>
+<li><strong>Ganirelix:</strong> a GnRH receptor antagonist that rapidly suppresses LH and FSH release.</li>
+<li><strong>Menotropins:</strong> preparations containing FSH and LH activity, used in fertility treatment.</li>
+<li><strong>Follitropin:</strong> recombinant FSH used to stimulate ovarian follicular development.</li>
+<li><strong>Human chorionic gonadotropin (hCG):</strong> acts through LH receptors and is used in selected fertility regimens.</li>
+</ul>
+
+<p>
+Gonadotropin treatment requires monitoring because ovarian
+hyperstimulation and multiple pregnancy may occur.
+</p>
+
+<h3>Posterior pituitary drugs</h3>
+
+<p><strong>Vasopressin and desmopressin</strong></p>
+
+<p>
+Vasopressin acts through V1 receptors to produce vasoconstriction
+and V2 receptors to increase water reabsorption in the kidneys.
+Desmopressin has stronger antidiuretic activity and less
+vasopressor activity.
+</p>
+
+<ul>
+<li>Desmopressin is used in central diabetes insipidus.</li>
+<li>Desmopressin is also used in selected bleeding disorders.</li>
+<li>Vasopressin is used in selected vasodilatory shock conditions.</li>
+<li>Excessive antidiuretic activity can cause water retention and hyponatraemia.</li>
+</ul>
+
+<p><strong>Oxytocin</strong></p>
+
+<p>
+Oxytocin stimulates uterine smooth muscle contraction and milk
+ejection. It is used to induce or augment labour and control
+postpartum uterine bleeding. Excessive uterine stimulation can
+cause uterine hyperstimulation and fetal complications.
+</p>
+
+
+<h2 id="thyroid">3. Thyroid Drugs</h2>
+
+<p>
+The thyroid gland produces thyroxine (T4) and triiodothyronine (T3).
+These hormones regulate metabolic activity, growth and development.
+TSH from the anterior pituitary stimulates thyroid hormone synthesis
+and release.
+</p>
+
+<p>
+Thyroid drugs are divided into replacement drugs for hypothyroidism
+and agents that reduce thyroid hormone synthesis, release or action
+in hyperthyroidism.
+</p>
+
+<h3>Thyroid hormone replacement</h3>
+
+<ul>
+<li><strong>Levothyroxine (T4):</strong> the standard drug for hypothyroidism. It is converted in peripheral tissues to T3.</li>
+<li><strong>Liothyronine (T3):</strong> the active thyroid hormone. It acts more rapidly and has a shorter duration of action than levothyroxine.</li>
+</ul>
+
+<p>
+Levothyroxine should be taken consistently, usually on an empty
+stomach. Iron and calcium preparations may reduce its absorption
+and should be separated from its administration.
+</p>
+
+<p>
+Excessive thyroid hormone replacement may cause palpitations,
+tremor, heat intolerance, weight loss and other manifestations
+of thyrotoxicosis.
+</p>
+
+<h3>Drugs used in hyperthyroidism</h3>
+
+<table>
+<tr>
+<th>Drug</th>
+<th>Mechanism and uses</th>
+<th>Important adverse effects</th>
+</tr>
+
+<tr>
+<td>Methimazole</td>
+<td>Inhibits thyroid peroxidase, reducing thyroid hormone synthesis.</td>
+<td>Rash, joint symptoms and rare agranulocytosis or liver injury.</td>
+</tr>
+
+<tr>
+<td>Carbimazole</td>
+<td>Converted to methimazole and inhibits thyroid hormone synthesis.</td>
+<td>Similar adverse effects to methimazole.</td>
+</tr>
+
+<tr>
+<td>Propylthiouracil (PTU)</td>
+<td>Inhibits thyroid peroxidase and reduces peripheral conversion of T4 to T3.</td>
+<td>Serious hepatotoxicity and agranulocytosis.</td>
+</tr>
+
+<tr>
+<td>Iodide</td>
+<td>High doses temporarily inhibit thyroid hormone release and reduce thyroid gland vascularity.</td>
+<td>Used for selected short-term indications; timing is important in thyroid storm.</td>
+</tr>
+
+<tr>
+<td>Radioactive iodine (I-131)</td>
+<td>Concentrates in thyroid tissue and destroys hormone-producing cells.</td>
+<td>May cause permanent hypothyroidism. Contraindicated in pregnancy and breastfeeding.</td>
+</tr>
+
+<tr>
+<td>Beta blockers</td>
+<td>Control tremor, tachycardia and other adrenergic symptoms.</td>
+<td>Provide symptomatic control rather than definitive inhibition of hormone synthesis.</td>
+</tr>
+</table>
+
+<h3>Thioamides</h3>
+
+<p>
+Methimazole, carbimazole and PTU belong to the thioamide group.
+They inhibit thyroid peroxidase, preventing oxidation of iodide,
+organification and coupling reactions required for thyroid
+hormone synthesis.
+</p>
+
+<p>
+PTU additionally inhibits peripheral conversion of T4 to T3.
+It may be selected in thyroid storm and certain early-pregnancy
+situations.
+</p>
+
+<div class="note">
+<strong>Important safety point:</strong>
+Fever or sore throat in a patient taking a thioamide may indicate
+agranulocytosis. Urgent clinical assessment and blood count are
+required. PTU also carries a risk of serious liver injury.
+</div>
+
+<h3>Thyroid storm</h3>
+
+<p>
+Thyroid storm is a severe manifestation of thyrotoxicosis.
+Treatment involves control of adrenergic symptoms, inhibition
+of thyroid hormone synthesis, inhibition of hormone release
+and supportive treatment.
+</p>
+
+<p>
+A thioamide is administered before iodide so that iodide does
+not provide substrate for additional thyroid hormone synthesis.
+Glucocorticoids may also be used in severe cases.
+</p>
+
+
+<h2 id="adrenal">4. Adrenal Corticosteroids and Antagonists</h2>
+
+<p>
+The adrenal cortex produces glucocorticoids, mineralocorticoids
+and adrenal androgens.
+</p>
+
+<p>
+Cortisol is the principal glucocorticoid. It influences carbohydrate,
+protein and fat metabolism and has anti-inflammatory and
+immunosuppressive effects.
+</p>
+
+<p>
+Aldosterone is the principal mineralocorticoid. It promotes sodium
+retention and increases potassium and hydrogen ion excretion.
+</p>
+
+<h3>Glucocorticoid preparations</h3>
+
+<table>
+<tr>
+<th>Drug</th>
+<th>General characteristics</th>
+</tr>
+
+<tr>
+<td>Hydrocortisone</td>
+<td>Short-acting; has both glucocorticoid and mineralocorticoid activity.</td>
+</tr>
+
+<tr>
+<td>Prednisone / Prednisolone</td>
+<td>Intermediate-acting; widely used for anti-inflammatory and immunosuppressive treatment.</td>
+</tr>
+
+<tr>
+<td>Methylprednisolone</td>
+<td>Intermediate-acting, with relatively low mineralocorticoid activity.</td>
+</tr>
+
+<tr>
+<td>Dexamethasone</td>
+<td>Long-acting and potent, with minimal mineralocorticoid activity.</td>
+</tr>
+
+<tr>
+<td>Betamethasone</td>
+<td>Long-acting and potent, with minimal mineralocorticoid activity.</td>
+</tr>
+
+<tr>
+<td>Fludrocortisone</td>
+<td>Strong mineralocorticoid activity; used for mineralocorticoid replacement.</td>
+</tr>
+</table>
+
+<h3>Uses of glucocorticoids</h3>
+
+<ul>
+<li>Replacement treatment in adrenal insufficiency.</li>
+<li>Suppression of inflammatory reactions.</li>
+<li>Management of selected allergic and autoimmune disorders.</li>
+<li>Immunosuppression in selected conditions.</li>
+<li>Treatment of selected endocrine and haematological disorders.</li>
+</ul>
+
+<h3>Adverse effects of prolonged glucocorticoid use</h3>
+
+<ul>
+<li>Suppression of the hypothalamic-pituitary-adrenal axis.</li>
+<li>Cushingoid appearance and weight gain.</li>
+<li>Hyperglycaemia and possible worsening of diabetes.</li>
+<li>Hypertension and fluid retention.</li>
+<li>Potassium loss.</li>
+<li>Osteoporosis and increased fracture risk.</li>
+<li>Muscle wasting and weakness.</li>
+<li>Thin skin and delayed wound healing.</li>
+<li>Increased susceptibility to infection.</li>
+<li>Mood changes, cataracts and glaucoma.</li>
+</ul>
+
+<div class="note">
+<strong>Important:</strong>
+Long-term systemic glucocorticoids should not be stopped abruptly.
+Gradual dose reduction may be necessary because the body's
+natural cortisol production can be suppressed during treatment.
+</div>
+
+<h3>Drugs that reduce corticosteroid synthesis or action</h3>
+
+<table>
+<tr>
+<th>Drug</th>
+<th>Action / clinical application</th>
+</tr>
+
+<tr>
+<td>Ketoconazole</td>
+<td>Inhibits steroid synthesis at several enzyme steps; used in selected cases of Cushing syndrome.</td>
+</tr>
+
+<tr>
+<td>Metyrapone</td>
+<td>Inhibits 11β-hydroxylase and reduces cortisol synthesis.</td>
+</tr>
+
+<tr>
+<td>Osilodrostat</td>
+<td>Inhibits 11β-hydroxylase and reduces cortisol production.</td>
+</tr>
+
+<tr>
+<td>Mitotane</td>
+<td>Adrenocortical cytotoxic drug used in selected adrenal cortical carcinoma cases.</td>
+</tr>
+
+<tr>
+<td>Mifepristone</td>
+<td>Blocks glucocorticoid receptors; used in selected patients with Cushing syndrome and associated hyperglycaemia.</td>
+</tr>
+
+<tr>
+<td>Spironolactone</td>
+<td>Blocks mineralocorticoid receptors and also has antiandrogen activity.</td>
+</tr>
+
+<tr>
+<td>Eplerenone</td>
+<td>Selective mineralocorticoid-receptor antagonist.</td>
+</tr>
+</table>
+
+<h3>Adrenal insufficiency</h3>
+
+<p>
+Primary adrenal insufficiency may require glucocorticoid replacement
+and mineralocorticoid replacement with fludrocortisone when
+aldosterone is deficient.
+</p>
+
+<p>
+Secondary adrenal insufficiency generally requires glucocorticoid
+replacement because aldosterone secretion is usually preserved.
+Adrenal crisis is an emergency requiring prompt parenteral
+hydrocortisone and fluid and electrolyte support.
+</p>
+
+
+<h2 id="diabetes">5. Insulin and Drugs Used in Diabetes Mellitus</h2>
+
+<p>
+Insulin is produced by pancreatic beta cells. It promotes glucose
+uptake and storage and suppresses hepatic glucose production.
+Insulin deficiency or impaired insulin action results in
+hyperglycaemia.
+</p>
+
+<h3>Insulin preparations</h3>
+
+<table>
+<tr>
+<th>Class</th>
+<th>Examples</th>
+<th>Main role</th>
+</tr>
+
+<tr>
+<td>Rapid-acting</td>
+<td>Lispro, Aspart, Glulisine</td>
+<td>Meal-time and correction insulin.</td>
+</tr>
+
+<tr>
+<td>Short-acting</td>
+<td>Regular insulin</td>
+<td>Meal-time insulin; also used intravenously in DKA.</td>
+</tr>
+
+<tr>
+<td>Intermediate-acting</td>
+<td>NPH insulin</td>
+<td>Provides intermediate basal coverage.</td>
+</tr>
+
+<tr>
+<td>Long-acting</td>
+<td>Glargine, Detemir</td>
+<td>Provides basal insulin coverage.</td>
+</tr>
+
+<tr>
+<td>Ultra-long-acting</td>
+<td>Degludec</td>
+<td>Provides prolonged basal insulin coverage.</td>
+</tr>
+</table>
+
+<p>
+Insulin is essential in type 1 diabetes and may also be required
+in type 2 diabetes when other treatment is inadequate or during
+particular clinical situations.
+</p>
+
+<h3>Adverse effects of insulin</h3>
+
+<ul>
+<li>Hypoglycaemia.</li>
+<li>Weight gain.</li>
+<li>Injection-site reactions.</li>
+<li>Lipodystrophy at repeatedly used injection sites.</li>
+</ul>
+
+<p>
+Injection sites should be rotated. Meal-time insulin must be
+matched appropriately to food intake.
+</p>
+
+<h3>Non-insulin antidiabetic drugs</h3>
+
+<table>
+<tr>
+<th>Drug class</th>
+<th>Examples</th>
+<th>Mechanism</th>
+<th>Important adverse effects</th>
+</tr>
+
+<tr>
+<td>Biguanides</td>
+<td>Metformin</td>
+<td>Reduces hepatic glucose production and improves insulin sensitivity.</td>
+<td>Gastrointestinal symptoms, vitamin B12 deficiency and rare lactic acidosis in susceptible patients.</td>
+</tr>
+
+<tr>
+<td>Sulfonylureas</td>
+<td>Glibenclamide, Glipizide, Glimepiride</td>
+<td>Stimulate insulin secretion from pancreatic beta cells.</td>
+<td>Hypoglycaemia and weight gain.</td>
+</tr>
+
+<tr>
+<td>Meglitinides</td>
+<td>Repaglinide, Nateglinide</td>
+<td>Short-acting stimulation of insulin secretion around meals.</td>
+<td>Hypoglycaemia.</td>
+</tr>
+
+<tr>
+<td>Thiazolidinediones</td>
+<td>Pioglitazone</td>
+<td>Activate PPAR-gamma and improve insulin sensitivity.</td>
+<td>Fluid retention, weight gain, fractures and worsening heart failure risk.</td>
+</tr>
+
+<tr>
+<td>Alpha-glucosidase inhibitors</td>
+<td>Acarbose</td>
+<td>Delay intestinal carbohydrate digestion and absorption.</td>
+<td>Flatulence, diarrhoea and abdominal discomfort.</td>
+</tr>
+<tr>
+<td>DPP-4 inhibitors</td>
+<td>Sitagliptin, Linagliptin</td>
+<td>Increase incretin activity and enhance glucose-dependent insulin secretion.</td>
+<td>Generally low hypoglycaemia risk when used alone; possible joint symptoms and rare pancreatitis.</td>
+</tr>
+
+<tr>
+<td>GLP-1 receptor agonists</td>
+<td>Exenatide, Liraglutide, Semaglutide</td>
+<td>Increase glucose-dependent insulin release, suppress glucagon and slow gastric emptying.</td>
+<td>Gastrointestinal symptoms and possible pancreatitis concern.</td>
+</tr>
+<tr>
+<td>SGLT2 inhibitors</td>
+<td>Dapagliflozin, Empagliflozin, Canagliflozin</td>
+<td>Reduce renal glucose reabsorption and increase urinary glucose excretion.</td>
+<td>Genital fungal infections, volume depletion and risk of ketoacidosis.</td>
+</tr>
+</table>
+
+<h3>Other glucose-lowering drugs</h3>
+
+<p>
+<strong>Pramlintide</strong> is an amylin analogue. It slows gastric
+emptying, suppresses glucagon secretion and promotes satiety.
+It may be used as an adjunct to insulin in selected patients.
+</p>
+
+<h3>Acute complications of diabetes</h3>
+
+<p><strong>Hypoglycaemia</strong></p>
+
+<p>
+Hypoglycaemia occurs when blood glucose falls below the level
+required for normal body function. Manifestations include sweating,
+tremor, hunger, palpitations, confusion, seizures and unconsciousness.
+</p>
+
+<p>
+A conscious patient who can swallow may receive oral glucose.
+Severe hypoglycaemia may require glucagon or intravenous glucose
+according to the clinical setting.
+</p>
+
+<p><strong>Diabetic ketoacidosis (DKA)</strong></p>
+
+<p>
+DKA results from severe insulin deficiency, leading to increased
+glucose production, ketone formation, metabolic acidosis and
+dehydration.
+</p>
+
+<p>
+Management includes fluid replacement, insulin, potassium and
+electrolyte monitoring, and treatment of the precipitating cause.
+</p>
+<p><strong>Hyperosmolar hyperglycaemic state (HHS)</strong></p>
+
+<p>
+HHS is characterized by severe hyperglycaemia, dehydration and
+increased plasma osmolality. Significant ketosis and acidosis are
+usually less prominent than in DKA.
+</p>
+
+<p>
+Management involves careful fluid and electrolyte replacement,
+insulin when indicated, and treatment of the underlying cause.
+</p>
+
+
+<h2 id="reproductive">6. Reproductive Hormones and Antagonists</h2>
+
+<p>
+Sex hormones regulate reproductive development and function.
+Reproductive endocrine drugs are used in hormone replacement,
+contraception, infertility treatment and selected hormone-dependent
+diseases.
+</p>
+
+<h3>Estrogens</h3>
+<p>
+Estrogens are responsible for the development and maintenance
+of female reproductive characteristics and influence the
+endometrium, bones and other tissues.
+</p>
+
+<p>
+Examples include estradiol and ethinyl estradiol.
+They are used in selected hormone-replacement regimens and
+combined hormonal contraceptives.
+</p>
+
+<p>
+Adverse effects and risks include nausea, breast tenderness
+and thromboembolism. Estrogen exposure may stimulate the
+endometrium when not adequately opposed by progestin in
+patients with a uterus.
+</p>
+
+<h3>Progestins</h3>
+
+<p>
+Progesterone prepares and maintains the endometrium for
+pregnancy and influences reproductive function.
+</p>
+<p>
+Examples include progesterone, medroxyprogesterone and
+levonorgestrel. Progestins are used in contraception,
+menstrual disorders and combination hormone therapy.
+</p>
+
+<h3>Combined hormonal contraceptives</h3>
+
+<p>
+Combined contraceptives contain estrogen and progestin.
+They suppress ovulation mainly by inhibiting pituitary
+gonadotropin secretion. They also alter cervical mucus
+and the endometrium.
+</p>
+
+<p>
+Estrogen-containing contraceptives are unsuitable for some
+patients with important thromboembolic risk factors.
+</p>
+
+<h3>Androgens</h3>
+
+<p>
+Testosterone is the principal male sex hormone. It supports
+male reproductive development, sexual function and secondary
+sexual characteristics.
+</p>
+<p>
+Testosterone preparations are used in confirmed male
+hypogonadism. Potential adverse effects include acne,
+oedema, erythrocytosis, suppression of sperm production
+and prostate-related concerns.
+</p>
+
+<h3>Antiandrogens</h3>
+
+<table>
+<tr>
+<th>Drug</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>Flutamide</td>
+<td>Blocks androgen receptors.</td>
+</tr>
+
+<tr>
+<td>Bicalutamide</td>
+<td>Blocks androgen receptors and is used in prostate cancer.</td>
+</tr>
+
+<tr>
+<td>Enzalutamide</td>
+<td>Inhibits androgen-receptor signalling.</td>
+</tr>
+
+<tr>
+<td>Finasteride</td>
+<td>Inhibits 5-alpha-reductase and reduces conversion of testosterone to dihydrotestosterone.</td>
+</tr>
+
+<tr>
+<td>Dutasteride</td>
+<td>Inhibits 5-alpha-reductase and reduces dihydrotestosterone formation.</td>
+</tr>
+</table>
+
+<h3>Selective estrogen receptor modulators</h3>
+
+<ul>
+<li><strong>Tamoxifen:</strong> acts as an estrogen antagonist in breast tissue and is used in hormone-responsive breast cancer. It may increase thromboembolic and endometrial risks.</li>
+
+<li><strong>Raloxifene:</strong> has estrogen-agonist effects in bone and antagonist effects in breast and uterine tissues. It is used in selected postmenopausal osteoporosis settings.</li>
+</ul>
+
+<h3>Aromatase inhibitors</h3>
+
+<p>
+Anastrozole, letrozole and exemestane inhibit aromatase,
+the enzyme responsible for conversion of androgens to estrogens.
+They are used in selected hormone-responsive breast cancers.
+</p>
+<p>
+Adverse effects may include hot flushes, joint pain and
+reduced bone density.
+</p>
+
+<h3>Fertility drugs</h3>
+
+<p>
+FSH preparations stimulate ovarian follicular development.
+LH-like activity may be provided by human chorionic gonadotropin.
+These agents are used in selected infertility treatment regimens.
+</p>
+
+<p>
+Careful monitoring is necessary because ovarian hyperstimulation
+and multiple pregnancy may occur.
+</p>
+
+
+<h2 id="calcium">7. Calcium, Vitamin D and Bone Metabolism Drugs</h2>
+
+<p>
+Parathyroid hormone (PTH), vitamin D and calcitonin regulate
+calcium and phosphate balance and bone turnover.
+Drugs affecting these pathways are used in calcium disorders,
+osteoporosis and selected metabolic bone diseases.
+</p>
+<h3>Vitamin D preparations</h3>
+
+<p>
+Cholecalciferol (vitamin D3), ergocalciferol (vitamin D2)
+and active vitamin D preparations such as calcitriol increase
+intestinal absorption of calcium and phosphate.
+</p>
+
+<p>
+Excessive vitamin D may cause hypercalcaemia and
+hypercalciuria.
+</p>
+
+<h3>Calcitonin</h3>
+
+<p>
+Calcitonin inhibits osteoclast-mediated bone resorption
+and can reduce serum calcium. Its clinical use is more
+limited than that of several other bone-active drugs.
+</p>
+
+<h3>Bisphosphonates</h3>
+
+<p>
+Examples include alendronate, risedronate and zoledronic acid.
+They inhibit osteoclast activity and reduce bone resorption.
+  They are used in osteoporosis and other conditions associated
+with increased bone turnover.
+</p>
+
+<p>
+Oral preparations may irritate the oesophagus. Rare but
+important complications include osteonecrosis of the jaw
+and atypical femoral fractures.
+</p>
+
+<h3>Denosumab</h3>
+
+<p>
+Denosumab is a monoclonal antibody against RANKL.
+It reduces osteoclast formation and activity and is used
+in selected osteoporosis and bone-related conditions.
+</p>
+
+<p>
+Hypocalcaemia and rare osteonecrosis of the jaw are concerns.
+Discontinuation without an appropriate treatment plan can
+result in rebound bone loss.
+</p>
+
+<h3>Teriparatide</h3>
+
+<p>
+Teriparatide is a PTH fragment. Intermittent administration
+stimulates bone formation and is used in selected patients
+with severe osteoporosis.
+</p>
+
+<h3>Cinacalcet</h3>
+
+<p>
+Cinacalcet increases the sensitivity of the calcium-sensing
+receptor and reduces PTH secretion. It is used in selected
+forms of hyperparathyroidism.
+</p>
+<h2 id="summary">8. High-Yield Comparisons and Revision Points</h2>
+
+<table>
+<tr>
+<th>Clinical problem</th>
+<th>Drug strategy</th>
+<th>Important point</th>
+</tr>
+
+<tr>
+<td>Hormone deficiency</td>
+<td>Replace the missing hormone or its active analogue.</td>
+<td>Monitor clinical response and relevant laboratory results.</td>
+</tr>
+
+<tr>
+<td>Hormone excess</td>
+<td>Block synthesis, secretion, receptor action or the responsible gland.</td>
+<td>Identify the source of excess before choosing treatment.</td>
+</tr>
+
+<tr>
+<td>Hypothyroidism</td>
+<td>Levothyroxine replacement.</td>
+<td>Consistent administration and thyroid-function monitoring are important.</td>
+</tr>
+
+<tr>
+  <td>Hyperthyroidism</td>
+<td>Thioamides, radioactive iodine, selected iodide use and symptom control.</td>
+<td>Thioamides inhibit synthesis; iodide temporarily inhibits release; radioactive iodine destroys thyroid tissue.</td>
+</tr>
+
+<tr>
+<td>Adrenal insufficiency</td>
+<td>Glucocorticoid with or without mineralocorticoid replacement.</td>
+<td>Chronic glucocorticoids should not be stopped abruptly.</td>
+</tr>
+
+<tr>
+<td>Type 1 diabetes</td>
+<td>Insulin replacement.</td>
+<td>Insulin is essential; recognize and prevent hypoglycaemia.</td>
+</tr>
+
+<tr>
+<td>Type 2 diabetes</td>
+<td>Individualized non-insulin drugs and/or insulin.</td>
+<td>Consider efficacy, hypoglycaemia, weight, renal function and cardiovascular status.</td>
+</tr>
+</table>
+
+<h3>General safety principles</h3>
+
+<ul>
+<li>Confirm whether the patient has hormone deficiency or hormone excess.</li>
+<li>Monitor relevant hormone concentrations and metabolic markers.</li>
+<li>Recognize serious adverse effects associated with insulin, thioamides and systemic glucocorticoids.</li>
+<li>Consider pregnancy and reproductive risks when using radioactive iodine, sex hormones and antiandrogens.</li>
+<li>Educate patients receiving chronic corticosteroids not to stop treatment abruptly.</li>
+<li>Recognize urgent symptoms such as severe hypoglycaemia, fever or sore throat during thioamide treatment, and manifestations of adrenal crisis.</li>
+</ul>
+
+<p class="small">
+<strong>Study note:</strong>
+This is a condensed integrated study article based on the
+endocrine-drug sections of the named pharmacology textbooks.
+It is intended for revision and does not replace the full
+textbooks, prescribing information or individualized clinical
+guidance.
+</p>
+
+</article>
+</main>
+
+<footer>
+G Nurse Research Hub · Medical Education
+</footer>
+<script>
+function printArticle() {
+  window.print();
+}
+
+async function shareArticle() {
+  const data = {
+    title: document.title,
+    text: "Endocrine Drugs — G Nurse Research Hub",
+    url: window.location.href
+  };
+
+  try {
+    if (navigator.share) {
+      await navigator.share(data);
+    } else if (navigator.clipboard) {
+      await navigator.clipboard.writeText(data.url);
+      alert("Article link copied.");
+    } else {
+      prompt("Copy this article link:", data.url);
+    }
+  } catch (error) {
+    if (error.name !== "AbortError") {
+      alert("Sharing is unavailable. Copy the page URL from your browser.");
+    }
+  }
+}
+</script>
+
+</body>
+</html>
