@@ -27,7 +27,11 @@
 </div>
 <h3 style="font-size:15px;margin:20px 0 8px">Select academic year</h3>
 <div class="year-grid" id="yearGrid">
-<button class="year active" data-year="1">Year 1<span>Foundation</span></button><button class="year" data-year="2">Year 2<span>Intermediate</span></button><button class="year" data-year="3">Year 3<span>Clinical</span></button><button class="year" data-year="4">Year 4<span>Advanced</span></button><button class="year" data-year="5">Year 5<span>Professional</span></button>
+<button type="button" class="year active" data-year="1">Year 1</button>
+<button type="button" class="year" data-year="2">Year 2</button>
+<button type="button" class="year" data-year="3">Year 3</button>
+<button type="button" class="year" data-year="4">Year 4</button>
+<button type="button" class="year" data-year="5">Year 5</button>
 </div>
 <div class="field"><label for="subjectSelect">Select subject</label><select id="subjectSelect"></select></div>
 <div class="grid" style="margin-top:14px" id="cbtSettings">
@@ -2400,35 +2404,44 @@ function showOnly(id) {
 
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
-function fillSubjects(){
+let selectedYear = 1;
 
-  const select = $("subjectSelect");
+function fillSubjects() {
+    const select = document.getElementById("subjectSelect");
 
-  if(!select){
-    console.error("subjectSelect element was not found.");
-    return;
-  }
+    if (!select) return;
 
-  select.innerHTML = "";
+    select.innerHTML = "";
 
-  const subjects = SUBJECTS[selectedYear];
+    const subjects = SUBJECTS[selectedYear] || [];
 
-  if(!Array.isArray(subjects) || subjects.length === 0){
-    const option = document.createElement("option");
-    option.value = "";
-    option.textContent = "No subjects available";
-    select.appendChild(option);
-    return;
-  }
+    subjects.forEach(subject => {
+        const option = document.createElement("option");
+        option.value = subject;
+        option.textContent = subject;
+        select.appendChild(option);
+    });
 
-  subjects.forEach(subject => {
-    const option = document.createElement("option");
-    option.value = subject;
-    option.textContent = subject;
-    select.appendChild(option);
-  });
+    select.disabled = subjects.length === 0;
+}
 
-      }
+document.addEventListener("click", function(event) {
+    const button = event.target.closest(".year");
+
+    if (!button) return;
+
+    event.preventDefault();
+
+    selectedYear = Number(button.dataset.year);
+
+    document.querySelectorAll(".year").forEach(yearButton => {
+        yearButton.classList.toggle("active", yearButton === button);
+    });
+
+    fillSubjects();
+});
+
+fillSubjects();
 function shuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
 function startExam(){
 
