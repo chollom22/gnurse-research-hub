@@ -2383,16 +2383,81 @@ $("instructionsBtn").onclick=()=>{ $("instructions").classList.remove("hidden");
 $("closeInstructions").onclick=()=>{$("instructions").classList.add("hidden");};
 function shuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
 function startExam(){
- const subject=$("subjectSelect").value, type=$("examType").value, name=$("candidateName").value.trim();
- if(type==="OSCE"){startOSCE(subject);return;}
- const source=QUESTION_BANK[subject]||[];
- if(!source.length){alert("There are no CBT questions loaded for "+subject+" yet. Choose another subject with available questions, or add a question bank for this subject.");return;}
- const count=Math.min(Number($("questionCount").value),source.length);
- questions=shuffle(source).slice(0,count);answers=Array(questions.length).fill(null);flags=Array(questions.length).fill(false);current=0;remaining=Number($("duration").value)*60;
- $("examLabel").textContent=`YEAR ${selectedYear} • CBT`;$("subjectHeading").textContent=subject;$("candidateLabel").textContent=name?`Candidate: ${name}`:"Practice examination";
- showOnly("examPanel");renderQuestion();updateTimer();clearInterval(timerId);timerId=setInterval(()=>{remaining--;updateTimer();if(remaining<=0){clearInterval(timerId);submitExam(true);}},1000);
-}
-$("startBtn").onclick=startExam;
+
+ const subject=$("subjectSelect").value;
+ const type=$("examType").value;
+ const name=$("candidateName").value.trim();
+
+ if(type==="OSCE"){
+   startOSCE(subject);
+   return;
+ }
+
+ const bank=QUESTION_BANK[subject];
+
+ let source=[];
+
+ // Handle subjects containing ordinary question arrays
+ if(Array.isArray(bank)){
+   source=bank;
+ }
+
+ // Handle Medical-Surgical Nursing containing multiple sections
+ else if(bank && typeof bank==="object"){
+
+   const sectionNames=Object.keys(bank);
+
+   sectionNames.forEach(section=>{
+     if(Array.isArray(bank[section])){
+       source.push(...bank[section]);
+     }
+   });
+
+ }
+
+ if(!source.length){
+   alert("There are no CBT questions loaded for "+subject+" yet.");
+   return;
+ }
+
+ const count=Math.min(
+   Number($("questionCount").value),
+   source.length
+ );
+
+ questions=shuffle(source).slice(0,count);
+
+ answers=Array(questions.length).fill(null);
+ flags=Array(questions.length).fill(false);
+
+ current=0;
+ remaining=Number($("duration").value)*60;
+
+ $("examLabel").textContent=`YEAR ${selectedYear} • CBT`;
+ $("subjectHeading").textContent=subject;
+ $("candidateLabel").textContent=name?
+   `Candidate: ${name}`:
+   "Practice examination";
+
+ showOnly("examPanel");
+
+ renderQuestion();
+ updateTimer();
+
+ clearInterval(timerId);
+
+ timerId=setInterval(()=>{
+   remaining--;
+   updateTimer();
+
+   if(remaining<=0){
+     clearInterval(timerId);
+     submitExam(true);
+   }
+
+ },1000);
+
+                                                                               }
 function updateTimer(){const m=Math.floor(remaining/60),s=remaining%60;$("timer").textContent=`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;$("timer").style.color=remaining<=60?"#b42318":"";}
 function renderQuestion(){
  const q=questions[current];$("questionCountLabel").textContent=`Question ${current+1} of ${questions.length}`;$("answeredLabel").textContent=`${answers.filter(x=>x!==null).length} answered`;$("progressBar").style.width=`${((current+1)/questions.length)*100}%`;$("questionText").textContent=q.question;
