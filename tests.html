@@ -2375,12 +2375,35 @@ const $ = id => document.getElementById(id);
 let selectedYear=1, questions=[], answers=[], flags=[], current=0, remaining=1200, timerId=null, lastResult=null;
 const sections=["setup","instructions","examPanel","oscePanel","resultPanel"];
 function showOnly(id){sections.forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo({top:0,behavior:"smooth"});}
-function fillSubjects(){const select=$("subjectSelect");select.innerHTML="";(SUBJECTS[selectedYear]||[]).forEach(s=>{const o=document.createElement("option");o.value=s;o.textContent=s;select.appendChild(o);});}
-document.querySelectorAll(".year").forEach(b=>b.addEventListener("click",()=>{selectedYear=Number(b.dataset.year);document.querySelectorAll(".year").forEach(x=>x.classList.toggle("active",x===b));fillSubjects();}));
-fillSubjects();
-$("examType").addEventListener("change",()=>{$("cbtSettings").classList.toggle("hidden",$("examType").value==="OSCE");});
-$("instructionsBtn").onclick=()=>{ $("instructions").classList.remove("hidden"); $("instructions").scrollIntoView({behavior:"smooth"});};
-$("closeInstructions").onclick=()=>{$("instructions").classList.add("hidden");};
+function fillSubjects(){
+
+  const select = $("subjectSelect");
+
+  if(!select){
+    console.error("subjectSelect element was not found.");
+    return;
+  }
+
+  select.innerHTML = "";
+
+  const subjects = SUBJECTS[selectedYear];
+
+  if(!Array.isArray(subjects) || subjects.length === 0){
+    const option = document.createElement("option");
+    option.value = "";
+    option.textContent = "No subjects available";
+    select.appendChild(option);
+    return;
+  }
+
+  subjects.forEach(subject => {
+    const option = document.createElement("option");
+    option.value = subject;
+    option.textContent = subject;
+    select.appendChild(option);
+  });
+
+      }
 function shuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
 function startExam(){
 
